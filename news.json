@@ -209,14 +209,15 @@
    "sec": 8,
    "pin": true,
    "featured": true,
-   "yt": "ls16zfFhBM0",
-   "vidTitle": "Wu-Tang Clan · Thanksgiving halftime show",
+   "img": "img-wutang",
+   "alt": "Wu-Tang Clan members in Detroit Lions jackets and jerseys perform under blue stage lights at Ford Field, above a crowd in Wu-Tang Detroit Lions hoodies",
+   "credit": "Detroit News",
    "title": "Wu-Tang Clan rocks Ford Field at the Lions' Thanksgiving halftime show",
-   "dek": "Raekwon, Method Man and the Clan ran through \"Protect Ya Neck\" and \"C.R.E.A.M.\" in Lions gear at Bears-Lions. Eminem and Paul Rosenberg produced; VICE calls it Super Bowl-worthy.",
+   "dek": "Raekwon, Method Man and the Clan ran through \"Protect Ya Neck\" and \"C.R.E.A.M.\" in Lions gear at Bears-Lions. Eminem and Paul Rosenberg produced; VICE calls it Super Bowl-worthy. Watch on YouTube.",
    "source": "VICE",
    "date": "Nov 26",
    "state": "MI",
-   "url": "https://www.vice.com/en/article/wu-tang-clan-gives-a-super-bowl-worthy-performance-during-thanksgiving-halftime-performance/"
+   "url": "https://www.youtube.com/watch?v=ls16zfFhBM0"
   },
   {
    "sec": 9,
