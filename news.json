@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "lead": 6,
  "stories": [
   {
@@ -9,7 +9,12 @@
    "dek": "Democrat Katherine Juhan-Arnold won 53% to 46%. Since then a bakery owner's son posted a racist remark and a farmer petitioned lawmakers to probe her credentials, Capital B reports.",
    "source": "Capital B",
    "date": "Nov 23",
-   "url": "https://capitalbnews.org/katherine-juhan-arnold-georgia-agriculture-commissioner/"
+   "url": "https://capitalbnews.org/katherine-juhan-arnold-georgia-agriculture-commissioner/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1760635165251-5a3a81425a89?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Richard Burlton / Unsplash",
+    "link": "https://unsplash.com/photos/tractor-in-a-field-with-trees-and-crops-pHbYmzEiVAc"
+   }
   },
   {
    "sec": 0,
@@ -32,7 +37,12 @@
    "dek": "Fair Access to Mortgages gives $3,000 to $8,000 toward down payments and closing costs. It says families who've owned a year gained about $30,000 in net worth on average, The St. Louis American reports.",
    "source": "The St. Louis American",
    "date": "Nov 25",
-   "url": "https://www.stlamerican.com/news/celebrating-400-black-homeowners/"
+   "url": "https://www.stlamerican.com/news/celebrating-400-black-homeowners/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1683727882125-ae1fd1af94a1?auto=format&fit=crop&w=1200&q=80",
+    "credit": "tommao wang / Unsplash",
+    "link": "https://unsplash.com/photos/a-row-of-houses-with-trees-in-front-of-them-SmZdOzrlmv8"
+   }
   },
   {
    "sec": 1,
@@ -107,11 +117,12 @@
   },
   {
    "sec": 4,
-   "title": "Federal cuts halt Alzheimer's research focused on Black Americans",
-   "dek": "NIH ended a four-year Pittsburgh study in the Hill and Homewood near its final year, and an Emory study on racism's effects needs $2.3 million to finish, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Nov 23",
-   "url": "https://thegrio.com/2026/11/23/black-alzheimers-research-funding-cuts/"
+   "state": "PA",
+   "title": "CHOP study ties neighborhood deprivation to early childhood delays",
+   "dek": "A CHOP and Penn study of Philadelphia families in JAMA found kids in more deprived areas had more developmental and behavioral concerns, strongest among Black and multiracial kids. It shows links, not cause.",
+   "source": "The Philadelphia Tribune",
+   "date": "Nov 25",
+   "url": "https://www.phillytrib.com/news/local_news/chop-study-links-autism-developmental-delays-to-disadvantaged-neighborhoods/article_84b01891-70a4-4410-b036-c414b02e4879.html"
   },
   {
    "sec": 5,
@@ -221,16 +232,12 @@
   },
   {
    "sec": 9,
-   "title": "Teyana Taylor graduates from culinary school",
-   "dek": "The Golden Globe winner finished at the Auguste Escoffier School of Culinary Arts on Nov. 15 and called the experience therapeutic, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Nov 16",
-   "url": "https://thegrio.com/2026/11/16/teyana-taylor-graduates-culinary-school/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1690983329845-638ec321647d?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Sergey Kotenev / Unsplash",
-    "link": "https://unsplash.com/photos/a-cutting-board-with-steaks-and-a-knife-on-it-cEJGctX_DgI"
-   }
+   "state": "TN",
+   "title": "Selling Memphis host Mitanní Spruill-LeSueur named a Peabody duckmaster",
+   "dek": "The real estate founder and host led the Peabody Memphis hotel's daily duck march as honorary duckmaster, an honor Oprah Winfrey has also held, the Tri-State Defender reports.",
+   "source": "Tri-State Defender",
+   "date": "Nov 28",
+   "url": "https://tri-statedefender.com/real-estate-maven-thrilled-to-serve-as-peabody-hotels-honorary-duckmaster/11/28/"
   },
   {
    "sec": 9,
@@ -254,12 +261,12 @@
   },
   {
    "sec": 10,
-   "state": "AR",
-   "title": "UAPB students win $15K for a Gen Z money app",
-   "dek": "Three University of Arkansas at Pine Bluff students took the top prize in the first Future of XYZ HBCU Innovation Challenge for Brix, a financial literacy app for first-gen students, Black Enterprise reports.",
+   "state": "DC",
+   "title": "HBCU First LOOK festival awards $8,500 to student filmmakers",
+   "dek": "FAMU's Jada Davis won the $5,000 top prize for a doc on Black landownership at the Howard University festival, which drew 450-plus entries, Black Enterprise reports. Howard and Coppin State students also won.",
    "source": "Black Enterprise",
-   "date": "Nov 21",
-   "url": "https://www.blackenterprise.com/hbcu-students-secure-15k-for-app/"
+   "date": "Nov 24",
+   "url": "https://www.blackenterprise.com/hbcu-first-look-awards-8-5k-to-student-filmmakers-while-building-career-connections/"
   },
   {
    "sec": 11,
@@ -318,16 +325,11 @@
   },
   {
    "sec": 13,
-   "title": "Black family wealth fell 25% as U.S. wealth rose, Fed survey shows",
-   "dek": "Median Black family net worth dropped from $49,100 to $36,800 between 2022 and 2025, the only group to fall, per the Federal Reserve survey, The Community Voice reports.",
-   "source": "The Community Voice",
-   "date": "Nov 14",
-   "url": "https://www.communityvoiceks.com/2026/11/14/black-family-wealth-decline-2025/",
-   "photo": {
-    "url": "https://images.pexels.com/photos/210705/pexels-photo-210705.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "credit": "Pixabay / Pexels",
-    "link": "https://www.pexels.com/photo/banknotes-and-coins-beside-gray-safety-box-210705/"
-   }
+   "title": "Black homeownership gap is wider than in 1970, NAREB report finds",
+   "dek": "NAREB's 2026 housing report puts Black homeownership at 44.6% vs. 74.3% for white households, a 29.7-point gap, up from 23.8 points in 1970, the Chicago Crusader reports from NAREB's summit.",
+   "source": "Chicago Crusader",
+   "date": "Nov 28",
+   "url": "https://chicagocrusader.com/black-leaders-warn-homeownership-gap-growing-wider-homeownership/"
   },
   {
    "sec": 13,
@@ -352,13 +354,12 @@
   },
   {
    "sec": 14,
-   "img": "img-keke",
-   "alt": "Keke Palmer smiles and holds up a purple Apple Podcasts icon against a pink-to-purple background",
-   "title": "Keke Palmer's podcast is Apple's 2026 Show of the Year",
-   "dek": "Apple Podcasts named Baby, This Is Keke Palmer, her Wondery interview show, its 2026 Show of the Year, citing its mix of celebrity talk and life topics. Guests have included Oprah Winfrey.",
-   "source": "ESSENCE",
-   "date": "Nov 18",
-   "url": "https://www.essence.com/lifestyle/keke-palmer-wins-apples-podcasts-show-of-the-year/"
+   "state": "NC",
+   "title": "Danielle Brooks joins Free Joan Little, a doc on a landmark 1975 acquittal",
+   "dek": "Brooks, who voices Little, and Sabrina Schmidt Gordon are executive producers of Yoruba Richen's short doc. Reel South and PBS North Carolina will distribute it, including on YouTube, Blex Media reports.",
+   "source": "Blex Media",
+   "date": "Nov 26",
+   "url": "https://blexmedia.com/free-joan-little-documentary-danielle-brooks-and-sabrina-schmidt-gordon-as-executive-producers/"
   },
   {
    "sec": 15,
@@ -444,7 +445,12 @@
    "dek": "OlaRonke Akinmowo's book-for-a-book library now holds 5,000-plus titles by Black women and nonbinary writers and has launched its first paid fellowship, TheGrio reports.",
    "source": "TheGrio",
    "date": "Nov 25",
-   "url": "https://thegrio.com/2026/11/25/in-an-era-of-book-bans-and-dei-rollbacks-the-free-black-womens-library-is-thriving/"
+   "url": "https://thegrio.com/2026/11/25/in-an-era-of-book-bans-and-dei-rollbacks-the-free-black-womens-library-is-thriving/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1499447155021-4907f71b9ef5?auto=format&fit=crop&w=1200&q=80",
+    "credit": "CHUTTERSNAP / Unsplash",
+    "link": "https://unsplash.com/photos/stack-of-books-on-bookshelf-inside-library-984e1Fk4E04"
+   }
   },
   {
    "sec": 18,
@@ -515,7 +521,12 @@
    "source": "TheGrio",
    "date": "Nov 28",
    "state": "IL",
-   "url": "https://www.yahoo.com/entertainment/music/articles/tyla-partynextdoor-win-chaka-khan-164519567.html"
+   "url": "https://www.yahoo.com/entertainment/music/articles/tyla-partynextdoor-win-chaka-khan-164519567.html",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1747933891351-4c98829866b9?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Mona Rivas / Unsplash",
+    "link": "https://unsplash.com/photos/microphone-on-a-stage-ready-to-perform-hQf5S42jIjQ"
+   }
   }
  ],
  "regional": [
@@ -529,13 +540,13 @@
    "url": "https://www.washingtoninformer.com/dc-developer-affordable-housing-lawsuit/"
   },
   {
-   "sec": 8,
+   "sec": 5,
    "state": "PA",
-   "title": "Black running clubs turn out for the Philadelphia Marathon",
-   "dek": "Black Girls Run and Black Men Run members are racing and running support stations at the 33rd marathon weekend, which expects nearly 40,000 runners, The Philadelphia Tribune reports.",
+   "title": "Philadelphia group sues to restore the President's House slavery exhibit",
+   "dek": "Avenging the Ancestors Coalition and The Black Journey say the National Park Service's replacement panels erase the nine people George Washington enslaved there. Officials defend the panels, the Tribune reports.",
    "source": "The Philadelphia Tribune",
-   "date": "Nov 21",
-   "url": "https://www.phillytrib.com/news/local_news/philadelphia-marathon-showcases-growing-black-running-movement/article_8e500241-e340-4072-ab25-d27ef176daa6.html"
+   "date": "Nov 23",
+   "url": "https://www.phillytrib.com/news/local_news/philly-based-group-sues-trump-administration-for-removing-slavery-panels-in-long-running-legal-dispute/article_e4f71b0d-cae0-489c-afb9-d42798af55a5.html"
   },
   {
    "sec": 10,
@@ -547,31 +558,31 @@
    "url": "https://www.birminghamtimes.com/2026/11/birmingham-board-of-education-extends-superintendent-dr-mark-sullivans-contract/"
   },
   {
-   "sec": 0,
-   "state": "NC",
-   "title": "Norman Mitchell, five-term Mecklenburg commissioner, dies at 79",
-   "dek": "Mitchell represented District 2 from 1998 to 2008, pushed health and veteran services and west Charlotte development, and later served as a state ABC commissioner, The Charlotte Post reports.",
-   "source": "The Charlotte Post",
-   "date": "Nov 21",
-   "url": "https://www.thecharlottepost.com/news/2026/11/21/local-state/norman-mitchell-former-mecklenburg-commissioner-dies/"
+   "sec": 13,
+   "state": "TN",
+   "title": "Memphis council delays MLGW rate hikes and backs a water bill relief plan",
+   "dek": "The vote on gas and water increases moved to Dec. 8. A $1.3 million-a-year relief program could help 7,000 to 27,000 low-income families, the Tri-State Defender reports.",
+   "source": "Tri-State Defender",
+   "date": "Nov 25",
+   "url": "https://tri-statedefender.com/council-pauses-on-mlgw-rate-hikes-approves-bill-relief-program-for-low-income-ratepayers/11/25/"
   },
   {
-   "sec": 2,
-   "state": "IN",
-   "title": "Gary weighs a U.S. Steel deal tied to a $3 billion mill investment",
-   "dek": "The proposal would erase $99 million in city debt and fund housing and public safety. It needs City Council approval, and one council leader wants an outside consultant first, Capital B Gary reports.",
-   "source": "Capital B",
-   "date": "Nov 20",
-   "url": "https://gary.capitalbnews.org/3-billion-u-s-steel-investment-could-bring-new-benefits-to-gary/"
+   "sec": 12,
+   "state": "MO",
+   "title": "Leslie Odom Jr. brings his Christmas Tour to St. Louis Dec. 2",
+   "dek": "The Tony and Grammy winner plays Stifel Theatre at 8 p.m. with songs from his two Christmas albums and Hamilton favorites, on an 18-city tour, The St. Louis American reports.",
+   "source": "The St. Louis American",
+   "date": "Nov 28",
+   "url": "https://www.stlamerican.com/entertainment/leslie-odom-jr-hopes-to-help-st-louis-make-a-holiday-memory/"
   },
   {
    "sec": 2,
    "state": "MO",
-   "title": "SLU custodians face pay and benefit cuts as cleaning work is outsourced",
-   "dek": "Saint Louis University is laying off 67 custodians and moving the work to HES. SEIU Local 1 says wages drop $1 to $1.50 an hour; SLU cites turnover, The St. Louis American reports.",
+   "title": "Clayton server says she was fired after filming a police encounter",
+   "dek": "Janea West, a mother of three, recorded officers with a woman outside Peel Wood Fired Pizza. Peel cited its phone and social media rules; police say they sought no discipline, The St. Louis American reports.",
    "source": "The St. Louis American",
-   "date": "Nov 20",
-   "url": "https://www.stlamerican.com/business/business-news/custodians-face-pay-cuts-under-slu-outsourcing/"
+   "date": "Nov 27",
+   "url": "https://www.stlamerican.com/news/community-news/she-recorded-police-then-lost-her-job/"
   },
   {
    "sec": 2,
@@ -601,13 +612,13 @@
    "url": "https://lasentinel.net/rain-couldnt-stop-the-giving-brotherhood-crusade-brings-thanksgiving-cheer-to-l-a-families.html"
   },
   {
-   "sec": 10,
+   "sec": 1,
    "state": "WA",
-   "title": "Seattle Black College Expo offers a record $10 million in scholarships",
-   "dek": "More than 40 HBCUs and other schools joined the ninth expo Nov. 14 at Highline College, and some students got on-the-spot admission, The Seattle Medium reports. Washington has no HBCUs.",
+   "title": "Byrd Barr Place gives out 1,500 turkeys as Seattle food needs grow",
+   "dek": "The Central District nonprofit's Nov. 21 giveaway grew from 1,000 turkeys last year. CEO Angela Griffin says demand is rising with housing and utility costs, The Seattle Medium reports.",
    "source": "The Seattle Medium",
-   "date": "Nov 19",
-   "url": "https://seattlemedium.com/bringing-hbcus-closer-to-home-seattle-black-college-expo-connects-students-with-opportunity/"
+   "date": "Nov 25",
+   "url": "https://seattlemedium.com/byrd-barr-place-distributes-1500-turkeys-as-thanksgiving-food-needs-grow/"
   }
  ],
  "weekly": [
@@ -618,7 +629,12 @@
    "dek": "Democrat Katherine Juhan-Arnold won 53% to 46%. Since then a bakery owner's son posted a racist remark and a farmer petitioned lawmakers to probe her credentials, Capital B reports.",
    "source": "Capital B",
    "date": "Nov 23",
-   "url": "https://capitalbnews.org/katherine-juhan-arnold-georgia-agriculture-commissioner/"
+   "url": "https://capitalbnews.org/katherine-juhan-arnold-georgia-agriculture-commissioner/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1760635165251-5a3a81425a89?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Richard Burlton / Unsplash",
+    "link": "https://unsplash.com/photos/tractor-in-a-field-with-trees-and-crops-pHbYmzEiVAc"
+   }
   },
   {
    "sec": 3,
