@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "lead": 6,
  "stories": [
   {
@@ -50,7 +50,12 @@
    "dek": "Black-owned businesses and Black-led nonprofits backed by the couple's social impact fund have since raised over $3 million in follow-on funding, per the fund, AfroTech reports.",
    "source": "AfroTech",
    "date": "Nov 24",
-   "url": "https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding"
+   "url": "https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1642659904662-21a2b47d4429?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Dominique Shaw / Unsplash",
+    "link": "https://unsplash.com/photos/a-neon-open-sign-in-the-window-of-a-store-YxWSZhJDX3E"
+   }
   },
   {
    "sec": 2,
@@ -93,19 +98,11 @@
   },
   {
    "sec": 3,
-   "img": "img-coates",
-   "alt": "Ta-Nehisi Coates in a black turtleneck against a terracotta wall",
-   "credit": "John Edmonds",
-   "title": "Ta-Nehisi Coates unveils Maceo-Lyn Productions with two partners",
-   "dek": "Coates, director Kamilah Forbes and producer Kenyatta Matthews announced the film, TV and theater company, whose slate includes a Basquiat musical with music by John Legend, Black Enterprise reports.",
-   "source": "Black Enterprise",
-   "date": "Nov 22",
-   "url": "https://www.blackenterprise.com/ta-nehisi-coates-maceo-lyn-productions/",
-   "photo": {
-    "url": "https://images.pexels.com/photos/3045397/pexels-photo-3045397.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "credit": "Kyle Loftus / Pexels",
-    "link": "https://www.pexels.com/photo/man-doing-post-while-taking-on-camera-3045397/"
-   }
+   "title": "Benin asks France to return 35 royal treasures, including a Gou sculpture",
+   "dek": "The request centers on an iron vodun figure French forces seized in 1892. A bilateral committee will review it under France's new restitution law, a process that may take two years, TheGrio reports.",
+   "source": "TheGrio",
+   "date": "Nov 27",
+   "url": "https://thegrio.com/2026/11/27/benin-france-african-artifact-repatriation/"
   },
   {
    "sec": 4,
@@ -185,19 +182,11 @@
   },
   {
    "sec": 7,
-   "img": "img-dangelo",
-   "alt": "D'Angelo in a black hat and scarf, beside the GTA VI Radio logo",
-   "credit": "D'Angelo: Gregory Harris for GQ · GTA VI Radio logo: Rockstar Games",
-   "title": "An unreleased D'Angelo song plays on GTA VI's radio",
-   "dek": "His estate says Kamikazi, which he approved in 2024, airs on the game's Worldwide FM station and will be released outside the game, with a vinyl edition planned, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Nov 23",
-   "url": "https://thegrio.com/2026/11/23/dangelo-kamikazi-grand-theft-auto-vi-unreleased-song/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1526327760257-75f515c74478?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Luana De Marco / Unsplash",
-    "link": "https://unsplash.com/photos/black-and-gray-vinyl-player-PF1l1F1hzoU"
-   }
+   "title": "The Doux's Maya Smith turns salon life into a Roblox tycoon game",
+   "dek": "My Salon Empire, built with her family, had about 5.2 million visits by mid-November and hit No. 7 on Roblox's top brand games chart in its first month, Black Girl Gamers reports.",
+   "source": "Black Girl Gamers",
+   "date": "Nov 29",
+   "url": "https://www.theblackgirlgamers.com/articles/the-douxs-maya-smith-on-my-salon-empire-your-clients-are-your-boss/"
   },
   {
    "sec": 8,
@@ -266,7 +255,12 @@
    "dek": "FAMU's Jada Davis won the $5,000 top prize for a doc on Black landownership at the Howard University festival, which drew 450-plus entries, Black Enterprise reports. Howard and Coppin State students also won.",
    "source": "Black Enterprise",
    "date": "Nov 24",
-   "url": "https://www.blackenterprise.com/hbcu-first-look-awards-8-5k-to-student-filmmakers-while-building-career-connections/"
+   "url": "https://www.blackenterprise.com/hbcu-first-look-awards-8-5k-to-student-filmmakers-while-building-career-connections/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1483006117034-88fb35988047?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Ethan Robertson / Unsplash",
+    "link": "https://unsplash.com/photos/black-and-gray-folding-camera-nwfuaYecNUs"
+   }
   },
   {
    "sec": 11,
@@ -284,17 +278,12 @@
   },
   {
    "sec": 11,
-   "state": "OH",
-   "title": "Ohio State's James L. Moore III elected to two national academies",
-   "dek": "The former NSF engineering program director joined the National Academy of Education and the Academy of Public Administration, US Black Engineer reports.",
+   "state": "MD",
+   "title": "Morgan State touts a new AI degree at a Baltimore tech conference",
+   "dek": "At CCG's AI NEXTGEN America conference, Morgan State's Paul Wang described its new bachelor's in AI, and Maryland lawmakers outlined a state AI workforce framework, US Black Engineer reports.",
    "source": "US Black Engineer",
-   "date": "Nov 15",
-   "url": "https://www.blackengineer.com/news-2/dr-james-l-moore-iii-elected-to-two-national-academies/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1741795822895-efe35bad6761?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Zoshua Colah / Unsplash",
-    "link": "https://unsplash.com/photos/rows-of-books-in-a-well-stocked-library-bz4vI87iRQc"
-   }
+   "date": "Nov 29",
+   "url": "https://www.blackengineer.com/news-2/responsible-ai-education-and-workforce-readiness/"
   },
   {
    "sec": 12,
@@ -311,16 +300,15 @@
   },
   {
    "sec": 12,
-   "q": true,
-   "title": "Pandora launches AGENDA, an R&B station centering queer artists",
-   "dek": "Built by SiriusXM/Pandora R&B programming head Akim Bryant, the station launched Nov. 25 with music and commentary from artists including Kehlani, Syd and Durand Bernarr, GAYE Magazine reports.",
-   "source": "GAYE Magazine",
-   "date": "Nov 25",
-   "url": "https://www.gayemagazine.com/pandora-launches-agenda-a-dedicated-rb-station-centering-queer-artists-culture/",
+   "title": "GTA VI's soundtrack is the first game album to top the Billboard 200",
+   "dek": "The 34-track set, with Cardi B, SZA and Travis Scott, debuted at No. 1 with 165,000 equivalent units, per Billboard and Luminate figures cited by That Grape Juice.",
+   "source": "That Grape Juice",
+   "date": "Nov 29",
+   "url": "https://thatgrapejuice.net/2026/11/billboard-200-gta-6-makes-history-as-first-video-game-soundtrack-to-hit-1/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1767474365536-ef81bfa24c8a?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Jacob Hodgson / Unsplash",
-    "link": "https://unsplash.com/photos/vintage-microphone-in-a-recording-studio-Jymh4EctxLs"
+    "url": "https://images.unsplash.com/photo-1645523906738-eb84e7010695?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Andras Vas / Unsplash",
+    "link": "https://unsplash.com/photos/a-turntable-with-a-red-record-on-top-of-it-AMWr7ZGG8dE"
    }
   },
   {
@@ -458,21 +446,25 @@
    "dek": "Her book We Were Here (Da Capo) traces Black alternative music from Sister Rosetta Tharpe and Little Richard to Bad Brains and Vaginal Davis, she told The Boston Globe.",
    "source": "The Boston Globe",
    "date": "Nov 17",
-   "url": "https://www.bostonglobe.com/2026/11/17/arts/we-were-here-history-black-people-alternative-music/"
+   "url": "https://www.bostonglobe.com/2026/11/17/arts/we-were-here-history-black-people-alternative-music/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1759080896888-8e737ebd1e68?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Skye Goosney / Unsplash",
+    "link": "https://unsplash.com/photos/close-up-of-a-guitar-fretboard-and-strings-AP3A8vVTbKI"
+   }
   },
   {
-   "sec": 0,
+   "sec": 12,
    "q": true,
-   "state": "GA",
-   "title": "Meet Malik Brown, the Black gay strategist behind Bottoms' win",
-   "dek": "Brown was deputy campaign manager for operations on Keisha Lance Bottoms' run for Georgia governor and earlier served as Atlanta's first director of LGBTQ affairs, GAYE Magazine reports.",
+   "title": "Pandora launches AGENDA, an R&B station centering queer artists",
+   "dek": "Built by SiriusXM/Pandora R&B programming head Akim Bryant, the station launched Nov. 25 with music and commentary from artists including Kehlani, Syd and Durand Bernarr, GAYE Magazine reports.",
    "source": "GAYE Magazine",
-   "date": "Nov 15",
-   "url": "https://www.gayemagazine.com/malik-brown-the-black-gay-strategist-who-helped-elect-the-nations-first-black-woman-governor/",
+   "date": "Nov 25",
+   "url": "https://www.gayemagazine.com/pandora-launches-agenda-a-dedicated-rb-station-centering-queer-artists-culture/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1611106014123-092d7642f560?auto=format&fit=crop&w=1200&q=80",
-    "credit": "ibuki Tsubo / Unsplash",
-    "link": "https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-XV81dRUMzpo"
+    "url": "https://images.unsplash.com/photo-1767474365536-ef81bfa24c8a?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Jacob Hodgson / Unsplash",
+    "link": "https://unsplash.com/photos/vintage-microphone-in-a-recording-studio-Jymh4EctxLs"
    }
   },
   {
