@@ -1,709 +1,707 @@
 {
- "updated": "2026-11-30",
- "lead": 6,
- "stories": [
-  {
-   "sec": 0,
-   "state": "GA",
-   "title": "Georgia's first Black agriculture commissioner-elect faces a backlash",
-   "dek": "Democrat Katherine Juhan-Arnold won 53% to 46%. Since then a bakery owner's son posted a racist remark and a farmer petitioned lawmakers to probe her credentials, Capital B reports.",
-   "source": "Capital B",
-   "date": "Nov 23",
-   "url": "https://capitalbnews.org/katherine-juhan-arnold-georgia-agriculture-commissioner/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1760635165251-5a3a81425a89?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Richard Burlton / Unsplash",
-    "link": "https://unsplash.com/photos/tractor-in-a-field-with-trees-and-crops-pHbYmzEiVAc"
-   }
-  },
-  {
-   "sec": 0,
-   "state": "IN",
-   "title": "Indiana Democrats vow to tackle costs and SNAP cuts in the new Congress",
-   "dek": "Reps. Andre Carson, Frank Mrvan and J.D. Ford say affordability and food aid top their list. About 82,000 fewer Hoosiers got SNAP in June than last October, Capital B Gary reports, citing state data.",
-   "source": "Capital B",
-   "date": "Nov 25",
-   "url": "https://gary.capitalbnews.org/congress-democrats-assistance-programs/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1751151950056-cfaf797f4653?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Zoshua Colah / Unsplash",
-    "link": "https://unsplash.com/photos/shopping-cart-filled-in-a-large-grocery-store-421nTYTZLSI"
-   }
-  },
-  {
-   "sec": 1,
-   "state": "MO",
-   "title": "St. Louis nonprofit has helped 440 Black families buy homes",
-   "dek": "Fair Access to Mortgages gives $3,000 to $8,000 toward down payments and closing costs. It says families who've owned a year gained about $30,000 in net worth on average, The St. Louis American reports.",
-   "source": "The St. Louis American",
-   "date": "Nov 25",
-   "url": "https://www.stlamerican.com/news/celebrating-400-black-homeowners/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1683727882125-ae1fd1af94a1?auto=format&fit=crop&w=1200&q=80",
-    "credit": "tommao wang / Unsplash",
-    "link": "https://unsplash.com/photos/a-row-of-houses-with-trees-in-front-of-them-SmZdOzrlmv8"
-   }
-  },
-  {
-   "sec": 1,
-   "title": "Jrue and Lauren Holiday's $5.3M fund sparks $3M more for Black founders",
-   "dek": "Black-owned businesses and Black-led nonprofits backed by the couple's social impact fund have since raised over $3 million in follow-on funding, per the fund, AfroTech reports.",
-   "source": "AfroTech",
-   "date": "Nov 24",
-   "url": "https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1642659904662-21a2b47d4429?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Dominique Shaw / Unsplash",
-    "link": "https://unsplash.com/photos/a-neon-open-sign-in-the-window-of-a-store-YxWSZhJDX3E"
-   }
-  },
-  {
-   "sec": 2,
-   "title": "Christin Marie Nichols on growing a TikTok Shop jewelry hit",
-   "dek": "Nichols says listening to customers built Christin Marie Studio, which AfroTech calls one of TikTok Shop's top-selling jewelry brands. She says it has passed its goals, mostly through organic growth.",
-   "source": "AfroTech",
-   "date": "Nov 27",
-   "url": "https://afrotech.com/christin-marie-nichols-grew-one-of-tiktok-shops-top-jewelry-brands",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1611107683227-e9060eccd846?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Syed F Hashemi / Unsplash",
-    "link": "https://unsplash.com/photos/gold-chain-necklace-on-white-surface-aldDZePniqg"
-   }
-  },
-  {
-   "sec": 2,
-   "state": "VT",
-   "title": "Vermont nursing home to pay $450K over racist abuse of Black workers",
-   "dek": "Elderwood at Burlington settled an EEOC suit for six Black nurses and aides who faced slurs and assaults from residents. The companies deny the claims and admit no liability, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Nov 25",
-   "url": "https://thegrio.com/2026/11/25/elderwood-racial-harassment-lawsuit-settlement/"
-  },
-  {
-   "sec": 3,
-   "state": "LA",
-   "img": "img-essencefest",
-   "alt": "Giant striped ESSENCE letters on the ESSENCE Stage at the 30th ESSENCE Festival of Culture in New Orleans",
-   "credit": "ESSENCE",
-   "title": "ESSENCE Fest will leave New Orleans in 2027 after 33 years",
-   "dek": "Owner Sundial Media Group says talks on a multiyear deal failed. Mayor Helena Moreno cited unpaid local vendors and says a Black-led festival will take its place, That Grape Juice reports.",
-   "source": "That Grape Juice",
-   "date": "Nov 25",
-   "url": "https://thatgrapejuice.net/2026/11/essence-festival-of-culture-is-leaving-new-orleans-after-33-years/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1568693059993-a239b9cd4957?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Rosie Kerr / Unsplash",
-    "link": "https://unsplash.com/photos/brown-and-gray-3-story-building-nUkxLPE5Fto"
-   }
-  },
-  {
-   "sec": 3,
-   "title": "Benin asks France to return 35 royal treasures, including a Gou sculpture",
-   "dek": "The request centers on an iron vodun figure French forces seized in 1892. A bilateral committee will review it under France's new restitution law, a process that may take two years, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Nov 27",
-   "url": "https://thegrio.com/2026/11/27/benin-france-african-artifact-repatriation/"
-  },
-  {
-   "sec": 4,
-   "title": "The Black-white death rate gap has narrowed sharply since 1993, study finds",
-   "dek": "An American Cancer Society-led study in Annals of Internal Medicine found excess deaths among Black adults fell 56% for men and 68% for women, though gaps in maternal deaths and homicide persist.",
-   "source": "American Cancer Society",
-   "date": "Nov 23",
-   "url": "https://pressroom.cancer.org/decrease-in-black-white-mortality-gap"
-  },
-  {
-   "sec": 4,
-   "state": "PA",
-   "title": "CHOP study ties neighborhood deprivation to early childhood delays",
-   "dek": "A CHOP and Penn study of Philadelphia families in JAMA found kids in more deprived areas had more developmental and behavioral concerns, strongest among Black and multiracial kids. It shows links, not cause.",
-   "source": "The Philadelphia Tribune",
-   "date": "Nov 25",
-   "url": "https://www.phillytrib.com/news/local_news/chop-study-links-autism-developmental-delays-to-disadvantaged-neighborhoods/article_84b01891-70a4-4410-b036-c414b02e4879.html"
-  },
-  {
-   "sec": 5,
-   "pin": true,
-   "featured": true,
-   "state": "NC",
-   "img": "img-douglas-tubman",
-   "alt": "Aaron Douglas's 1931 Harriet Tubman painting: blue-green silhouettes, a central figure raising arms with broken chains",
-   "credit": "Sotheby's",
-   "yt": "s-3VQTWbqUQ",
-   "vidTitle": "Kasi Lemmons on Aaron Douglas' Harriet Tubman",
-   "fbCredit": "Sotheby's",
-   "title": "Aaron Douglas's Harriet Tubman painting sells for $14.4M at Sotheby's",
-   "dek": "Bennett College sold the 1931 work, far above a $2.5M-$3.5M estimate, to fund a women's health initiative. Some students and alumni opposed the sale, Black Enterprise reports.",
-   "source": "Black Enterprise",
-   "date": "Nov 19",
-   "url": "https://www.blackenterprise.com/aaron-douglas-harriet-tubman-sotheby-auction/",
-   "photo": {
-    "url": "https://images.pexels.com/photos/14638945/pexels-photo-14638945.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "credit": "Wellington Silva / Pexels",
-    "link": "https://www.pexels.com/photo/people-taking-photos-of-the-painting-hanging-on-the-wall-14638945/"
-   }
-  },
-  {
-   "sec": 5,
-   "title": "Playbill apologizes for a George Floyd musical casting notice",
-   "dek": "Playbill pulled the job-board listing and says it is reviewing approvals after criticism, including from Viola Davis. Producer Busted Broadway calls the show satire, Black Enterprise reports.",
-   "source": "Black Enterprise",
-   "date": "Nov 24",
-   "url": "https://www.blackenterprise.com/viola-davis-george-floyd-musical-playbill-apologizes/"
-  },
-  {
-   "sec": 6,
-   "state": "FL",
-   "title": "Eatonville data center drops its promise of free home Wi-Fi",
-   "dek": "HostDime's CEO says free home Wi-Fi for the historic Black town is no longer sustainable; it now offers public Wi-Fi, and promised scholarships are unclear, Capital B reports.",
-   "source": "Capital B",
-   "date": "Nov 23",
-   "url": "https://capitalbnews.org/data-centers-eatonville-florida-hungerford/"
-  },
-  {
-   "sec": 6,
-   "state": "NC",
-   "title": "Raleigh renter evicted after an AI chatbot okayed a late-rent extension",
-   "dek": "Laura Mack got an email extension on nearly $4,000 in back rent from the complex's chatbot, then an eviction notice. The landlord says the bot acted without its knowledge, AfroTech reports, citing WRAL.",
-   "source": "AfroTech",
-   "date": "Nov 25",
-   "url": "https://afrotech.com/ai-chatbot-rent-eviction-north-carolina"
-  },
-  {
-   "sec": 7,
-   "img": "img-gta-janelle",
-   "alt": "Janelle James smiling beside the Grand Theft Auto VI logo",
-   "credit": "Janelle James: ESSENCE · GTA VI logo: Rockstar Games",
-   "title": "GTA VI is out, with Black stars voicing roles and hosting its radio",
-   "dek": "Janelle James hosts and co-wrote an in-game radio show, TLC runs an R&B station and Burna Boy hosts an Afrobeats one in the Nov. 19 release, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Nov 20",
-   "url": "https://thegrio.com/2026/11/20/gta-vi-is-finally-here-and-filled-with-celebrity-appearances-here-are-some-notable-ones/"
-  },
-  {
-   "sec": 7,
-   "title": "The Doux's Maya Smith turns salon life into a Roblox tycoon game",
-   "dek": "My Salon Empire, built with her family, had about 5.2 million visits by mid-November and hit No. 7 on Roblox's top brand games chart in its first month, Black Girl Gamers reports.",
-   "source": "Black Girl Gamers",
-   "date": "Nov 29",
-   "url": "https://www.theblackgirlgamers.com/articles/the-douxs-maya-smith-on-my-salon-empire-your-clients-are-your-boss/"
-  },
-  {
-   "sec": 8,
-   "state": "CA",
-   "img": "img-sparks-ogwumike",
-   "alt": "Nneka Ogwumike #30 of the Los Angeles Sparks celebrates after the game against the New York Liberty at Crypto.com Arena on June 21, 2026, in Los Angeles",
-   "credit": "Melina Pizano/Getty Images via Forbes",
-   "title": "Kwanza Jones and José Feliciano near a record $750M Sparks purchase",
-   "dek": "Citing Sportico, TheGrio reports the couple is close to buying the WNBA's Los Angeles Sparks from Mark Walter. The deal is not final; it would top the $300 million paid for the Sun.",
-   "source": "TheGrio",
-   "date": "Nov 19",
-   "url": "https://thegrio.com/2026/11/19/kwanza-jones-jose-feliciano-wnba-los-angeles-sparks-deal/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1559369064-c4d65141e408?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Patrick Schöpflin / Unsplash",
-    "link": "https://unsplash.com/photos/basketball-court-hEQpoeUuJXA"
-   }
-  },
-  {
-   "sec": 8,
-   "pin": true,
-   "featured": true,
-   "img": "img-wutang",
-   "alt": "Wu-Tang Clan members in Detroit Lions jackets and jerseys perform under blue stage lights at Ford Field, above a crowd in Wu-Tang Detroit Lions hoodies",
-   "credit": "Detroit News",
-   "title": "Wu-Tang Clan rocks Ford Field at the Lions' Thanksgiving halftime show",
-   "dek": "Raekwon, Method Man and the Clan ran through \"Protect Ya Neck\" and \"C.R.E.A.M.\" in Lions gear at Bears-Lions. Eminem and Paul Rosenberg produced; VICE calls it Super Bowl-worthy. Watch on YouTube.",
-   "source": "VICE",
-   "date": "Nov 26",
-   "state": "MI",
-   "url": "https://www.youtube.com/watch?v=ls16zfFhBM0"
-  },
-  {
-   "sec": 9,
-   "state": "TN",
-   "title": "Selling Memphis host Mitanní Spruill-LeSueur named a Peabody duckmaster",
-   "dek": "The real estate founder and host led the Peabody Memphis hotel's daily duck march as honorary duckmaster, an honor Oprah Winfrey has also held, the Tri-State Defender reports.",
-   "source": "Tri-State Defender",
-   "date": "Nov 28",
-   "url": "https://tri-statedefender.com/real-estate-maven-thrilled-to-serve-as-peabody-hotels-honorary-duckmaster/11/28/"
-  },
-  {
-   "sec": 9,
-   "state": "TX",
-   "img": "img-melanie-dolls",
-   "alt": "A woman kneels beside a smiling girl in a pink vest at an H-E-B store display, holding a boxed Melanie doll while the girl holds a picture book",
-   "credit": "The Melanie Dolls",
-   "title": "The Melanie Dolls land on H-E-B shelves in Houston",
-   "dek": "Founder Datreese Thomas, 27, says H-E-B told her it's the retailer's first direct-delivery vendor selling Black dolls. She is seeking $5 million to expand, AfroTech reports.",
-   "source": "AfroTech",
-   "date": "Nov 16",
-   "url": "https://afrotech.com/the-melanie-dolls-now-sold-at-the-h-e-b-on-macgregor-houston"
-  },
-  {
-   "sec": 10,
-   "title": "Student homelessness hits a record, with Black students a quarter of the total",
-   "dek": "National Center for Homeless Education data show 1.55 million homeless students in 2024-25, up 13.1% in two years; 25.4% are Black. Some states identified fewer students after aid ended, AfroTech reports.",
-   "source": "AfroTech",
-   "date": "Nov 25",
-   "url": "https://afrotech.com/black-and-hispanic-children-and-youth-experiencing-most-homelessness"
-  },
-  {
-   "sec": 10,
-   "state": "DC",
-   "title": "HBCU First LOOK festival awards $8,500 to student filmmakers",
-   "dek": "FAMU's Jada Davis won the $5,000 top prize for a doc on Black landownership at the Howard University festival, which drew 450-plus entries, Black Enterprise reports. Howard and Coppin State students also won.",
-   "source": "Black Enterprise",
-   "date": "Nov 24",
-   "url": "https://www.blackenterprise.com/hbcu-first-look-awards-8-5k-to-student-filmmakers-while-building-career-connections/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1483006117034-88fb35988047?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Ethan Robertson / Unsplash",
-    "link": "https://unsplash.com/photos/black-and-gray-folding-camera-nwfuaYecNUs"
-   }
-  },
-  {
-   "sec": 11,
-   "state": "AL",
-   "title": "Tuskegee engineers win an HBCU energy hackathon with a solar resilience hub",
-   "dek": "Their Red Tail Energy plan would turn a campus hall into an outage shelter with solar and battery storage, winning $7,500 at the American Association of Blacks in Energy event, US Black Engineer reports.",
-   "source": "US Black Engineer",
-   "date": "Nov 25",
-   "url": "https://www.blackengineer.com/news-2/students-showcase-energy-innovation-at-hackathon/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1762960504300-1bcbdd8d9e53?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Yuma Solar / Unsplash",
-    "link": "https://unsplash.com/photos/two-solar-panels-on-a-rooftop-with-trees-9ND1lAljXHU"
-   }
-  },
-  {
-   "sec": 11,
-   "state": "MD",
-   "title": "Morgan State touts a new AI degree at a Baltimore tech conference",
-   "dek": "At CCG's AI NEXTGEN America conference, Morgan State's Paul Wang described its new bachelor's in AI, and Maryland lawmakers outlined a state AI workforce framework, US Black Engineer reports.",
-   "source": "US Black Engineer",
-   "date": "Nov 29",
-   "url": "https://www.blackengineer.com/news-2/responsible-ai-education-and-workforce-readiness/"
-  },
-  {
-   "sec": 12,
-   "pin": true,
-   "featured": true,
-   "img": "img-sta26-host",
-   "alt": "Soul Train Awards 2026 key art: host Anthony Anderson in a black suit and tie beside the BET Soul Train Awards logo, with the Nov. 27 CBS and BET air date",
-   "credit": "BET / Soul Train Awards",
-   "title": "The Soul Train Awards came back home to Chicago, hosted by Anthony Anderson",
-   "dek": "Back after three years, the show aired Nov. 27 on BET and CBS. Chaka Khan got the Classic Soul honor and closed the night; Tyla's \"Chanel\" won R&B/Soul Song of the Year, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Nov 28",
-   "url": "https://www.yahoo.com/entertainment/music/articles/tyla-partynextdoor-win-chaka-khan-164519567.html"
-  },
-  {
-   "sec": 12,
-   "title": "GTA VI's soundtrack is the first game album to top the Billboard 200",
-   "dek": "The 34-track set, with Cardi B, SZA and Travis Scott, debuted at No. 1 with 165,000 equivalent units, per Billboard and Luminate figures cited by That Grape Juice.",
-   "source": "That Grape Juice",
-   "date": "Nov 29",
-   "url": "https://thatgrapejuice.net/2026/11/billboard-200-gta-6-makes-history-as-first-video-game-soundtrack-to-hit-1/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1645523906738-eb84e7010695?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Andras Vas / Unsplash",
-    "link": "https://unsplash.com/photos/a-turntable-with-a-red-record-on-top-of-it-AMWr7ZGG8dE"
-   }
-  },
-  {
-   "sec": 13,
-   "title": "Black homeownership gap is wider than in 1970, NAREB report finds",
-   "dek": "NAREB's 2026 housing report puts Black homeownership at 44.6% vs. 74.3% for white households, a 29.7-point gap, up from 23.8 points in 1970, the Chicago Crusader reports from NAREB's summit.",
-   "source": "Chicago Crusader",
-   "date": "Nov 28",
-   "url": "https://chicagocrusader.com/black-leaders-warn-homeownership-gap-growing-wider-homeownership/"
-  },
-  {
-   "sec": 13,
-   "title": "Greenwood Bank closes all accounts and points members to DreamFi",
-   "dek": "Cards and transfers stopped after Nov. 19. Deposits stay at Coastal Community Bank until members move them or get a check; Ben Crump's DreamFi is the new partner, AfroTech reports.",
-   "source": "AfroTech",
-   "date": "Nov 23",
-   "url": "https://afrotech.com/greenwood-bank-announced-all-accounts-would-close-nov-19"
-  },
-  {
-   "sec": 14,
-   "pin": true,
-   "top": true,
-   "img": "img-14th",
-   "alt": "A still from 14th: two women talk across a desk in a wood-paneled office beside an American flag",
-   "credit": "Netflix / ARRAY",
-   "title": "Ava DuVernay's 14th is in select theaters now and streams on Netflix Dec. 4",
-   "dek": "Her follow-up to 13th traces more than 150 years of the 14th Amendment through 50-plus interviews. It opened in select theaters Nov. 27 after closing the New York Film Festival.",
-   "source": "Deadline",
-   "date": "Jul 16",
-   "url": "https://deadline.com/2026/07/ava-duvernay-netflix-citizenship-documentary-14-amendment-1236983852/"
-  },
-  {
-   "sec": 14,
-   "state": "NC",
-   "title": "Danielle Brooks joins Free Joan Little, a doc on a landmark 1975 acquittal",
-   "dek": "Brooks, who voices Little, and Sabrina Schmidt Gordon are executive producers of Yoruba Richen's short doc. Reel South and PBS North Carolina will distribute it, including on YouTube, Blex Media reports.",
-   "source": "Blex Media",
-   "date": "Nov 26",
-   "url": "https://blexmedia.com/free-joan-little-documentary-danielle-brooks-and-sabrina-schmidt-gordon-as-executive-producers/"
-  },
-  {
-   "sec": 15,
-   "state": "NY",
-   "img": "img-chaka-mba",
-   "alt": "Chaka Khan, eyes closed and smiling, holding a gold microphone in a gold sequined top, with the Melanin Beauty Awards seal",
-   "credit": "HelloBeautiful",
-   "title": "Melanin Beauty Awards honor Chaka Khan, Jackie Aina and Shontay Lundy",
-   "dek": "MadameNoire and HelloBeautiful held their first in-person edition Nov. 18 in New York. Black Girl Sunscreen's Lundy was named beauty founder of the year, MadameNoire reports of its own event.",
-   "source": "MadameNoire",
-   "date": "Nov 23",
-   "url": "https://madamenoire.com/1698110/melanin-beauty-awards-2026-recap/"
-  },
-  {
-   "sec": 15,
-   "title": "Consumer Reports finds trace lead in lipsticks, including a Black-owned brand",
-   "dek": "All 24 lipsticks tested passed the FDA draft limit of 10 ppm, but Mented Cosmetics' semi-matte averaged 1.64 ppm, above Washington state's 1.0 ppm cap, Word In Black reports.",
-   "source": "Word In Black",
-   "date": "Nov 25",
-   "url": "https://wordinblack.com/2026/11/consumer-reports-finds-there-is-still-a-little-lead-in-lipstick/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1625093742435-6fa192b6fb10?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Evangeline Sarney / Unsplash",
-    "link": "https://unsplash.com/photos/red-lipstick-on-white-surface-NnsqpLjiA94"
-   }
-  },
-  {
-   "sec": 16,
-   "img": "img-kevonstage",
-   "alt": "A scene from The Airport: a smiling pilot in uniform in the cockpit",
-   "credit": "The Airport / Tubi",
-   "title": "KevOnStage's improv sitcom The Airport lands on Tubi",
-   "dek": "All 10 episodes premiered Nov. 19. Kevin Fredricks leads a cast of more than 45 comedians and creators, including Tabitha Brown, Tony Baker and Spice Adams, That Grape Juice reports.",
-   "source": "That Grape Juice",
-   "date": "Nov 19",
-   "url": "https://thatgrapejuice.net/entertainment/2026/11/tv-trailer-kevonstages-the-airport-improv-comedy-series/",
-   "photo": {
-    "url": "https://images.pexels.com/photos/2425131/pexels-photo-2425131.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "credit": "Luis Quintero / Pexels",
-    "link": "https://www.pexels.com/photo/2425131/"
-   }
-  },
-  {
-   "sec": 16,
-   "title": "Druski's megachurch comedy Collect & Praise hits Netflix Dec. 1",
-   "dek": "The semi-scripted series, built from his viral pastor sketch, casts Druski as a money-hungry megachurch pastor and Mike Epps as his deacon. The trailer arrived Nov. 18, Complex reports.",
-   "source": "Complex",
-   "date": "Nov 18",
-   "url": "https://www.complex.com/pop-culture/a/jaelaniturnerwilliams/druski-collect-praise-trailer-netflix",
-   "photo": {
-    "url": "https://images.pexels.com/photos/2925312/pexels-photo-2925312.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "credit": "cottonbro studio / Pexels",
-    "link": "https://www.pexels.com/photo/man-holding-film-camera-2925312/"
-   }
-  },
-  {
-   "sec": 17,
-   "state": "GA",
-   "title": "Thanksgiving food giveaways reach metro Atlanta during Feast Week",
-   "dek": "The Arena at Southlake set food-box giveaways Nov. 23 in downtown Atlanta and Nov. 24 in Morrow, aiming to serve 750-plus residents downtown, before a D-Nice residency, Black Enterprise reports.",
-   "source": "Black Enterprise",
-   "date": "Nov 17",
-   "url": "https://www.blackenterprise.com/d-nice-arena-at-southlake-feast-week/"
-  },
-  {
-   "sec": 17,
-   "state": "TN",
-   "title": "A South Memphis pastor's organic farm grows into a food hub",
-   "dek": "The Rev. Marlon Foster's Green Leaf Learning Farm, the area's only USDA-certified organic farm, anchors cooking classes, a cafe and an Organic Market that opened Oct. 30, Capital B reports.",
-   "source": "Capital B",
-   "date": "Nov 24",
-   "url": "https://capitalbnews.org/south-memphis-farm-food-community/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1788122290883-6587385ffb8c?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Bernd Dittrich / Unsplash",
-    "link": "https://unsplash.com/photos/parallel-rows-of-green-crops-f8Yj2_dxZJk"
-   }
-  },
-  {
-   "sec": 18,
-   "state": "NY",
-   "title": "Brooklyn's Free Black Women's Library grows amid book bans",
-   "dek": "OlaRonke Akinmowo's book-for-a-book library now holds 5,000-plus titles by Black women and nonbinary writers and has launched its first paid fellowship, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Nov 25",
-   "url": "https://thegrio.com/2026/11/25/in-an-era-of-book-bans-and-dei-rollbacks-the-free-black-womens-library-is-thriving/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1499447155021-4907f71b9ef5?auto=format&fit=crop&w=1200&q=80",
-    "credit": "CHUTTERSNAP / Unsplash",
-    "link": "https://unsplash.com/photos/stack-of-books-on-bookshelf-inside-library-984e1Fk4E04"
-   }
-  },
-  {
-   "sec": 18,
-   "title": "Big Joanie's Stephanie Phillips writes Black artists back into alt music",
-   "dek": "Her book We Were Here (Da Capo) traces Black alternative music from Sister Rosetta Tharpe and Little Richard to Bad Brains and Vaginal Davis, she told The Boston Globe.",
-   "source": "The Boston Globe",
-   "date": "Nov 17",
-   "url": "https://www.bostonglobe.com/2026/11/17/arts/we-were-here-history-black-people-alternative-music/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1759080896888-8e737ebd1e68?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Skye Goosney / Unsplash",
-    "link": "https://unsplash.com/photos/close-up-of-a-guitar-fretboard-and-strings-AP3A8vVTbKI"
-   }
-  },
-  {
-   "sec": 12,
-   "q": true,
-   "title": "Pandora launches AGENDA, an R&B station centering queer artists",
-   "dek": "Built by SiriusXM/Pandora R&B programming head Akim Bryant, the station launched Nov. 25 with music and commentary from artists including Kehlani, Syd and Durand Bernarr, GAYE Magazine reports.",
-   "source": "GAYE Magazine",
-   "date": "Nov 25",
-   "url": "https://www.gayemagazine.com/pandora-launches-agenda-a-dedicated-rb-station-centering-queer-artists-culture/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1767474365536-ef81bfa24c8a?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Jacob Hodgson / Unsplash",
-    "link": "https://unsplash.com/photos/vintage-microphone-in-a-recording-studio-Jymh4EctxLs"
-   }
-  },
-  {
-   "sec": 10,
-   "q": true,
-   "title": "Tevon Blair's Vote HBCU keeps student organizing going after the vote",
-   "dek": "The Dillard alum leads Xceleader's nonpartisan Vote HBCU, which runs voter education and campus fellows. GAYE Magazine profiles his mentoring of students, including a Black queer Hampton fellow.",
-   "source": "GAYE Magazine",
-   "date": "Nov 22",
-   "url": "https://www.gayemagazine.com/tevon-blair-is-building-hbcu-political-power-beyond-election-day/"
-  },
-  {
-   "sec": 14,
-   "q": true,
-   "img": "img-pvalley",
-   "alt": "A scene from P-Valley in a dressing room lit by a glowing mirror frame",
-   "credit": "P-Valley",
-   "title": "Toni Bryce on P-Valley's final season and Black trans visibility",
-   "dek": "Bryce, a Black trans performer, plays house mother Nineveh. The Starz drama's nine-episode final season starts Dec. 4 with two episodes, GAYE Magazine reports.",
-   "source": "GAYE Magazine",
-   "date": "Nov 21",
-   "url": "https://www.gayemagazine.com/toni-bryce-talks-p-valley-season-3-black-trans-visibility-embracing-her-body/"
-  },
-  {
-   "sec": 14,
-   "q": true,
-   "state": "CA",
-   "img": "img-lena-waithe",
-   "alt": "Lena Waithe in a gray ribbed turtleneck, with braided hair and gold earrings, against a warm ochre backdrop",
-   "credit": "Chris Lowe",
-   "title": "Lena Waithe's Around the Table readings spotlight Black masc writers",
-   "dek": "Waithe's new monthly Los Angeles series stages original scripts as live readings. GAYE Magazine profiles her chief of staff, Brooklynn Fields, whose co-written script the LET OUT was read Nov. 19.",
-   "source": "GAYE Magazine",
-   "date": "Nov 19",
-   "url": "https://www.gayemagazine.com/lena-waithe-makes-room-for-a-more-black-masc-hollywood-featuring-brooklynn-fields-as-a-writer-to-watch/"
-  },
-  {
-   "sec": 12,
-   "q": true,
-   "pin": true,
-   "featured": true,
-   "yt": "ibwAPHPEF6w",
-   "vidTitle": "Durand Bernarr · Soul Train Awards 2026",
-   "title": "Durand Bernarr gets the Soul Personified honor at the Soul Train Awards",
-   "dek": "The Grammy-winning queer R&B singer, who won Best Progressive R&B Album for Bloom, performed at the Nov. 27 show in Chicago, which aired on BET and CBS, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Nov 28",
-   "state": "IL",
-   "url": "https://www.yahoo.com/entertainment/music/articles/tyla-partynextdoor-win-chaka-khan-164519567.html",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1747933891351-4c98829866b9?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Mona Rivas / Unsplash",
-    "link": "https://unsplash.com/photos/microphone-on-a-stage-ready-to-perform-hQf5S42jIjQ"
-   }
-  }
- ],
- "regional": [
-  {
-   "sec": 1,
-   "state": "DC",
-   "title": "D.C. sues a developer over 36 vacant Ward 8 apartments",
-   "dek": "AG Brian Schwalb says the owner got city-backed loans to rehab the buildings and keep 18 units affordable but fixed none; 94 code violations remain, The Washington Informer reports.",
-   "source": "The Washington Informer",
-   "date": "Nov 23",
-   "url": "https://www.washingtoninformer.com/dc-developer-affordable-housing-lawsuit/"
-  },
-  {
-   "sec": 5,
-   "state": "PA",
-   "title": "Philadelphia group sues to restore the President's House slavery exhibit",
-   "dek": "Avenging the Ancestors Coalition and The Black Journey say the National Park Service's replacement panels erase the nine people George Washington enslaved there. Officials defend the panels, the Tribune reports.",
-   "source": "The Philadelphia Tribune",
-   "date": "Nov 23",
-   "url": "https://www.phillytrib.com/news/local_news/philly-based-group-sues-trump-administration-for-removing-slavery-panels-in-long-running-legal-dispute/article_e4f71b0d-cae0-489c-afb9-d42798af55a5.html"
-  },
-  {
-   "sec": 10,
-   "state": "AL",
-   "title": "Birmingham school board extends Superintendent Mark Sullivan to 2030",
-   "dek": "The two-year extension follows a meets-expectations rating of 3.1 out of 4 and the district's record-high state report card score of 79, The Birmingham Times reports.",
-   "source": "The Birmingham Times",
-   "date": "Nov 24",
-   "url": "https://www.birminghamtimes.com/2026/11/birmingham-board-of-education-extends-superintendent-dr-mark-sullivans-contract/"
-  },
-  {
-   "sec": 13,
-   "state": "TN",
-   "title": "Memphis council delays MLGW rate hikes and backs a water bill relief plan",
-   "dek": "The vote on gas and water increases moved to Dec. 8. A $1.3 million-a-year relief program could help 7,000 to 27,000 low-income families, the Tri-State Defender reports.",
-   "source": "Tri-State Defender",
-   "date": "Nov 25",
-   "url": "https://tri-statedefender.com/council-pauses-on-mlgw-rate-hikes-approves-bill-relief-program-for-low-income-ratepayers/11/25/"
-  },
-  {
-   "sec": 12,
-   "state": "MO",
-   "title": "Leslie Odom Jr. brings his Christmas Tour to St. Louis Dec. 2",
-   "dek": "The Tony and Grammy winner plays Stifel Theatre at 8 p.m. with songs from his two Christmas albums and Hamilton favorites, on an 18-city tour, The St. Louis American reports.",
-   "source": "The St. Louis American",
-   "date": "Nov 28",
-   "url": "https://www.stlamerican.com/entertainment/leslie-odom-jr-hopes-to-help-st-louis-make-a-holiday-memory/"
-  },
-  {
-   "sec": 2,
-   "state": "MO",
-   "title": "Clayton server says she was fired after filming a police encounter",
-   "dek": "Janea West, a mother of three, recorded officers with a woman outside Peel Wood Fired Pizza. Peel cited its phone and social media rules; police say they sought no discipline, The St. Louis American reports.",
-   "source": "The St. Louis American",
-   "date": "Nov 27",
-   "url": "https://www.stlamerican.com/news/community-news/she-recorded-police-then-lost-her-job/"
-  },
-  {
-   "sec": 2,
-   "state": "TX",
-   "title": "Dallas builder Royce Colley opens doors for aspiring Black builders",
-   "dek": "Dallas Weekly's Best of Black Dallas profile notes Black owners were 1.7% of U.S. construction firms with employees in 2022, per Brookings and Census data cited in the piece.",
-   "source": "Dallas Weekly",
-   "date": "Nov 25",
-   "url": "https://dallasweekly.com/2026/11/building-black-owned-construction-wealth/"
-  },
-  {
-   "sec": 8,
-   "state": "TX",
-   "title": "Texas Southern fires football coach Cris Dishman after a 3-8 season",
-   "dek": "Dishman went 14-17 in three seasons at the SWAC school and is owed $319,000 for his last contract year. TSU plans a national search, the Houston Defender reports.",
-   "source": "Houston Defender",
-   "date": "Nov 23",
-   "url": "https://defendernetwork.com/sports/college-sports/texas-southern-fires-coach-dishman/"
-  },
-  {
-   "sec": 1,
-   "state": "CA",
-   "title": "Brotherhood Crusade hands out Thanksgiving meals in the rain in South L.A.",
-   "dek": "The group's drive-through Grab and Go on Nov. 19 at Algin Sutton Recreation Center gave out turkeys and meal items, with gift cards for the first 500 cars, the Los Angeles Sentinel reports.",
-   "source": "Los Angeles Sentinel",
-   "date": "Nov 25",
-   "url": "https://lasentinel.net/rain-couldnt-stop-the-giving-brotherhood-crusade-brings-thanksgiving-cheer-to-l-a-families.html"
-  },
-  {
-   "sec": 1,
-   "state": "WA",
-   "title": "Byrd Barr Place gives out 1,500 turkeys as Seattle food needs grow",
-   "dek": "The Central District nonprofit's Nov. 21 giveaway grew from 1,000 turkeys last year. CEO Angela Griffin says demand is rising with housing and utility costs, The Seattle Medium reports.",
-   "source": "The Seattle Medium",
-   "date": "Nov 25",
-   "url": "https://seattlemedium.com/byrd-barr-place-distributes-1500-turkeys-as-thanksgiving-food-needs-grow/"
-  }
- ],
- "weekly": [
-  {
-   "sec": 0,
-   "state": "GA",
-   "title": "Georgia's first Black agriculture commissioner-elect faces a backlash",
-   "dek": "Democrat Katherine Juhan-Arnold won 53% to 46%. Since then a bakery owner's son posted a racist remark and a farmer petitioned lawmakers to probe her credentials, Capital B reports.",
-   "source": "Capital B",
-   "date": "Nov 23",
-   "url": "https://capitalbnews.org/katherine-juhan-arnold-georgia-agriculture-commissioner/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1760635165251-5a3a81425a89?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Richard Burlton / Unsplash",
-    "link": "https://unsplash.com/photos/tractor-in-a-field-with-trees-and-crops-pHbYmzEiVAc"
-   }
-  },
-  {
-   "sec": 3,
-   "state": "LA",
-   "img": "img-essencefest",
-   "alt": "Giant striped ESSENCE letters on the ESSENCE Stage at the 30th ESSENCE Festival of Culture in New Orleans",
-   "credit": "ESSENCE",
-   "title": "ESSENCE Fest will leave New Orleans in 2027 after 33 years",
-   "dek": "Owner Sundial Media Group says talks on a multiyear deal failed. Mayor Helena Moreno cited unpaid local vendors and says a Black-led festival will take its place, That Grape Juice reports.",
-   "source": "That Grape Juice",
-   "date": "Nov 25",
-   "url": "https://thatgrapejuice.net/2026/11/essence-festival-of-culture-is-leaving-new-orleans-after-33-years/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1568693059993-a239b9cd4957?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Rosie Kerr / Unsplash",
-    "link": "https://unsplash.com/photos/brown-and-gray-3-story-building-nUkxLPE5Fto"
-   }
-  },
-  {
-   "sec": 4,
-   "title": "Federal cuts halt Alzheimer's research focused on Black Americans",
-   "dek": "NIH ended a four-year Pittsburgh study in the Hill and Homewood near its final year, and an Emory study on racism's effects needs $2.3 million to finish, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Nov 23",
-   "url": "https://thegrio.com/2026/11/23/black-alzheimers-research-funding-cuts/"
-  },
-  {
-   "sec": 13,
-   "title": "Greenwood Bank closes all accounts and points members to DreamFi",
-   "dek": "Cards and transfers stopped after Nov. 19. Deposits stay at Coastal Community Bank until members move them or get a check; Ben Crump's DreamFi is the new partner, AfroTech reports.",
-   "source": "AfroTech",
-   "date": "Nov 23",
-   "url": "https://afrotech.com/greenwood-bank-announced-all-accounts-would-close-nov-19"
-  }
- ],
- "monthly": [
-  {
-   "sec": 0,
-   "q": true,
-   "title": "Jaelynn Scott wins a Washington House seat, a first for Black trans women",
-   "dek": "Scott took about 87% of the vote in Seattle's 37th District. Gaye Magazine reports she is the first openly Black transgender woman elected to a state legislature.",
-   "source": "Gaye Magazine",
-   "date": "Nov 6",
-   "url": "https://www.gayemagazine.com/jaelynn-scott-makes-history-as-first-openly-black-transgender-state-legislator-elected-in-u-s-history/"
-  },
-  {
-   "sec": 1,
-   "state": "SC",
-   "title": "Charleston opens a memorial to the Emanuel Nine at Mother Emanuel",
-   "dek": "The 6,000-square-foot stone memorial beside the church opens Nov. 14 with a 9 a.m. public ceremony. TheGrio reports it cost $20 million, funded mostly by donations.",
-   "source": "TheGrio",
-   "date": "Nov 13",
-   "url": "https://thegrio.com/2026/11/13/emanuel-nine-memorial-erected-mother-emanuel-ame-church/"
-  },
-  {
-   "sec": 8,
-   "title": "Valkyries-Dream Finals draws the WNBA's biggest audience since 1999",
-   "dek": "The seven-game series against the Atlanta Dream averaged 1.88 million viewers, up 30% from 2025, the league says. Game 7 drew 3.3 million, a record for a WNBA playoff game.",
-   "source": "WNBA",
-   "date": "Nov 4",
-   "img": "img-wnba",
-   "alt": "An Atlanta Dream player defends as a Golden State Valkyries player drives to the basket",
-   "credit": "Getty Images",
-   "url": "https://www.wnba.com/news/2026-wnba-finals-most-watched-since-1999"
-  },
-  {
-   "sec": 13,
-   "title": "Black family wealth fell 25% as U.S. wealth rose, Fed survey shows",
-   "dek": "Median Black family net worth dropped from $49,100 to $36,800 between 2022 and 2025, the only group to fall, per the Federal Reserve survey, The Community Voice reports.",
-   "source": "The Community Voice",
-   "date": "Nov 14",
-   "url": "https://www.communityvoiceks.com/2026/11/14/black-family-wealth-decline-2025/",
-   "photo": {
-    "url": "https://images.pexels.com/photos/210705/pexels-photo-210705.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "credit": "Pixabay / Pexels",
-    "link": "https://www.pexels.com/photo/banknotes-and-coins-beside-gray-safety-box-210705/"
-   }
-  }
- ]
+  "updated": "2026-11-30",
+  "lead": 6,
+  "stories": [
+    {
+      "sec": 0,
+      "state": "GA",
+      "title": "Georgia's first Black agriculture commissioner-elect faces a backlash",
+      "dek": "Democrat Katherine Juhan-Arnold won 53% to 46%. Since then a bakery owner's son posted a racist remark and a farmer petitioned lawmakers to probe her credentials, Capital B reports.",
+      "source": "Capital B",
+      "date": "Nov 23",
+      "url": "https://capitalbnews.org/katherine-juhan-arnold-georgia-agriculture-commissioner/",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1760635165251-5a3a81425a89?auto=format&fit=crop&w=1200&q=80",
+        "credit": "Richard Burlton / Unsplash",
+        "link": "https://unsplash.com/photos/tractor-in-a-field-with-trees-and-crops-pHbYmzEiVAc"
+      }
+    },
+    {
+      "sec": 0,
+      "state": "IN",
+      "title": "Indiana Democrats vow to tackle costs and SNAP cuts in the new Congress",
+      "dek": "Reps. Andre Carson, Frank Mrvan and J.D. Ford say affordability and food aid top their list. About 82,000 fewer Hoosiers got SNAP in June than last October, Capital B Gary reports, citing state data.",
+      "source": "Capital B",
+      "date": "Nov 25",
+      "url": "https://gary.capitalbnews.org/congress-democrats-assistance-programs/",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1751151950056-cfaf797f4653?auto=format&fit=crop&w=1200&q=80",
+        "credit": "Zoshua Colah / Unsplash",
+        "link": "https://unsplash.com/photos/shopping-cart-filled-in-a-large-grocery-store-421nTYTZLSI"
+      }
+    },
+    {
+      "sec": 1,
+      "state": "MO",
+      "title": "St. Louis nonprofit has helped 440 Black families buy homes",
+      "dek": "Fair Access to Mortgages gives $3,000 to $8,000 toward down payments and closing costs. It says families who've owned a year gained about $30,000 in net worth on average, The St. Louis American reports.",
+      "source": "The St. Louis American",
+      "date": "Nov 25",
+      "url": "https://www.stlamerican.com/news/celebrating-400-black-homeowners/",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1683727882125-ae1fd1af94a1?auto=format&fit=crop&w=1200&q=80",
+        "credit": "tommao wang / Unsplash",
+        "link": "https://unsplash.com/photos/a-row-of-houses-with-trees-in-front-of-them-SmZdOzrlmv8"
+      }
+    },
+    {
+      "sec": 1,
+      "title": "Jrue and Lauren Holiday's $5.3M fund sparks $3M more for Black founders",
+      "dek": "Black-owned businesses and Black-led nonprofits backed by the couple's social impact fund have since raised over $3 million in follow-on funding, per the fund, AfroTech reports.",
+      "source": "AfroTech",
+      "date": "Nov 24",
+      "url": "https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1642659904662-21a2b47d4429?auto=format&fit=crop&w=1200&q=80",
+        "credit": "Dominique Shaw / Unsplash",
+        "link": "https://unsplash.com/photos/a-neon-open-sign-in-the-window-of-a-store-YxWSZhJDX3E"
+      }
+    },
+    {
+      "sec": 2,
+      "title": "Christin Marie Nichols on growing a TikTok Shop jewelry hit",
+      "dek": "Nichols says listening to customers built Christin Marie Studio, which AfroTech calls one of TikTok Shop's top-selling jewelry brands. She says it has passed its goals, mostly through organic growth.",
+      "source": "AfroTech",
+      "date": "Nov 27",
+      "url": "https://afrotech.com/christin-marie-nichols-grew-one-of-tiktok-shops-top-jewelry-brands",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1611107683227-e9060eccd846?auto=format&fit=crop&w=1200&q=80",
+        "credit": "Syed F Hashemi / Unsplash",
+        "link": "https://unsplash.com/photos/gold-chain-necklace-on-white-surface-aldDZePniqg"
+      }
+    },
+    {
+      "sec": 2,
+      "state": "VT",
+      "title": "Vermont nursing home to pay $450K over racist abuse of Black workers",
+      "dek": "Elderwood at Burlington settled an EEOC suit for six Black nurses and aides who faced slurs and assaults from residents. The companies deny the claims and admit no liability, TheGrio reports.",
+      "source": "TheGrio",
+      "date": "Nov 25",
+      "url": "https://thegrio.com/2026/11/25/elderwood-racial-harassment-lawsuit-settlement/"
+    },
+    {
+      "sec": 3,
+      "state": "LA",
+      "img": "img-essencefest",
+      "alt": "Giant striped ESSENCE letters on the ESSENCE Stage at the 30th ESSENCE Festival of Culture in New Orleans",
+      "credit": "ESSENCE",
+      "title": "ESSENCE Fest will leave New Orleans in 2027 after 33 years",
+      "dek": "Owner Sundial Media Group says talks on a multiyear deal failed. Mayor Helena Moreno cited unpaid local vendors and says a Black-led festival will take its place, That Grape Juice reports.",
+      "source": "That Grape Juice",
+      "date": "Nov 25",
+      "url": "https://thatgrapejuice.net/2026/11/essence-festival-of-culture-is-leaving-new-orleans-after-33-years/",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1568693059993-a239b9cd4957?auto=format&fit=crop&w=1200&q=80",
+        "credit": "Rosie Kerr / Unsplash",
+        "link": "https://unsplash.com/photos/brown-and-gray-3-story-building-nUkxLPE5Fto"
+      }
+    },
+    {
+      "sec": 3,
+      "title": "Benin asks France to return 35 royal treasures, including a Gou sculpture",
+      "dek": "The request centers on an iron vodun figure French forces seized in 1892. A bilateral committee will review it under France's new restitution law, a process that may take two years, TheGrio reports.",
+      "source": "TheGrio",
+      "date": "Nov 27",
+      "url": "https://thegrio.com/2026/11/27/benin-france-african-artifact-repatriation/"
+    },
+    {
+      "sec": 4,
+      "title": "The Black-white death rate gap has narrowed sharply since 1993, study finds",
+      "dek": "An American Cancer Society-led study in Annals of Internal Medicine found excess deaths among Black adults fell 56% for men and 68% for women, though gaps in maternal deaths and homicide persist.",
+      "source": "American Cancer Society",
+      "date": "Nov 23",
+      "url": "https://pressroom.cancer.org/decrease-in-black-white-mortality-gap"
+    },
+    {
+      "sec": 4,
+      "state": "PA",
+      "title": "CHOP study ties neighborhood deprivation to early childhood delays",
+      "dek": "A CHOP and Penn study of Philadelphia families in JAMA found kids in more deprived areas had more developmental and behavioral concerns, strongest among Black and multiracial kids. It shows links, not cause.",
+      "source": "The Philadelphia Tribune",
+      "date": "Nov 25",
+      "url": "https://www.phillytrib.com/news/local_news/chop-study-links-autism-developmental-delays-to-disadvantaged-neighborhoods/article_84b01891-70a4-4410-b036-c414b02e4879.html"
+    },
+    {
+      "sec": 5,
+      "pin": true,
+      "featured": true,
+      "state": "NC",
+      "img": "img-douglas-tubman",
+      "alt": "Aaron Douglas's 1931 Harriet Tubman painting: blue-green silhouettes, a central figure raising arms with broken chains",
+      "credit": "Sotheby's",
+      "yt": "s-3VQTWbqUQ",
+      "vidTitle": "Kasi Lemmons on Aaron Douglas' Harriet Tubman",
+      "fbCredit": "Sotheby's",
+      "title": "Aaron Douglas's Harriet Tubman painting sells for $14.4M at Sotheby's",
+      "dek": "Bennett College sold the 1931 work, far above a $2.5M-$3.5M estimate, to fund a women's health initiative. Some students and alumni opposed the sale, Black Enterprise reports.",
+      "source": "Black Enterprise",
+      "date": "Nov 19",
+      "url": "https://www.blackenterprise.com/aaron-douglas-harriet-tubman-sotheby-auction/",
+      "photo": {
+        "url": "https://images.pexels.com/photos/14638945/pexels-photo-14638945.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "credit": "Wellington Silva / Pexels",
+        "link": "https://www.pexels.com/photo/people-taking-photos-of-the-painting-hanging-on-the-wall-14638945/"
+      }
+    },
+    {
+      "sec": 5,
+      "title": "Playbill apologizes for a George Floyd musical casting notice",
+      "dek": "Playbill pulled the job-board listing and says it is reviewing approvals after criticism, including from Viola Davis. Producer Busted Broadway calls the show satire, Black Enterprise reports.",
+      "source": "Black Enterprise",
+      "date": "Nov 24",
+      "url": "https://www.blackenterprise.com/viola-davis-george-floyd-musical-playbill-apologizes/"
+    },
+    {
+      "sec": 6,
+      "state": "FL",
+      "title": "Eatonville data center drops its promise of free home Wi-Fi",
+      "dek": "HostDime's CEO says free home Wi-Fi for the historic Black town is no longer sustainable; it now offers public Wi-Fi, and promised scholarships are unclear, Capital B reports.",
+      "source": "Capital B",
+      "date": "Nov 23",
+      "url": "https://capitalbnews.org/data-centers-eatonville-florida-hungerford/"
+    },
+    {
+      "sec": 6,
+      "state": "NC",
+      "title": "Raleigh renter evicted after an AI chatbot okayed a late-rent extension",
+      "dek": "Laura Mack got an email extension on nearly $4,000 in back rent from the complex's chatbot, then an eviction notice. The landlord says the bot acted without its knowledge, AfroTech reports, citing WRAL.",
+      "source": "AfroTech",
+      "date": "Nov 25",
+      "url": "https://afrotech.com/ai-chatbot-rent-eviction-north-carolina"
+    },
+    {
+      "sec": 7,
+      "img": "img-gta-janelle",
+      "alt": "Janelle James smiling beside the Grand Theft Auto VI logo",
+      "credit": "Janelle James: ESSENCE · GTA VI logo: Rockstar Games",
+      "title": "GTA VI is out, with Black stars voicing roles and hosting its radio",
+      "dek": "Janelle James hosts and co-wrote an in-game radio show, TLC runs an R&B station and Burna Boy hosts an Afrobeats one in the Nov. 19 release, TheGrio reports.",
+      "source": "TheGrio",
+      "date": "Nov 20",
+      "url": "https://thegrio.com/2026/11/20/gta-vi-is-finally-here-and-filled-with-celebrity-appearances-here-are-some-notable-ones/"
+    },
+    {
+      "sec": 7,
+      "title": "The Doux's Maya Smith turns salon life into a Roblox tycoon game",
+      "dek": "My Salon Empire, built with her family, had about 5.2 million visits by mid-November and hit No. 7 on Roblox's top brand games chart in its first month, Black Girl Gamers reports.",
+      "source": "Black Girl Gamers",
+      "date": "Nov 29",
+      "url": "https://www.theblackgirlgamers.com/articles/the-douxs-maya-smith-on-my-salon-empire-your-clients-are-your-boss/"
+    },
+    {
+      "sec": 8,
+      "state": "CA",
+      "img": "img-sparks-ogwumike",
+      "alt": "Nneka Ogwumike #30 of the Los Angeles Sparks celebrates after the game against the New York Liberty at Crypto.com Arena on June 21, 2026, in Los Angeles",
+      "credit": "Melina Pizano/Getty Images via Forbes",
+      "title": "Kwanza Jones and José Feliciano near a record $750M Sparks purchase",
+      "dek": "Citing Sportico, TheGrio reports the couple is close to buying the WNBA's Los Angeles Sparks from Mark Walter. The deal is not final; it would top the $300 million paid for the Sun.",
+      "source": "TheGrio",
+      "date": "Nov 19",
+      "url": "https://thegrio.com/2026/11/19/kwanza-jones-jose-feliciano-wnba-los-angeles-sparks-deal/",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1559369064-c4d65141e408?auto=format&fit=crop&w=1200&q=80",
+        "credit": "Patrick Schöpflin / Unsplash",
+        "link": "https://unsplash.com/photos/basketball-court-hEQpoeUuJXA"
+      }
+    },
+    {
+      "sec": 8,
+      "pin": true,
+      "featured": true,
+      "img": "img-wutang",
+      "alt": "Wu-Tang Clan members in Detroit Lions jackets and jerseys perform under blue stage lights at Ford Field, above a crowd in Wu-Tang Detroit Lions hoodies",
+      "credit": "Detroit News",
+      "title": "Wu-Tang Clan rocks Ford Field at the Lions' Thanksgiving halftime show",
+      "dek": "Raekwon, Method Man and the Clan ran through \"Protect Ya Neck\" and \"C.R.E.A.M.\" in Lions gear at Bears-Lions. Eminem and Paul Rosenberg produced; VICE calls it Super Bowl-worthy. Watch on YouTube.",
+      "source": "VICE",
+      "date": "Nov 26",
+      "state": "MI",
+      "url": "https://www.youtube.com/watch?v=ls16zfFhBM0"
+    },
+    {
+      "sec": 9,
+      "state": "TN",
+      "title": "Selling Memphis host Mitanní Spruill-LeSueur named a Peabody duckmaster",
+      "dek": "The real estate founder and host led the Peabody Memphis hotel's daily duck march as honorary duckmaster, an honor Oprah Winfrey has also held, the Tri-State Defender reports.",
+      "source": "Tri-State Defender",
+      "date": "Nov 28",
+      "url": "https://tri-statedefender.com/real-estate-maven-thrilled-to-serve-as-peabody-hotels-honorary-duckmaster/11/28/"
+    },
+    {
+      "sec": 9,
+      "state": "TX",
+      "img": "img-melanie-dolls",
+      "alt": "A woman kneels beside a smiling girl in a pink vest at an H-E-B store display, holding a boxed Melanie doll while the girl holds a picture book",
+      "credit": "The Melanie Dolls",
+      "title": "The Melanie Dolls land on H-E-B shelves in Houston",
+      "dek": "Founder Datreese Thomas, 27, says H-E-B told her it's the retailer's first direct-delivery vendor selling Black dolls. She is seeking $5 million to expand, AfroTech reports.",
+      "source": "AfroTech",
+      "date": "Nov 16",
+      "url": "https://afrotech.com/the-melanie-dolls-now-sold-at-the-h-e-b-on-macgregor-houston"
+    },
+    {
+      "sec": 10,
+      "title": "Student homelessness hits a record, with Black students a quarter of the total",
+      "dek": "National Center for Homeless Education data show 1.55 million homeless students in 2024-25, up 13.1% in two years; 25.4% are Black. Some states identified fewer students after aid ended, AfroTech reports.",
+      "source": "AfroTech",
+      "date": "Nov 25",
+      "url": "https://afrotech.com/black-and-hispanic-children-and-youth-experiencing-most-homelessness"
+    },
+    {
+      "sec": 10,
+      "state": "DC",
+      "title": "HBCU First LOOK festival awards $8,500 to student filmmakers",
+      "dek": "FAMU's Jada Davis won the $5,000 top prize for a doc on Black landownership at the Howard University festival, which drew 450-plus entries, Black Enterprise reports. Howard and Coppin State students also won.",
+      "source": "Black Enterprise",
+      "date": "Nov 24",
+      "url": "https://www.blackenterprise.com/hbcu-first-look-awards-8-5k-to-student-filmmakers-while-building-career-connections/",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1483006117034-88fb35988047?auto=format&fit=crop&w=1200&q=80",
+        "credit": "Ethan Robertson / Unsplash",
+        "link": "https://unsplash.com/photos/black-and-gray-folding-camera-nwfuaYecNUs"
+      }
+    },
+    {
+      "sec": 11,
+      "state": "AL",
+      "title": "Tuskegee engineers win an HBCU energy hackathon with a solar resilience hub",
+      "dek": "Their Red Tail Energy plan would turn a campus hall into an outage shelter with solar and battery storage, winning $7,500 at the American Association of Blacks in Energy event, US Black Engineer reports.",
+      "source": "US Black Engineer",
+      "date": "Nov 25",
+      "url": "https://www.blackengineer.com/news-2/students-showcase-energy-innovation-at-hackathon/",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1762960504300-1bcbdd8d9e53?auto=format&fit=crop&w=1200&q=80",
+        "credit": "Yuma Solar / Unsplash",
+        "link": "https://unsplash.com/photos/two-solar-panels-on-a-rooftop-with-trees-9ND1lAljXHU"
+      }
+    },
+    {
+      "sec": 11,
+      "state": "MD",
+      "title": "Morgan State touts a new AI degree at a Baltimore tech conference",
+      "dek": "At CCG's AI NEXTGEN America conference, Morgan State's Paul Wang described its new bachelor's in AI, and Maryland lawmakers outlined a state AI workforce framework, US Black Engineer reports.",
+      "source": "US Black Engineer",
+      "date": "Nov 29",
+      "url": "https://www.blackengineer.com/news-2/responsible-ai-education-and-workforce-readiness/"
+    },
+    {
+      "sec": 12,
+      "pin": true,
+      "featured": true,
+      "img": "img-sta26-host",
+      "alt": "Soul Train Awards 2026 key art: host Anthony Anderson in a black suit and tie beside the BET Soul Train Awards logo, with the Nov. 27 CBS and BET air date",
+      "credit": "BET / Soul Train Awards",
+      "title": "The Soul Train Awards came back home to Chicago, hosted by Anthony Anderson",
+      "dek": "Back after three years, the show aired Nov. 27 on BET and CBS. Chaka Khan got the Classic Soul honor and closed the night; Tyla's \"Chanel\" won R&B/Soul Song of the Year, TheGrio reports.",
+      "source": "TheGrio",
+      "date": "Nov 28",
+      "url": "https://www.yahoo.com/entertainment/music/articles/tyla-partynextdoor-win-chaka-khan-164519567.html"
+    },
+    {
+      "sec": 12,
+      "title": "GTA VI's soundtrack is the first game album to top the Billboard 200",
+      "dek": "The 34-track set, with Cardi B, SZA and Travis Scott, debuted at No. 1 with 165,000 equivalent units, per Billboard and Luminate figures cited by That Grape Juice.",
+      "source": "That Grape Juice",
+      "date": "Nov 29",
+      "url": "https://thatgrapejuice.net/2026/11/billboard-200-gta-6-makes-history-as-first-video-game-soundtrack-to-hit-1/",
+      "img": "img-gta-album",
+      "alt": "Grand Theft Auto VI: The Album cover: neon script over a pink sunset, palm trees and a skyline, with Lucia and Jason in front",
+      "credit": "Rockstar"
+    },
+    {
+      "sec": 13,
+      "title": "Black homeownership gap is wider than in 1970, NAREB report finds",
+      "dek": "NAREB's 2026 housing report puts Black homeownership at 44.6% vs. 74.3% for white households, a 29.7-point gap, up from 23.8 points in 1970, the Chicago Crusader reports from NAREB's summit.",
+      "source": "Chicago Crusader",
+      "date": "Nov 28",
+      "url": "https://chicagocrusader.com/black-leaders-warn-homeownership-gap-growing-wider-homeownership/"
+    },
+    {
+      "sec": 13,
+      "title": "Greenwood Bank closes all accounts and points members to DreamFi",
+      "dek": "Cards and transfers stopped after Nov. 19. Deposits stay at Coastal Community Bank until members move them or get a check; Ben Crump's DreamFi is the new partner, AfroTech reports.",
+      "source": "AfroTech",
+      "date": "Nov 23",
+      "url": "https://afrotech.com/greenwood-bank-announced-all-accounts-would-close-nov-19"
+    },
+    {
+      "sec": 14,
+      "pin": true,
+      "top": true,
+      "img": "img-14th",
+      "alt": "A still from 14th: two women talk across a desk in a wood-paneled office beside an American flag",
+      "credit": "Netflix / ARRAY",
+      "title": "Ava DuVernay's 14th is in select theaters now and streams on Netflix Dec. 4",
+      "dek": "Her follow-up to 13th traces more than 150 years of the 14th Amendment through 50-plus interviews. It opened in select theaters Nov. 27 after closing the New York Film Festival.",
+      "source": "Deadline",
+      "date": "Jul 16",
+      "url": "https://deadline.com/2026/07/ava-duvernay-netflix-citizenship-documentary-14-amendment-1236983852/"
+    },
+    {
+      "sec": 14,
+      "state": "NC",
+      "title": "Danielle Brooks joins Free Joan Little, a doc on a landmark 1975 acquittal",
+      "dek": "Brooks, who voices Little, and Sabrina Schmidt Gordon are executive producers of Yoruba Richen's short doc. Reel South and PBS North Carolina will distribute it, including on YouTube, Blex Media reports.",
+      "source": "Blex Media",
+      "date": "Nov 26",
+      "url": "https://blexmedia.com/free-joan-little-documentary-danielle-brooks-and-sabrina-schmidt-gordon-as-executive-producers/"
+    },
+    {
+      "sec": 15,
+      "state": "NY",
+      "img": "img-chaka-mba",
+      "alt": "Chaka Khan, eyes closed and smiling, holding a gold microphone in a gold sequined top, with the Melanin Beauty Awards seal",
+      "credit": "HelloBeautiful",
+      "title": "Melanin Beauty Awards honor Chaka Khan, Jackie Aina and Shontay Lundy",
+      "dek": "MadameNoire and HelloBeautiful held their first in-person edition Nov. 18 in New York. Black Girl Sunscreen's Lundy was named beauty founder of the year, MadameNoire reports of its own event.",
+      "source": "MadameNoire",
+      "date": "Nov 23",
+      "url": "https://madamenoire.com/1698110/melanin-beauty-awards-2026-recap/"
+    },
+    {
+      "sec": 15,
+      "title": "Consumer Reports finds trace lead in lipsticks, including a Black-owned brand",
+      "dek": "All 24 lipsticks tested passed the FDA draft limit of 10 ppm, but Mented Cosmetics' semi-matte averaged 1.64 ppm, above Washington state's 1.0 ppm cap, Word In Black reports.",
+      "source": "Word In Black",
+      "date": "Nov 25",
+      "url": "https://wordinblack.com/2026/11/consumer-reports-finds-there-is-still-a-little-lead-in-lipstick/",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1625093742435-6fa192b6fb10?auto=format&fit=crop&w=1200&q=80",
+        "credit": "Evangeline Sarney / Unsplash",
+        "link": "https://unsplash.com/photos/red-lipstick-on-white-surface-NnsqpLjiA94"
+      }
+    },
+    {
+      "sec": 16,
+      "img": "img-kevonstage",
+      "alt": "A scene from The Airport: a smiling pilot in uniform in the cockpit",
+      "credit": "The Airport / Tubi",
+      "title": "KevOnStage's improv sitcom The Airport lands on Tubi",
+      "dek": "All 10 episodes premiered Nov. 19. Kevin Fredricks leads a cast of more than 45 comedians and creators, including Tabitha Brown, Tony Baker and Spice Adams, That Grape Juice reports.",
+      "source": "That Grape Juice",
+      "date": "Nov 19",
+      "url": "https://thatgrapejuice.net/entertainment/2026/11/tv-trailer-kevonstages-the-airport-improv-comedy-series/",
+      "photo": {
+        "url": "https://images.pexels.com/photos/2425131/pexels-photo-2425131.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "credit": "Luis Quintero / Pexels",
+        "link": "https://www.pexels.com/photo/2425131/"
+      }
+    },
+    {
+      "sec": 16,
+      "title": "Druski's megachurch comedy Collect & Praise hits Netflix Dec. 1",
+      "dek": "The semi-scripted series, built from his viral pastor sketch, casts Druski as a money-hungry megachurch pastor and Mike Epps as his deacon. The trailer arrived Nov. 18, Complex reports.",
+      "source": "Complex",
+      "date": "Nov 18",
+      "url": "https://www.complex.com/pop-culture/a/jaelaniturnerwilliams/druski-collect-praise-trailer-netflix",
+      "photo": {
+        "url": "https://images.pexels.com/photos/2925312/pexels-photo-2925312.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "credit": "cottonbro studio / Pexels",
+        "link": "https://www.pexels.com/photo/man-holding-film-camera-2925312/"
+      }
+    },
+    {
+      "sec": 17,
+      "state": "GA",
+      "title": "Thanksgiving food giveaways reach metro Atlanta during Feast Week",
+      "dek": "The Arena at Southlake set food-box giveaways Nov. 23 in downtown Atlanta and Nov. 24 in Morrow, aiming to serve 750-plus residents downtown, before a D-Nice residency, Black Enterprise reports.",
+      "source": "Black Enterprise",
+      "date": "Nov 17",
+      "url": "https://www.blackenterprise.com/d-nice-arena-at-southlake-feast-week/"
+    },
+    {
+      "sec": 17,
+      "state": "TN",
+      "title": "A South Memphis pastor's organic farm grows into a food hub",
+      "dek": "The Rev. Marlon Foster's Green Leaf Learning Farm, the area's only USDA-certified organic farm, anchors cooking classes, a cafe and an Organic Market that opened Oct. 30, Capital B reports.",
+      "source": "Capital B",
+      "date": "Nov 24",
+      "url": "https://capitalbnews.org/south-memphis-farm-food-community/",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1788122290883-6587385ffb8c?auto=format&fit=crop&w=1200&q=80",
+        "credit": "Bernd Dittrich / Unsplash",
+        "link": "https://unsplash.com/photos/parallel-rows-of-green-crops-f8Yj2_dxZJk"
+      }
+    },
+    {
+      "sec": 18,
+      "state": "NY",
+      "title": "Brooklyn's Free Black Women's Library grows amid book bans",
+      "dek": "OlaRonke Akinmowo's book-for-a-book library now holds 5,000-plus titles by Black women and nonbinary writers and has launched its first paid fellowship, TheGrio reports.",
+      "source": "TheGrio",
+      "date": "Nov 25",
+      "url": "https://thegrio.com/2026/11/25/in-an-era-of-book-bans-and-dei-rollbacks-the-free-black-womens-library-is-thriving/",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1499447155021-4907f71b9ef5?auto=format&fit=crop&w=1200&q=80",
+        "credit": "CHUTTERSNAP / Unsplash",
+        "link": "https://unsplash.com/photos/stack-of-books-on-bookshelf-inside-library-984e1Fk4E04"
+      }
+    },
+    {
+      "sec": 18,
+      "title": "Big Joanie's Stephanie Phillips writes Black artists back into alt music",
+      "dek": "Her book We Were Here (Da Capo) traces Black alternative music from Sister Rosetta Tharpe and Little Richard to Bad Brains and Vaginal Davis, she told The Boston Globe.",
+      "source": "The Boston Globe",
+      "date": "Nov 17",
+      "url": "https://www.bostonglobe.com/2026/11/17/arts/we-were-here-history-black-people-alternative-music/",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1759080896888-8e737ebd1e68?auto=format&fit=crop&w=1200&q=80",
+        "credit": "Skye Goosney / Unsplash",
+        "link": "https://unsplash.com/photos/close-up-of-a-guitar-fretboard-and-strings-AP3A8vVTbKI"
+      }
+    },
+    {
+      "sec": 12,
+      "q": true,
+      "title": "Pandora launches AGENDA, an R&B station centering queer artists",
+      "dek": "Built by SiriusXM/Pandora R&B programming head Akim Bryant, the station launched Nov. 25 with music and commentary from artists including Kehlani, Syd and Durand Bernarr, GAYE Magazine reports.",
+      "source": "GAYE Magazine",
+      "date": "Nov 25",
+      "url": "https://www.gayemagazine.com/pandora-launches-agenda-a-dedicated-rb-station-centering-queer-artists-culture/",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1767474365536-ef81bfa24c8a?auto=format&fit=crop&w=1200&q=80",
+        "credit": "Jacob Hodgson / Unsplash",
+        "link": "https://unsplash.com/photos/vintage-microphone-in-a-recording-studio-Jymh4EctxLs"
+      }
+    },
+    {
+      "sec": 10,
+      "q": true,
+      "title": "Tevon Blair's Vote HBCU keeps student organizing going after the vote",
+      "dek": "The Dillard alum leads Xceleader's nonpartisan Vote HBCU, which runs voter education and campus fellows. GAYE Magazine profiles his mentoring of students, including a Black queer Hampton fellow.",
+      "source": "GAYE Magazine",
+      "date": "Nov 22",
+      "url": "https://www.gayemagazine.com/tevon-blair-is-building-hbcu-political-power-beyond-election-day/"
+    },
+    {
+      "sec": 14,
+      "q": true,
+      "img": "img-pvalley",
+      "alt": "A scene from P-Valley in a dressing room lit by a glowing mirror frame",
+      "credit": "P-Valley",
+      "title": "Toni Bryce on P-Valley's final season and Black trans visibility",
+      "dek": "Bryce, a Black trans performer, plays house mother Nineveh. The Starz drama's nine-episode final season starts Dec. 4 with two episodes, GAYE Magazine reports.",
+      "source": "GAYE Magazine",
+      "date": "Nov 21",
+      "url": "https://www.gayemagazine.com/toni-bryce-talks-p-valley-season-3-black-trans-visibility-embracing-her-body/"
+    },
+    {
+      "sec": 14,
+      "q": true,
+      "state": "CA",
+      "img": "img-lena-waithe",
+      "alt": "Lena Waithe in a gray ribbed turtleneck, with braided hair and gold earrings, against a warm ochre backdrop",
+      "credit": "Chris Lowe",
+      "title": "Lena Waithe's Around the Table readings spotlight Black masc writers",
+      "dek": "Waithe's new monthly Los Angeles series stages original scripts as live readings. GAYE Magazine profiles her chief of staff, Brooklynn Fields, whose co-written script the LET OUT was read Nov. 19.",
+      "source": "GAYE Magazine",
+      "date": "Nov 19",
+      "url": "https://www.gayemagazine.com/lena-waithe-makes-room-for-a-more-black-masc-hollywood-featuring-brooklynn-fields-as-a-writer-to-watch/"
+    },
+    {
+      "sec": 12,
+      "q": true,
+      "pin": true,
+      "featured": true,
+      "yt": "ibwAPHPEF6w",
+      "vidTitle": "Durand Bernarr · Soul Train Awards 2026",
+      "title": "Durand Bernarr gets the Soul Personified honor at the Soul Train Awards",
+      "dek": "The Grammy-winning queer R&B singer, who won Best Progressive R&B Album for Bloom, performed at the Nov. 27 show in Chicago, which aired on BET and CBS, TheGrio reports.",
+      "source": "TheGrio",
+      "date": "Nov 28",
+      "state": "IL",
+      "url": "https://www.yahoo.com/entertainment/music/articles/tyla-partynextdoor-win-chaka-khan-164519567.html",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1747933891351-4c98829866b9?auto=format&fit=crop&w=1200&q=80",
+        "credit": "Mona Rivas / Unsplash",
+        "link": "https://unsplash.com/photos/microphone-on-a-stage-ready-to-perform-hQf5S42jIjQ"
+      }
+    }
+  ],
+  "regional": [
+    {
+      "sec": 1,
+      "state": "DC",
+      "title": "D.C. sues a developer over 36 vacant Ward 8 apartments",
+      "dek": "AG Brian Schwalb says the owner got city-backed loans to rehab the buildings and keep 18 units affordable but fixed none; 94 code violations remain, The Washington Informer reports.",
+      "source": "The Washington Informer",
+      "date": "Nov 23",
+      "url": "https://www.washingtoninformer.com/dc-developer-affordable-housing-lawsuit/"
+    },
+    {
+      "sec": 5,
+      "state": "PA",
+      "title": "Philadelphia group sues to restore the President's House slavery exhibit",
+      "dek": "Avenging the Ancestors Coalition and The Black Journey say the National Park Service's replacement panels erase the nine people George Washington enslaved there. Officials defend the panels, the Tribune reports.",
+      "source": "The Philadelphia Tribune",
+      "date": "Nov 23",
+      "url": "https://www.phillytrib.com/news/local_news/philly-based-group-sues-trump-administration-for-removing-slavery-panels-in-long-running-legal-dispute/article_e4f71b0d-cae0-489c-afb9-d42798af55a5.html"
+    },
+    {
+      "sec": 10,
+      "state": "AL",
+      "title": "Birmingham school board extends Superintendent Mark Sullivan to 2030",
+      "dek": "The two-year extension follows a meets-expectations rating of 3.1 out of 4 and the district's record-high state report card score of 79, The Birmingham Times reports.",
+      "source": "The Birmingham Times",
+      "date": "Nov 24",
+      "url": "https://www.birminghamtimes.com/2026/11/birmingham-board-of-education-extends-superintendent-dr-mark-sullivans-contract/"
+    },
+    {
+      "sec": 13,
+      "state": "TN",
+      "title": "Memphis council delays MLGW rate hikes and backs a water bill relief plan",
+      "dek": "The vote on gas and water increases moved to Dec. 8. A $1.3 million-a-year relief program could help 7,000 to 27,000 low-income families, the Tri-State Defender reports.",
+      "source": "Tri-State Defender",
+      "date": "Nov 25",
+      "url": "https://tri-statedefender.com/council-pauses-on-mlgw-rate-hikes-approves-bill-relief-program-for-low-income-ratepayers/11/25/"
+    },
+    {
+      "sec": 12,
+      "state": "MO",
+      "title": "Leslie Odom Jr. brings his Christmas Tour to St. Louis Dec. 2",
+      "dek": "The Tony and Grammy winner plays Stifel Theatre at 8 p.m. with songs from his two Christmas albums and Hamilton favorites, on an 18-city tour, The St. Louis American reports.",
+      "source": "The St. Louis American",
+      "date": "Nov 28",
+      "url": "https://www.stlamerican.com/entertainment/leslie-odom-jr-hopes-to-help-st-louis-make-a-holiday-memory/"
+    },
+    {
+      "sec": 2,
+      "state": "MO",
+      "title": "Clayton server says she was fired after filming a police encounter",
+      "dek": "Janea West, a mother of three, recorded officers with a woman outside Peel Wood Fired Pizza. Peel cited its phone and social media rules; police say they sought no discipline, The St. Louis American reports.",
+      "source": "The St. Louis American",
+      "date": "Nov 27",
+      "url": "https://www.stlamerican.com/news/community-news/she-recorded-police-then-lost-her-job/"
+    },
+    {
+      "sec": 2,
+      "state": "TX",
+      "title": "Dallas builder Royce Colley opens doors for aspiring Black builders",
+      "dek": "Dallas Weekly's Best of Black Dallas profile notes Black owners were 1.7% of U.S. construction firms with employees in 2022, per Brookings and Census data cited in the piece.",
+      "source": "Dallas Weekly",
+      "date": "Nov 25",
+      "url": "https://dallasweekly.com/2026/11/building-black-owned-construction-wealth/"
+    },
+    {
+      "sec": 8,
+      "state": "TX",
+      "title": "Texas Southern fires football coach Cris Dishman after a 3-8 season",
+      "dek": "Dishman went 14-17 in three seasons at the SWAC school and is owed $319,000 for his last contract year. TSU plans a national search, the Houston Defender reports.",
+      "source": "Houston Defender",
+      "date": "Nov 23",
+      "url": "https://defendernetwork.com/sports/college-sports/texas-southern-fires-coach-dishman/"
+    },
+    {
+      "sec": 1,
+      "state": "CA",
+      "title": "Brotherhood Crusade hands out Thanksgiving meals in the rain in South L.A.",
+      "dek": "The group's drive-through Grab and Go on Nov. 19 at Algin Sutton Recreation Center gave out turkeys and meal items, with gift cards for the first 500 cars, the Los Angeles Sentinel reports.",
+      "source": "Los Angeles Sentinel",
+      "date": "Nov 25",
+      "url": "https://lasentinel.net/rain-couldnt-stop-the-giving-brotherhood-crusade-brings-thanksgiving-cheer-to-l-a-families.html"
+    },
+    {
+      "sec": 1,
+      "state": "WA",
+      "title": "Byrd Barr Place gives out 1,500 turkeys as Seattle food needs grow",
+      "dek": "The Central District nonprofit's Nov. 21 giveaway grew from 1,000 turkeys last year. CEO Angela Griffin says demand is rising with housing and utility costs, The Seattle Medium reports.",
+      "source": "The Seattle Medium",
+      "date": "Nov 25",
+      "url": "https://seattlemedium.com/byrd-barr-place-distributes-1500-turkeys-as-thanksgiving-food-needs-grow/"
+    }
+  ],
+  "weekly": [
+    {
+      "sec": 0,
+      "state": "GA",
+      "title": "Georgia's first Black agriculture commissioner-elect faces a backlash",
+      "dek": "Democrat Katherine Juhan-Arnold won 53% to 46%. Since then a bakery owner's son posted a racist remark and a farmer petitioned lawmakers to probe her credentials, Capital B reports.",
+      "source": "Capital B",
+      "date": "Nov 23",
+      "url": "https://capitalbnews.org/katherine-juhan-arnold-georgia-agriculture-commissioner/",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1760635165251-5a3a81425a89?auto=format&fit=crop&w=1200&q=80",
+        "credit": "Richard Burlton / Unsplash",
+        "link": "https://unsplash.com/photos/tractor-in-a-field-with-trees-and-crops-pHbYmzEiVAc"
+      }
+    },
+    {
+      "sec": 3,
+      "state": "LA",
+      "img": "img-essencefest",
+      "alt": "Giant striped ESSENCE letters on the ESSENCE Stage at the 30th ESSENCE Festival of Culture in New Orleans",
+      "credit": "ESSENCE",
+      "title": "ESSENCE Fest will leave New Orleans in 2027 after 33 years",
+      "dek": "Owner Sundial Media Group says talks on a multiyear deal failed. Mayor Helena Moreno cited unpaid local vendors and says a Black-led festival will take its place, That Grape Juice reports.",
+      "source": "That Grape Juice",
+      "date": "Nov 25",
+      "url": "https://thatgrapejuice.net/2026/11/essence-festival-of-culture-is-leaving-new-orleans-after-33-years/",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1568693059993-a239b9cd4957?auto=format&fit=crop&w=1200&q=80",
+        "credit": "Rosie Kerr / Unsplash",
+        "link": "https://unsplash.com/photos/brown-and-gray-3-story-building-nUkxLPE5Fto"
+      }
+    },
+    {
+      "sec": 4,
+      "title": "Federal cuts halt Alzheimer's research focused on Black Americans",
+      "dek": "NIH ended a four-year Pittsburgh study in the Hill and Homewood near its final year, and an Emory study on racism's effects needs $2.3 million to finish, TheGrio reports.",
+      "source": "TheGrio",
+      "date": "Nov 23",
+      "url": "https://thegrio.com/2026/11/23/black-alzheimers-research-funding-cuts/"
+    },
+    {
+      "sec": 13,
+      "title": "Greenwood Bank closes all accounts and points members to DreamFi",
+      "dek": "Cards and transfers stopped after Nov. 19. Deposits stay at Coastal Community Bank until members move them or get a check; Ben Crump's DreamFi is the new partner, AfroTech reports.",
+      "source": "AfroTech",
+      "date": "Nov 23",
+      "url": "https://afrotech.com/greenwood-bank-announced-all-accounts-would-close-nov-19"
+    }
+  ],
+  "monthly": [
+    {
+      "sec": 0,
+      "q": true,
+      "title": "Jaelynn Scott wins a Washington House seat, a first for Black trans women",
+      "dek": "Scott took about 87% of the vote in Seattle's 37th District. Gaye Magazine reports she is the first openly Black transgender woman elected to a state legislature.",
+      "source": "Gaye Magazine",
+      "date": "Nov 6",
+      "url": "https://www.gayemagazine.com/jaelynn-scott-makes-history-as-first-openly-black-transgender-state-legislator-elected-in-u-s-history/"
+    },
+    {
+      "sec": 1,
+      "state": "SC",
+      "title": "Charleston opens a memorial to the Emanuel Nine at Mother Emanuel",
+      "dek": "The 6,000-square-foot stone memorial beside the church opens Nov. 14 with a 9 a.m. public ceremony. TheGrio reports it cost $20 million, funded mostly by donations.",
+      "source": "TheGrio",
+      "date": "Nov 13",
+      "url": "https://thegrio.com/2026/11/13/emanuel-nine-memorial-erected-mother-emanuel-ame-church/"
+    },
+    {
+      "sec": 8,
+      "title": "Valkyries-Dream Finals draws the WNBA's biggest audience since 1999",
+      "dek": "The seven-game series against the Atlanta Dream averaged 1.88 million viewers, up 30% from 2025, the league says. Game 7 drew 3.3 million, a record for a WNBA playoff game.",
+      "source": "WNBA",
+      "date": "Nov 4",
+      "img": "img-wnba",
+      "alt": "An Atlanta Dream player defends as a Golden State Valkyries player drives to the basket",
+      "credit": "Getty Images",
+      "url": "https://www.wnba.com/news/2026-wnba-finals-most-watched-since-1999"
+    },
+    {
+      "sec": 13,
+      "title": "Black family wealth fell 25% as U.S. wealth rose, Fed survey shows",
+      "dek": "Median Black family net worth dropped from $49,100 to $36,800 between 2022 and 2025, the only group to fall, per the Federal Reserve survey, The Community Voice reports.",
+      "source": "The Community Voice",
+      "date": "Nov 14",
+      "url": "https://www.communityvoiceks.com/2026/11/14/black-family-wealth-decline-2025/",
+      "photo": {
+        "url": "https://images.pexels.com/photos/210705/pexels-photo-210705.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "credit": "Pixabay / Pexels",
+        "link": "https://www.pexels.com/photo/banknotes-and-coins-beside-gray-safety-box-210705/"
+      }
+    }
+  ]
 }
