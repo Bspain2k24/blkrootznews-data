@@ -1,20 +1,15 @@
 {
- "updated": "2026-11-30",
- "lead": 6,
+ "updated": "2026-12-01",
+ "lead": 0,
  "stories": [
   {
    "sec": 0,
    "state": "GA",
-   "title": "Georgia's first Black agriculture commissioner-elect faces a backlash",
-   "dek": "Democrat Katherine Juhan-Arnold won 53% to 46%. Since then a bakery owner's son posted a racist remark and a farmer petitioned lawmakers to probe her credentials, Capital B reports.",
-   "source": "Capital B",
-   "date": "Nov 23",
-   "url": "https://capitalbnews.org/katherine-juhan-arnold-georgia-agriculture-commissioner/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1760635165251-5a3a81425a89?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Richard Burlton / Unsplash",
-    "link": "https://unsplash.com/photos/tractor-in-a-field-with-trees-and-crops-pHbYmzEiVAc"
-   }
+   "title": "Keisha Lance Bottoms sets a Jan. 12 inauguration as Georgia governor",
+   "dek": "The governor-elect, whom TheGrio calls the nation's first Black woman governor, will be sworn in at 11 a.m. at Atlanta's State Farm Arena, picked for its size amid public interest.",
+   "source": "TheGrio",
+   "date": "Nov 26",
+   "url": "https://thegrio.com/2026/11/26/keisha-lance-bottoms-georgia-inauguration-2027/"
   },
   {
    "sec": 0,
@@ -46,16 +41,12 @@
   },
   {
    "sec": 1,
-   "title": "Jrue and Lauren Holiday's $5.3M fund sparks $3M more for Black founders",
-   "dek": "Black-owned businesses and Black-led nonprofits backed by the couple's social impact fund have since raised over $3 million in follow-on funding, per the fund, AfroTech reports.",
-   "source": "AfroTech",
-   "date": "Nov 24",
-   "url": "https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1642659904662-21a2b47d4429?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Dominique Shaw / Unsplash",
-    "link": "https://unsplash.com/photos/a-neon-open-sign-in-the-window-of-a-store-YxWSZhJDX3E"
-   }
+   "state": "GA",
+   "title": "Tyrie Howse, 16, is laid to rest as his family presses for answers",
+   "dek": "A Henry County officer shot the honor student Nov. 3. The GBI says he ran with a gun; family lawyers say witnesses saw him unarmed. Bodycam video is unreleased, Word In Black reports.",
+   "source": "Word In Black",
+   "date": "Nov 30",
+   "url": "https://wordinblack.com/2026/11/a-black-teen-is-buried-his-family-demands-answers/"
   },
   {
    "sec": 2,
@@ -72,12 +63,16 @@
   },
   {
    "sec": 2,
-   "state": "VT",
-   "title": "Vermont nursing home to pay $450K over racist abuse of Black workers",
-   "dek": "Elderwood at Burlington settled an EEOC suit for six Black nurses and aides who faced slurs and assaults from residents. The companies deny the claims and admit no liability, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Nov 25",
-   "url": "https://thegrio.com/2026/11/25/elderwood-racial-harassment-lawsuit-settlement/"
+   "title": "Felicia Jackson's CPRWrap lands in 1,165 CVS stores",
+   "dek": "The Chattanooga native built the CPR aid for bystanders after freezing during her son's choking scare. It is now sold in CVS stores in 47 states and online, she told AfroTech.",
+   "source": "AfroTech",
+   "date": "Nov 30",
+   "url": "https://afrotech.com/cprwrap-a-user-friendly-cpr-aid-created-by-felicia-jackson-available-in-cvs-stores",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1766997199975-808318e1ca9b?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Markus Kammermann / Unsplash",
+    "link": "https://unsplash.com/photos/vintage-first-aid-kit-and-lantern-on-grass--SJ7rkvb6Jc"
+   }
   },
   {
    "sec": 3,
@@ -98,19 +93,21 @@
   },
   {
    "sec": 3,
-   "title": "Benin asks France to return 35 royal treasures, including a Gou sculpture",
-   "dek": "The request centers on an iron vodun figure French forces seized in 1892. A bilateral committee will review it under France's new restitution law, a process that may take two years, TheGrio reports.",
-   "source": "TheGrio",
+   "state": "LA",
+   "title": "Descendants raise freedom signs along Louisiana's 'Cancer Alley'",
+   "dek": "The Descendants Project and The Natural History Museum unveiled Mapping Freedom, 10 street signs and a welcome sign in the river parishes, on a Nov. 13 tour, The Black Wall Street Times reports.",
+   "source": "The Black Wall Street Times",
    "date": "Nov 27",
-   "url": "https://thegrio.com/2026/11/27/benin-france-african-artifact-repatriation/"
+   "url": "https://theblackwallsttimes.com/2026/11/27/black-descendants-raise-signs-of-freedom-in-louisianas-river-parishes-reclaiming-history-beyond-cancer-alley/"
   },
   {
    "sec": 4,
-   "title": "The Black-white death rate gap has narrowed sharply since 1993, study finds",
-   "dek": "An American Cancer Society-led study in Annals of Internal Medicine found excess deaths among Black adults fell 56% for men and 68% for women, though gaps in maternal deaths and homicide persist.",
-   "source": "American Cancer Society",
-   "date": "Nov 23",
-   "url": "https://pressroom.cancer.org/decrease-in-black-white-mortality-gap"
+   "state": "TX",
+   "title": "Kelly Rowland and Tina Knowles lead a Houston race for Black maternal health",
+   "dek": "The first Third Ward Mile on Nov. 28 raised funds for birthFUND's midwifery work. Black women's maternal death rate was 44.8 per 100,000 births in 2024 vs. 14.2 for white women, per NCHS.",
+   "source": "TheGrio",
+   "date": "Nov 29",
+   "url": "https://thegrio.com/2026/11/29/third-ward-mile-kelly-rowland-tina-knowles/"
   },
   {
    "sec": 4,
@@ -153,12 +150,11 @@
   },
   {
    "sec": 6,
-   "state": "FL",
-   "title": "Eatonville data center drops its promise of free home Wi-Fi",
-   "dek": "HostDime's CEO says free home Wi-Fi for the historic Black town is no longer sustainable; it now offers public Wi-Fi, and promised scholarships are unclear, Capital B reports.",
-   "source": "Capital B",
-   "date": "Nov 23",
-   "url": "https://capitalbnews.org/data-centers-eatonville-florida-hungerford/"
+   "title": "Dr. Syreeta Rios builds an AI career coach for Black and brown women",
+   "dek": "Her Ascend AI platform pairs an AI advisor with project tracking and goal tools for women in corporate jobs, from $19 a month. She demoed it at AFROTECH 2026, AfroTech reports.",
+   "source": "AfroTech",
+   "date": "Nov 25",
+   "url": "https://afrotech.com/dr-syreeta-rios-created-an-ai-powered-career-and-project-platform"
   },
   {
    "sec": 6,
@@ -226,19 +222,25 @@
    "dek": "The real estate founder and host led the Peabody Memphis hotel's daily duck march as honorary duckmaster, an honor Oprah Winfrey has also held, the Tri-State Defender reports.",
    "source": "Tri-State Defender",
    "date": "Nov 28",
-   "url": "https://tri-statedefender.com/real-estate-maven-thrilled-to-serve-as-peabody-hotels-honorary-duckmaster/11/28/"
+   "url": "https://tri-statedefender.com/real-estate-maven-thrilled-to-serve-as-peabody-hotels-honorary-duckmaster/11/28/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1657273395662-92a386f6fcad?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Sandra Alekseeva / Unsplash",
+    "link": "https://unsplash.com/photos/a-group-of-ducks-on-a-stone-surface-Tn5uB_MmJmQ"
+   }
   },
   {
    "sec": 9,
-   "state": "TX",
-   "img": "img-melanie-dolls",
-   "alt": "A woman kneels beside a smiling girl in a pink vest at an H-E-B store display, holding a boxed Melanie doll while the girl holds a picture book",
-   "credit": "The Melanie Dolls",
-   "title": "The Melanie Dolls land on H-E-B shelves in Houston",
-   "dek": "Founder Datreese Thomas, 27, says H-E-B told her it's the retailer's first direct-delivery vendor selling Black dolls. She is seeking $5 million to expand, AfroTech reports.",
-   "source": "AfroTech",
-   "date": "Nov 16",
-   "url": "https://afrotech.com/the-melanie-dolls-now-sold-at-the-h-e-b-on-macgregor-houston"
+   "title": "Americans abroad, from D.C. to Rio, keep holiday traditions alive",
+   "dek": "The Washington Informer talks with Americans in Australia, Brazil and Germany, including D.C. pro hooper Kierell Green, about recreating Thanksgiving meals and Friendsgiving far from home.",
+   "source": "The Washington Informer",
+   "date": "Nov 24",
+   "url": "https://www.washingtoninformer.com/americans-living-overseas-holidays/",
+   "photo": {
+    "url": "https://images.pexels.com/photos/6184491/pexels-photo-6184491.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "credit": "Yaroslav Shuraev / Pexels",
+    "link": "https://www.pexels.com/photo/christmas-decorations-and-breads-on-dinner-table-6184491/"
+   }
   },
   {
    "sec": 10,
@@ -283,7 +285,12 @@
    "dek": "At CCG's AI NEXTGEN America conference, Morgan State's Paul Wang described its new bachelor's in AI, and Maryland lawmakers outlined a state AI workforce framework, US Black Engineer reports.",
    "source": "US Black Engineer",
    "date": "Nov 29",
-   "url": "https://www.blackengineer.com/news-2/responsible-ai-education-and-workforce-readiness/"
+   "url": "https://www.blackengineer.com/news-2/responsible-ai-education-and-workforce-readiness/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1763568258244-9d5aa9c3ce45?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Daniil Komov / Unsplash",
+    "link": "https://unsplash.com/photos/laptop-screen-displaying-code-with-orange-glow-e0SP7dk0dTw"
+   }
   },
   {
    "sec": 12,
@@ -404,11 +411,16 @@
   {
    "sec": 17,
    "state": "GA",
-   "title": "Thanksgiving food giveaways reach metro Atlanta during Feast Week",
-   "dek": "The Arena at Southlake set food-box giveaways Nov. 23 in downtown Atlanta and Nov. 24 in Morrow, aiming to serve 750-plus residents downtown, before a D-Nice residency, Black Enterprise reports.",
-   "source": "Black Enterprise",
-   "date": "Nov 17",
-   "url": "https://www.blackenterprise.com/d-nice-arena-at-southlake-feast-week/"
+   "title": "Mariah Carey's Holiday Bar pops up at Atlanta's Pullman Yards",
+   "dek": "The Bucket Listers pop-up serves holiday cocktails plus weekend brunch with shrimp and grits and beignets through Jan. 3; tickets start at $26, The Atlanta Voice reports.",
+   "source": "The Atlanta Voice",
+   "date": "Nov 27",
+   "url": "https://wordinblack.com/2026/11/the-queen-of-christmas-holds-court-in-atlanta/",
+   "photo": {
+    "url": "https://images.pexels.com/photos/613037/pexels-photo-613037.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "credit": "Alem Sánchez / Pexels",
+    "link": "https://www.pexels.com/photo/margarita-glass-in-shallow-photo-613037/"
+   }
   },
   {
    "sec": 17,
@@ -521,22 +533,22 @@
  ],
  "regional": [
   {
-   "sec": 1,
+   "sec": 10,
    "state": "DC",
-   "title": "D.C. sues a developer over 36 vacant Ward 8 apartments",
-   "dek": "AG Brian Schwalb says the owner got city-backed loans to rehab the buildings and keep 18 units affordable but fixed none; 94 code violations remain, The Washington Informer reports.",
+   "title": "D.C. nonprofit Tumaini takes students to Ghana, with Uber's help",
+   "dek": "Tumaini D.C.'s 10-month Sankofa program ends with a week in Ghana, including Swahili study at the University of Ghana. Uber covered airport rides this year, The Washington Informer reports.",
    "source": "The Washington Informer",
-   "date": "Nov 23",
-   "url": "https://www.washingtoninformer.com/dc-developer-affordable-housing-lawsuit/"
+   "date": "Nov 30",
+   "url": "https://www.washingtoninformer.com/tumaini-ghana-study-abroad/"
   },
   {
-   "sec": 5,
+   "sec": 13,
    "state": "PA",
-   "title": "Philadelphia group sues to restore the President's House slavery exhibit",
-   "dek": "Avenging the Ancestors Coalition and The Black Journey say the National Park Service's replacement panels erase the nine people George Washington enslaved there. Officials defend the panels, the Tribune reports.",
+   "title": "PECO's electricity supply charge rises 10.3% on Dec. 1",
+   "dek": "PECO says a typical home will pay about $8.29 more a month, citing wholesale costs. Pennsylvania's winter shutoff moratorium for qualifying households also starts Dec. 1, the Tribune reports.",
    "source": "The Philadelphia Tribune",
-   "date": "Nov 23",
-   "url": "https://www.phillytrib.com/news/local_news/philly-based-group-sues-trump-administration-for-removing-slavery-panels-in-long-running-legal-dispute/article_e4f71b0d-cae0-489c-afb9-d42798af55a5.html"
+   "date": "Nov 25",
+   "url": "https://www.phillytrib.com/news/local_news/peco-to-increase-rates-10-3-on-dec-1-adding-pressure-on-stressed-households/article_d13a5837-45c3-4a21-a88e-8385c7fbb93e.html"
   },
   {
    "sec": 10,
@@ -584,13 +596,13 @@
    "url": "https://dallasweekly.com/2026/11/building-black-owned-construction-wealth/"
   },
   {
-   "sec": 8,
+   "sec": 1,
    "state": "TX",
-   "title": "Texas Southern fires football coach Cris Dishman after a 3-8 season",
-   "dek": "Dishman went 14-17 in three seasons at the SWAC school and is owed $319,000 for his last contract year. TSU plans a national search, the Houston Defender reports.",
+   "title": "Houston's Museum Park residents fight a bid to close Palm Street",
+   "dek": "The area's neighborhood council voted 7-1 against a developer's bid to close and buy a block for a hotel and luxury homes. State Rep. Jolanda Jones says it could cause flooding, the Defender reports.",
    "source": "Houston Defender",
-   "date": "Nov 23",
-   "url": "https://defendernetwork.com/sports/college-sports/texas-southern-fires-coach-dishman/"
+   "date": "Nov 30",
+   "url": "https://defendernetwork.com/news/local-state/museum-park-residents-fight-proposed-palm-street-closure/"
   },
   {
    "sec": 1,
@@ -615,16 +627,11 @@
   {
    "sec": 0,
    "state": "GA",
-   "title": "Georgia's first Black agriculture commissioner-elect faces a backlash",
-   "dek": "Democrat Katherine Juhan-Arnold won 53% to 46%. Since then a bakery owner's son posted a racist remark and a farmer petitioned lawmakers to probe her credentials, Capital B reports.",
-   "source": "Capital B",
-   "date": "Nov 23",
-   "url": "https://capitalbnews.org/katherine-juhan-arnold-georgia-agriculture-commissioner/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1760635165251-5a3a81425a89?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Richard Burlton / Unsplash",
-    "link": "https://unsplash.com/photos/tractor-in-a-field-with-trees-and-crops-pHbYmzEiVAc"
-   }
+   "title": "Keisha Lance Bottoms sets a Jan. 12 inauguration as Georgia governor",
+   "dek": "The governor-elect, whom TheGrio calls the nation's first Black woman governor, will be sworn in at 11 a.m. at Atlanta's State Farm Arena, picked for its size amid public interest.",
+   "source": "TheGrio",
+   "date": "Nov 26",
+   "url": "https://thegrio.com/2026/11/26/keisha-lance-bottoms-georgia-inauguration-2027/"
   },
   {
    "sec": 3,
@@ -644,20 +651,25 @@
    }
   },
   {
-   "sec": 4,
-   "title": "Federal cuts halt Alzheimer's research focused on Black Americans",
-   "dek": "NIH ended a four-year Pittsburgh study in the Hill and Homewood near its final year, and an Emory study on racism's effects needs $2.3 million to finish, TheGrio reports.",
+   "sec": 12,
+   "pin": true,
+   "featured": true,
+   "img": "img-sta26-host",
+   "alt": "Soul Train Awards 2026 key art: host Anthony Anderson in a black suit and tie beside the BET Soul Train Awards logo, with the Nov. 27 CBS and BET air date",
+   "credit": "BET / Soul Train Awards",
+   "title": "The Soul Train Awards came back home to Chicago, hosted by Anthony Anderson",
+   "dek": "Back after three years, the show aired Nov. 27 on BET and CBS. Chaka Khan got the Classic Soul honor and closed the night; Tyla's \"Chanel\" won R&B/Soul Song of the Year, TheGrio reports.",
    "source": "TheGrio",
-   "date": "Nov 23",
-   "url": "https://thegrio.com/2026/11/23/black-alzheimers-research-funding-cuts/"
+   "date": "Nov 28",
+   "url": "https://www.yahoo.com/entertainment/music/articles/tyla-partynextdoor-win-chaka-khan-164519567.html"
   },
   {
    "sec": 13,
-   "title": "Greenwood Bank closes all accounts and points members to DreamFi",
-   "dek": "Cards and transfers stopped after Nov. 19. Deposits stay at Coastal Community Bank until members move them or get a check; Ben Crump's DreamFi is the new partner, AfroTech reports.",
-   "source": "AfroTech",
-   "date": "Nov 23",
-   "url": "https://afrotech.com/greenwood-bank-announced-all-accounts-would-close-nov-19"
+   "title": "Black homeownership gap is wider than in 1970, NAREB report finds",
+   "dek": "NAREB's 2026 housing report puts Black homeownership at 44.6% vs. 74.3% for white households, a 29.7-point gap, up from 23.8 points in 1970, the Chicago Crusader reports from NAREB's summit.",
+   "source": "Chicago Crusader",
+   "date": "Nov 28",
+   "url": "https://chicagocrusader.com/black-leaders-warn-homeownership-gap-growing-wider-homeownership/"
   }
  ],
  "monthly": [
