@@ -1,15 +1,19 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "lead": 0,
  "stories": [
   {
    "sec": 0,
-   "state": "GA",
-   "title": "Keisha Lance Bottoms sets a Jan. 12 inauguration as Georgia governor",
-   "dek": "The governor-elect, whom TheGrio calls the nation's first Black woman governor, will be sworn in at 11 a.m. at Atlanta's State Farm Arena, picked for its size amid public interest.",
+   "title": "Reparations advocates press Hakeem Jeffries for a first House vote on H.R. 40",
+   "dek": "Jeffries, set to become the first Black House speaker in January, co-sponsors the 1989 reparations study bill. Advocates and lead sponsor Ayanna Pressley want a floor vote, TheGrio reports.",
    "source": "TheGrio",
-   "date": "Nov 26",
-   "url": "https://thegrio.com/2026/11/26/keisha-lance-bottoms-georgia-inauguration-2027/"
+   "date": "Nov 30",
+   "url": "https://thegrio.com/2026/11/30/hakeem-jeffries-hr-40-reparations-black-activists/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1648135589381-a07e0ca19d87?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Chad Stembridge / Unsplash",
+    "link": "https://unsplash.com/photos/the-dome-of-the-u-s-capitol-building-z8hyRY0elbM"
+   }
   },
   {
    "sec": 0,
@@ -98,16 +102,12 @@
    "dek": "The Descendants Project and The Natural History Museum unveiled Mapping Freedom, 10 street signs and a welcome sign in the river parishes, on a Nov. 13 tour, The Black Wall Street Times reports.",
    "source": "The Black Wall Street Times",
    "date": "Nov 27",
-   "url": "https://theblackwallsttimes.com/2026/11/27/black-descendants-raise-signs-of-freedom-in-louisianas-river-parishes-reclaiming-history-beyond-cancer-alley/"
-  },
-  {
-   "sec": 4,
-   "state": "TX",
-   "title": "Kelly Rowland and Tina Knowles lead a Houston race for Black maternal health",
-   "dek": "The first Third Ward Mile on Nov. 28 raised funds for birthFUND's midwifery work. Black women's maternal death rate was 44.8 per 100,000 births in 2024 vs. 14.2 for white women, per NCHS.",
-   "source": "TheGrio",
-   "date": "Nov 29",
-   "url": "https://thegrio.com/2026/11/29/third-ward-mile-kelly-rowland-tina-knowles/"
+   "url": "https://theblackwallsttimes.com/2026/11/27/black-descendants-raise-signs-of-freedom-in-louisianas-river-parishes-reclaiming-history-beyond-cancer-alley/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1712519967173-436edc06f8fd?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Jaz Blakeston-Petch / Unsplash",
+    "link": "https://unsplash.com/photos/a-body-of-water-surrounded-by-trees-covered-in-spanish-moss-ef9VCs8Yox4"
+   }
   },
   {
    "sec": 4,
@@ -117,6 +117,14 @@
    "source": "The Philadelphia Tribune",
    "date": "Nov 25",
    "url": "https://www.phillytrib.com/news/local_news/chop-study-links-autism-developmental-delays-to-disadvantaged-neighborhoods/article_84b01891-70a4-4410-b036-c414b02e4879.html"
+  },
+  {
+   "sec": 4,
+   "title": "As HIV prevention funding shrinks, Black Americans still carry the heaviest toll",
+   "dek": "Black Americans were 15% of PrEP users in 2024 but 38% of new diagnoses in 2022, per AIDSVu data, as U.S. global HIV aid is cut, Word In Black reports for World AIDS Day.",
+   "source": "Word In Black",
+   "date": "Dec 1",
+   "url": "https://wordinblack.com/2026/12/as-hiv-prevention-shrinks-black-americans-still-bear-the-heaviest-toll/"
   },
   {
    "sec": 5,
@@ -142,11 +150,11 @@
   },
   {
    "sec": 5,
-   "title": "Playbill apologizes for a George Floyd musical casting notice",
-   "dek": "Playbill pulled the job-board listing and says it is reviewing approvals after criticism, including from Viola Davis. Producer Busted Broadway calls the show satire, Black Enterprise reports.",
-   "source": "Black Enterprise",
-   "date": "Nov 24",
-   "url": "https://www.blackenterprise.com/viola-davis-george-floyd-musical-playbill-apologizes/"
+   "title": "Ruth E. Carter and The Breakfast Club lead BET's 4th HBCU Honors",
+   "dek": "Roy Wood Jr. hosts the special, taped Dec. 9 at MGM National Harbor; UNCF's Michael Lomax gets a lifetime award. It airs Dec. 20 at 8 p.m. ET on BET and BET Her, Blex Media reports.",
+   "source": "Blex Media",
+   "date": "Dec 1",
+   "url": "https://blexmedia.com/ruth-e-carter-the-breakfast-club-among-honorees-at-the-4th-annual-hbcu-honors-hosted-by-roy-wood-jr/"
   },
   {
    "sec": 6,
@@ -158,12 +166,11 @@
   },
   {
    "sec": 6,
-   "state": "NC",
-   "title": "Raleigh renter evicted after an AI chatbot okayed a late-rent extension",
-   "dek": "Laura Mack got an email extension on nearly $4,000 in back rent from the complex's chatbot, then an eviction notice. The landlord says the bot acted without its knowledge, AfroTech reports, citing WRAL.",
-   "source": "AfroTech",
-   "date": "Nov 25",
-   "url": "https://afrotech.com/ai-chatbot-rent-eviction-north-carolina"
+   "title": "AI shopping tools may be sidelining Black-owned brands on Cyber Monday",
+   "dek": "Adobe projected a record $15.1B in Cyber Monday sales, with AI-driven retail traffic up 88%. NewsOne reports AI picks favor big brands with ad budgets and reviews, leaving small Black brands behind.",
+   "source": "NewsOne",
+   "date": "Nov 30",
+   "url": "https://newsone.com/6876600/ai-bots-black-owned-brands-cyber-monday/"
   },
   {
    "sec": 7,
@@ -397,15 +404,15 @@
   },
   {
    "sec": 16,
-   "title": "Druski's megachurch comedy Collect & Praise hits Netflix Dec. 1",
-   "dek": "The semi-scripted series, built from his viral pastor sketch, casts Druski as a money-hungry megachurch pastor and Mike Epps as his deacon. The trailer arrived Nov. 18, Complex reports.",
-   "source": "Complex",
-   "date": "Nov 18",
-   "url": "https://www.complex.com/pop-culture/a/jaelaniturnerwilliams/druski-collect-praise-trailer-netflix",
+   "title": "Ego Nwodim leads the space heist comedy Moon Bandits, which has wrapped",
+   "dek": "Michael Lukk Litwak's action comedy, with Liza Koshy and Cynthia Nixon, follows bandits stopping a company replacing humans with robots. No release date or platform is set, Blex Media reports.",
+   "source": "Blex Media",
+   "date": "Nov 30",
+   "url": "https://blexmedia.com/action-comedy-moon-bandits-wraps-filming-with-ego-nwodim-among-the-ensemble-cast/",
    "photo": {
-    "url": "https://images.pexels.com/photos/2925312/pexels-photo-2925312.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "credit": "cottonbro studio / Pexels",
-    "link": "https://www.pexels.com/photo/man-holding-film-camera-2925312/"
+    "url": "https://images.unsplash.com/photo-1681381139669-0f250b9a15e3?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Sergei Akimkin / Unsplash",
+    "link": "https://unsplash.com/photos/a-full-moon-is-seen-in-the-night-sky-LVFJ-ZqRwIc"
    }
   },
   {
@@ -452,15 +459,15 @@
   },
   {
    "sec": 18,
-   "title": "Big Joanie's Stephanie Phillips writes Black artists back into alt music",
-   "dek": "Her book We Were Here (Da Capo) traces Black alternative music from Sister Rosetta Tharpe and Little Richard to Bad Brains and Vaginal Davis, she told The Boston Globe.",
-   "source": "The Boston Globe",
-   "date": "Nov 17",
-   "url": "https://www.bostonglobe.com/2026/11/17/arts/we-were-here-history-black-people-alternative-music/",
+   "title": "Noname's book club aims to open a free library in Rwanda",
+   "dek": "Noname Book Club needs 30,000 paying Patreon members to fund the library and has passed 15,000, TheGrio reports. The club, founded in 2019, picks a book by a Black author each month.",
+   "source": "TheGrio",
+   "date": "Nov 30",
+   "url": "https://thegrio.com/2026/11/30/noname-book-club-rwanda-free-library/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1759080896888-8e737ebd1e68?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Skye Goosney / Unsplash",
-    "link": "https://unsplash.com/photos/close-up-of-a-guitar-fretboard-and-strings-AP3A8vVTbKI"
+    "url": "https://images.unsplash.com/photo-1457276587196-a9d53d84c58b?auto=format&fit=crop&w=1200&q=80",
+    "credit": "kazuend / Unsplash",
+    "link": "https://unsplash.com/photos/assorted-books-on-brown-wooden-shelf-at-daytime-DHk_mju83z0"
    }
   },
   {
@@ -551,13 +558,13 @@
    "url": "https://www.phillytrib.com/news/local_news/peco-to-increase-rates-10-3-on-dec-1-adding-pressure-on-stressed-households/article_d13a5837-45c3-4a21-a88e-8385c7fbb93e.html"
   },
   {
-   "sec": 10,
-   "state": "AL",
-   "title": "Birmingham school board extends Superintendent Mark Sullivan to 2030",
-   "dek": "The two-year extension follows a meets-expectations rating of 3.1 out of 4 and the district's record-high state report card score of 79, The Birmingham Times reports.",
-   "source": "The Birmingham Times",
-   "date": "Nov 24",
-   "url": "https://www.birminghamtimes.com/2026/11/birmingham-board-of-education-extends-superintendent-dr-mark-sullivans-contract/"
+   "sec": 8,
+   "state": "NC",
+   "title": "Kevin White, Charlotte's first Black athletics director, on the pressure to win",
+   "dek": "Nine months in, the former Clemson deputy AD hired coach Wes Miller and brought in an NFL consultant to review football, The Charlotte Post reports. He says he feels a duty to open doors for others.",
+   "source": "The Charlotte Post",
+   "date": "Nov 30",
+   "url": "https://www.thecharlottepost.com/news/2026/11/30/sports/charlotte-ad-kevin-white-i-understand-the-pressure/"
   },
   {
    "sec": 13,
