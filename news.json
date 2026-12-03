@@ -1,46 +1,28 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "lead": 0,
  "stories": [
   {
    "sec": 0,
-   "title": "Reparations advocates press Hakeem Jeffries for a first House vote on H.R. 40",
-   "dek": "Jeffries, set to become the first Black House speaker in January, co-sponsors the 1989 reparations study bill. Advocates and lead sponsor Ayanna Pressley want a floor vote, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Nov 30",
-   "url": "https://thegrio.com/2026/11/30/hakeem-jeffries-hr-40-reparations-black-activists/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1648135589381-a07e0ca19d87?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Chad Stembridge / Unsplash",
-    "link": "https://unsplash.com/photos/the-dome-of-the-u-s-capitol-building-z8hyRY0elbM"
-   }
+   "state": "MS",
+   "title": "Mississippi redraws the Supreme Court district that seated all its Black justices",
+   "dek": "Only four of 125 justices have been Black, all from District 1. A map from Gov. Tate Reeves's special session adds majority-white counties to it as a federal challenge goes on, Capital B reports.",
+   "source": "Capital B",
+   "date": "Dec 2",
+   "url": "https://capitalbnews.org/mississippi-supreme-court-redistricting-voting-rights/"
   },
   {
    "sec": 0,
-   "state": "IN",
-   "title": "Indiana Democrats vow to tackle costs and SNAP cuts in the new Congress",
-   "dek": "Reps. Andre Carson, Frank Mrvan and J.D. Ford say affordability and food aid top their list. About 82,000 fewer Hoosiers got SNAP in June than last October, Capital B Gary reports, citing state data.",
-   "source": "Capital B",
-   "date": "Nov 25",
-   "url": "https://gary.capitalbnews.org/congress-democrats-assistance-programs/",
+   "state": "GA",
+   "title": "Stacey Abrams' Fair Fight will wind down at the end of 2026",
+   "dek": "The voting rights group says it met its founding mission and will share its research and data with partner groups. Abrams will lead a new phase focused on state and local work, TheGrio reports.",
+   "source": "TheGrio",
+   "date": "Dec 1",
+   "url": "https://thegrio.com/2026/12/01/stacey-abrams-fair-fight-winding-down-evolution/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1751151950056-cfaf797f4653?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Zoshua Colah / Unsplash",
-    "link": "https://unsplash.com/photos/shopping-cart-filled-in-a-large-grocery-store-421nTYTZLSI"
-   }
-  },
-  {
-   "sec": 1,
-   "state": "MO",
-   "title": "St. Louis nonprofit has helped 440 Black families buy homes",
-   "dek": "Fair Access to Mortgages gives $3,000 to $8,000 toward down payments and closing costs. It says families who've owned a year gained about $30,000 in net worth on average, The St. Louis American reports.",
-   "source": "The St. Louis American",
-   "date": "Nov 25",
-   "url": "https://www.stlamerican.com/news/celebrating-400-black-homeowners/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1683727882125-ae1fd1af94a1?auto=format&fit=crop&w=1200&q=80",
-    "credit": "tommao wang / Unsplash",
-    "link": "https://unsplash.com/photos/a-row-of-houses-with-trees-in-front-of-them-SmZdOzrlmv8"
+    "url": "https://images.unsplash.com/photo-1466780446965-2072a3de8a43?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Elliott Stallion / Unsplash",
+    "link": "https://unsplash.com/photos/polling-station-poster-on-clear-glass-door-1UY8UuUkids"
    }
   },
   {
@@ -51,6 +33,20 @@
    "source": "Word In Black",
    "date": "Nov 30",
    "url": "https://wordinblack.com/2026/11/a-black-teen-is-buried-his-family-demands-answers/"
+  },
+  {
+   "sec": 1,
+   "state": "TX",
+   "title": "Kelly Rowland and Tina Knowles lead Houston's first Third Ward Mile",
+   "dek": "The Nov. 28 race and walk on Emancipation Avenue sent all donations to birthFUND, Elaine Welteroth's midwifery-access nonprofit, organizers say, Atlanta Black Star reports.",
+   "source": "Atlanta Black Star",
+   "date": "Dec 1",
+   "url": "https://atlantablackstar.com/2026/12/01/tina-knowles-and-kelly-rowland-are-making-power-moves-in-houston-and-black-maternal-health-is-their-latest-mission/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1544854354-345b015943a9?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Sierra Bell / Unsplash",
+    "link": "https://unsplash.com/photos/high-rise-building-VR0W2vYVEMk"
+   }
   },
   {
    "sec": 2,
@@ -80,20 +76,13 @@
   },
   {
    "sec": 3,
-   "state": "LA",
-   "img": "img-essencefest",
-   "alt": "Giant striped ESSENCE letters on the ESSENCE Stage at the 30th ESSENCE Festival of Culture in New Orleans",
-   "credit": "ESSENCE",
-   "title": "ESSENCE Fest will leave New Orleans in 2027 after 33 years",
-   "dek": "Owner Sundial Media Group says talks on a multiyear deal failed. Mayor Helena Moreno cited unpaid local vendors and says a Black-led festival will take its place, That Grape Juice reports.",
-   "source": "That Grape Juice",
-   "date": "Nov 25",
-   "url": "https://thatgrapejuice.net/2026/11/essence-festival-of-culture-is-leaving-new-orleans-after-33-years/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1568693059993-a239b9cd4957?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Rosie Kerr / Unsplash",
-    "link": "https://unsplash.com/photos/brown-and-gray-3-story-building-nUkxLPE5Fto"
-   }
+   "q": true,
+   "state": "NY",
+   "title": "Gia Love on Black trans joy and why she rejects 'Protect the Dolls'",
+   "dek": "The Bronx-born model and performer started Brooklyn's Celebration of Black Trans Women Cookout in 2021. She tells GAYE Magazine the 'dolls' slogan trivializes health care access and violence.",
+   "source": "GAYE Magazine",
+   "date": "Dec 1",
+   "url": "https://www.gayemagazine.com/activist-gia-love-on-black-trans-joy-political-erasure-and-what-allyship-actually-looks-like/"
   },
   {
    "sec": 3,
@@ -111,12 +100,11 @@
   },
   {
    "sec": 4,
-   "state": "PA",
-   "title": "CHOP study ties neighborhood deprivation to early childhood delays",
-   "dek": "A CHOP and Penn study of Philadelphia families in JAMA found kids in more deprived areas had more developmental and behavioral concerns, strongest among Black and multiracial kids. It shows links, not cause.",
-   "source": "The Philadelphia Tribune",
-   "date": "Nov 25",
-   "url": "https://www.phillytrib.com/news/local_news/chop-study-links-autism-developmental-delays-to-disadvantaged-neighborhoods/article_84b01891-70a4-4410-b036-c414b02e4879.html"
+   "title": "Black-white death gap has narrowed by more than half since 1993, study finds",
+   "dek": "American Cancer Society researchers in Annals of Internal Medicine found excess Black deaths fell 56% for men and 68% for women by 2023; maternal and homicide gaps persist, Black Enterprise reports.",
+   "source": "Black Enterprise",
+   "date": "Dec 1",
+   "url": "https://www.blackenterprise.com/mortality-gap-narrows-three-decades/"
   },
   {
    "sec": 4,
@@ -150,19 +138,11 @@
   },
   {
    "sec": 5,
-   "title": "Ruth E. Carter and The Breakfast Club lead BET's 4th HBCU Honors",
-   "dek": "Roy Wood Jr. hosts the special, taped Dec. 9 at MGM National Harbor; UNCF's Michael Lomax gets a lifetime award. It airs Dec. 20 at 8 p.m. ET on BET and BET Her, Blex Media reports.",
-   "source": "Blex Media",
-   "date": "Dec 1",
-   "url": "https://blexmedia.com/ruth-e-carter-the-breakfast-club-among-honorees-at-the-4th-annual-hbcu-honors-hosted-by-roy-wood-jr/"
-  },
-  {
-   "sec": 6,
-   "title": "Dr. Syreeta Rios builds an AI career coach for Black and brown women",
-   "dek": "Her Ascend AI platform pairs an AI advisor with project tracking and goal tools for women in corporate jobs, from $19 a month. She demoed it at AFROTECH 2026, AfroTech reports.",
-   "source": "AfroTech",
-   "date": "Nov 25",
-   "url": "https://afrotech.com/dr-syreeta-rios-created-an-ai-powered-career-and-project-platform"
+   "title": "Chi McBride, star of Boston Public and Hawaii Five-0, dies at 65",
+   "dek": "The Chicago-born actor also appeared in The Fresh Prince of Bel-Air, Undercover Brother and I, Robot. His son called the death unexpected; no cause was given, The St. Louis American reports.",
+   "source": "The St. Louis American",
+   "date": "Dec 2",
+   "url": "https://www.stlamerican.com/entertainment/chi-mcbride-scene-stealing-character-actor-beloved-by-generations-of-viewers-dies-at-65/"
   },
   {
    "sec": 6,
@@ -171,6 +151,19 @@
    "source": "NewsOne",
    "date": "Nov 30",
    "url": "https://newsone.com/6876600/ai-bots-black-owned-brands-cyber-monday/"
+  },
+  {
+   "sec": 6,
+   "title": "Environmental review overhaul passes as Black towns fight AI data centers",
+   "dek": "The House passed BAAJA 249-176. Critics say it could let some projects skip reviews and curb lawsuits; the NAACP is already suing xAI over Memphis turbines, Word In Black reports.",
+   "source": "Word In Black",
+   "date": "Dec 2",
+   "url": "https://wordinblack.com/2026/12/ai-is-the-future-environmental-racism-is-still-the-present/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1775519520461-6b6e068d9250?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Eric Stoynov / Unsplash",
+    "link": "https://unsplash.com/photos/two-server-racks-filled-with-electronic-components-and-wires-k27hkqXuveo"
+   }
   },
   {
    "sec": 7,
@@ -183,17 +176,6 @@
    "source": "Aftermath",
    "date": "Dec 2",
    "url": "https://aftermath.site/gta-vi-grand-theft-auto-girlsgta-girlies/"
-  },
-  {
-   "sec": 7,
-   "img": "img-gta-janelle",
-   "alt": "Janelle James smiling beside the Grand Theft Auto VI logo",
-   "credit": "Janelle James: ESSENCE · GTA VI logo: Rockstar Games",
-   "title": "GTA VI is out, with Black stars voicing roles and hosting its radio",
-   "dek": "Janelle James hosts and co-wrote an in-game radio show, TLC runs an R&B station and Burna Boy hosts an Afrobeats one in the Nov. 19 release, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Nov 20",
-   "url": "https://thegrio.com/2026/11/20/gta-vi-is-finally-here-and-filled-with-celebrity-appearances-here-are-some-notable-ones/"
   },
   {
    "sec": 7,
@@ -263,24 +245,25 @@
   },
   {
    "sec": 10,
-   "title": "Student homelessness hits a record, with Black students a quarter of the total",
-   "dek": "National Center for Homeless Education data show 1.55 million homeless students in 2024-25, up 13.1% in two years; 25.4% are Black. Some states identified fewer students after aid ended, AfroTech reports.",
-   "source": "AfroTech",
-   "date": "Nov 25",
-   "url": "https://afrotech.com/black-and-hispanic-children-and-youth-experiencing-most-homelessness"
+   "state": "MD",
+   "title": "Coalition sues Maryland for $6 billion over UMES underfunding",
+   "dek": "ForUMES says the HBCU got about 7% of Maryland's land-grant funding since 1890. The federal suit names Gov. Wes Moore and state higher-ed officials, Black Enterprise reports.",
+   "source": "Black Enterprise",
+   "date": "Dec 1",
+   "url": "https://www.blackenterprise.com/hbcu-6-billion-136-years-underfunding/"
   },
   {
    "sec": 10,
-   "state": "DC",
-   "title": "HBCU First LOOK festival awards $8,500 to student filmmakers",
-   "dek": "FAMU's Jada Davis won the $5,000 top prize for a doc on Black landownership at the Howard University festival, which drew 450-plus entries, Black Enterprise reports. Howard and Coppin State students also won.",
-   "source": "Black Enterprise",
-   "date": "Nov 24",
-   "url": "https://www.blackenterprise.com/hbcu-first-look-awards-8-5k-to-student-filmmakers-while-building-career-connections/",
+   "state": "GA",
+   "title": "MacKenzie Scott gives Achieve Atlanta another $8 million",
+   "dek": "The nonprofit helps nearly 9,000 Atlanta Public Schools students with college choices, applications and first jobs. Scott's first $8 million gift came in 2022, TheGrio reports.",
+   "source": "TheGrio",
+   "date": "Dec 1",
+   "url": "https://thegrio.com/2026/12/01/mackenzie-scott-achieve-atlanta-8-million-donation/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1483006117034-88fb35988047?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Ethan Robertson / Unsplash",
-    "link": "https://unsplash.com/photos/black-and-gray-folding-camera-nwfuaYecNUs"
+    "url": "https://images.unsplash.com/photo-1611106014123-092d7642f560?auto=format&fit=crop&w=1200&q=80",
+    "credit": "ibuki Tsubo / Unsplash",
+    "link": "https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-XV81dRUMzpo"
    }
   },
   {
@@ -326,14 +309,11 @@
   },
   {
    "sec": 12,
-   "title": "GTA VI's soundtrack is the first game album to top the Billboard 200",
-   "dek": "The 34-track set, with Cardi B, SZA and Travis Scott, debuted at No. 1 with 165,000 equivalent units, per Billboard and Luminate figures cited by That Grape Juice.",
-   "source": "That Grape Juice",
-   "date": "Nov 29",
-   "url": "https://thatgrapejuice.net/2026/11/billboard-200-gta-6-makes-history-as-first-video-game-soundtrack-to-hit-1/",
-   "img": "img-gta-album",
-   "alt": "Grand Theft Auto VI: The Album cover: neon script over a pink sunset, palm trees and a skyline, with Lucia and Jason in front",
-   "credit": "Rockstar"
+   "title": "Maceo Parker, James Brown's funk saxophonist, dies at 83",
+   "dek": "Parker joined Brown's band in 1964, played on \"Cold Sweat\" and later with Parliament-Funkadelic and Prince. His death was announced on his social accounts, The St. Louis American reports.",
+   "source": "The St. Louis American",
+   "date": "Dec 2",
+   "url": "https://www.stlamerican.com/entertainment/maceo-parker-whose-horn-helped-shape-the-sound-of-black-america-dies-at-83/"
   },
   {
    "sec": 13,
@@ -341,7 +321,12 @@
    "dek": "NAREB's 2026 housing report puts Black homeownership at 44.6% vs. 74.3% for white households, a 29.7-point gap, up from 23.8 points in 1970, the Chicago Crusader reports from NAREB's summit.",
    "source": "Chicago Crusader",
    "date": "Nov 28",
-   "url": "https://chicagocrusader.com/black-leaders-warn-homeownership-gap-growing-wider-homeownership/"
+   "url": "https://chicagocrusader.com/black-leaders-warn-homeownership-gap-growing-wider-homeownership/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1642775955839-830e41b93682?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Matt Hardison / Unsplash",
+    "link": "https://unsplash.com/photos/a-gray-house-with-a-white-porch-and-a-brown-door-Z63xuEskzXs"
+   }
   },
   {
    "sec": 13,
@@ -561,13 +546,13 @@
    "url": "https://www.washingtoninformer.com/tumaini-ghana-study-abroad/"
   },
   {
-   "sec": 13,
+   "sec": 0,
    "state": "PA",
-   "title": "PECO's electricity supply charge rises 10.3% on Dec. 1",
-   "dek": "PECO says a typical home will pay about $8.29 more a month, citing wholesale costs. Pennsylvania's winter shutoff moratorium for qualifying households also starts Dec. 1, the Tribune reports.",
+   "title": "Philly Council President Kenyatta Johnson drops his ad tax plan",
+   "dek": "Johnson had proposed extending the city's 7% outdoor ad tax to TV, radio, print and digital ads to raise up to $100 million a year for schools. He pulled it after pushback, the Tribune reports.",
    "source": "The Philadelphia Tribune",
-   "date": "Nov 25",
-   "url": "https://www.phillytrib.com/news/local_news/peco-to-increase-rates-10-3-on-dec-1-adding-pressure-on-stressed-households/article_d13a5837-45c3-4a21-a88e-8385c7fbb93e.html"
+   "date": "Dec 2",
+   "url": "https://www.phillytrib.com/news/local_news/council-president-kenyatta-johnson-drops-controversial-philadelphia-ad-tax-plan-to-thunderous-applause/article_b778ef36-f16d-4e9b-96ff-c49d9175a7cf.html"
   },
   {
    "sec": 8,
@@ -579,22 +564,22 @@
    "url": "https://www.thecharlottepost.com/news/2026/11/30/sports/charlotte-ad-kevin-white-i-understand-the-pressure/"
   },
   {
-   "sec": 13,
+   "sec": 5,
    "state": "TN",
-   "title": "Memphis council delays MLGW rate hikes and backs a water bill relief plan",
-   "dek": "The vote on gas and water increases moved to Dec. 8. A $1.3 million-a-year relief program could help 7,000 to 27,000 low-income families, the Tri-State Defender reports.",
+   "title": "Civil Rights Museum exhibit revisits seven anti-Black massacres",
+   "dek": "Memphis artist Ephraim Urevbu's The Record Remains, seven mixed media works on events such as the 1866 Memphis Massacre and Tulsa 1921, runs through Dec. 31, the Tri-State Defender reports.",
    "source": "Tri-State Defender",
-   "date": "Nov 25",
-   "url": "https://tri-statedefender.com/council-pauses-on-mlgw-rate-hikes-approves-bill-relief-program-for-low-income-ratepayers/11/25/"
+   "date": "Nov 30",
+   "url": "https://tri-statedefender.com/the-record-remains-exhibit-questions-who-gets-to-narrate-history-of-racial-violence/11/30/"
   },
   {
-   "sec": 12,
+   "sec": 1,
    "state": "MO",
-   "title": "Leslie Odom Jr. brings his Christmas Tour to St. Louis Dec. 2",
-   "dek": "The Tony and Grammy winner plays Stifel Theatre at 8 p.m. with songs from his two Christmas albums and Hamilton favorites, on an 18-city tour, The St. Louis American reports.",
+   "title": "Former state Rep. Courtney Curtis to lead the St. Louis NAACP",
+   "dek": "Curtis, a Ferguson native, succeeds Adolphus M. Pruitt II, who retires after 16 years as branch president. The handover is set to finish by Dec. 30, The St. Louis American reports.",
    "source": "The St. Louis American",
-   "date": "Nov 28",
-   "url": "https://www.stlamerican.com/entertainment/leslie-odom-jr-hopes-to-help-st-louis-make-a-holiday-memory/"
+   "date": "Dec 2",
+   "url": "https://www.stlamerican.com/news/former-rep-curtis-succeeds-pruitt-as-st-louis-naacp-president/"
   },
   {
    "sec": 2,
@@ -606,15 +591,6 @@
    "url": "https://www.stlamerican.com/news/community-news/she-recorded-police-then-lost-her-job/"
   },
   {
-   "sec": 2,
-   "state": "TX",
-   "title": "Dallas builder Royce Colley opens doors for aspiring Black builders",
-   "dek": "Dallas Weekly's Best of Black Dallas profile notes Black owners were 1.7% of U.S. construction firms with employees in 2022, per Brookings and Census data cited in the piece.",
-   "source": "Dallas Weekly",
-   "date": "Nov 25",
-   "url": "https://dallasweekly.com/2026/11/building-black-owned-construction-wealth/"
-  },
-  {
    "sec": 1,
    "state": "TX",
    "title": "Houston's Museum Park residents fight a bid to close Palm Street",
@@ -622,6 +598,15 @@
    "source": "Houston Defender",
    "date": "Nov 30",
    "url": "https://defendernetwork.com/news/local-state/museum-park-residents-fight-proposed-palm-street-closure/"
+  },
+  {
+   "sec": 0,
+   "state": "OK",
+   "title": "Tulsa Mayor Monroe Nichols marks two years with housing and crime numbers",
+   "dek": "Nichols cites about 1,500 people housed this year and homicides down 17%. He aims for 'functional zero' homelessness by 2030 and flags a 9-year North-South life gap, The Black Wall Street Times reports.",
+   "source": "The Black Wall Street Times",
+   "date": "Dec 2",
+   "url": "https://theblackwallsttimes.com/2026/12/02/monroe-nichols-two-years-tulsa-mayor/"
   },
   {
    "sec": 1,
@@ -633,13 +618,13 @@
    "url": "https://lasentinel.net/rain-couldnt-stop-the-giving-brotherhood-crusade-brings-thanksgiving-cheer-to-l-a-families.html"
   },
   {
-   "sec": 1,
+   "sec": 13,
    "state": "WA",
-   "title": "Byrd Barr Place gives out 1,500 turkeys as Seattle food needs grow",
-   "dek": "The Central District nonprofit's Nov. 21 giveaway grew from 1,000 turkeys last year. CEO Angela Griffin says demand is rising with housing and utility costs, The Seattle Medium reports.",
+   "title": "Seattle plan to cut housing fees up to 80% draws Central District pushback",
+   "dek": "Councilmember Dionne Foster's MHA Accelerator aims to restart stalled building. Opponents say it could forgo $241 million for affordable homes in areas facing displacement, The Seattle Medium reports.",
    "source": "The Seattle Medium",
-   "date": "Nov 25",
-   "url": "https://seattlemedium.com/byrd-barr-place-distributes-1500-turkeys-as-thanksgiving-food-needs-grow/"
+   "date": "Dec 2",
+   "url": "https://seattlemedium.com/fosters-proposal-seeks-to-reignite-seattle-housing-market/"
   }
  ],
  "weekly": [
@@ -653,21 +638,12 @@
    "url": "https://thegrio.com/2026/11/26/keisha-lance-bottoms-georgia-inauguration-2027/"
   },
   {
-   "sec": 3,
-   "state": "LA",
-   "img": "img-essencefest",
-   "alt": "Giant striped ESSENCE letters on the ESSENCE Stage at the 30th ESSENCE Festival of Culture in New Orleans",
-   "credit": "ESSENCE",
-   "title": "ESSENCE Fest will leave New Orleans in 2027 after 33 years",
-   "dek": "Owner Sundial Media Group says talks on a multiyear deal failed. Mayor Helena Moreno cited unpaid local vendors and says a Black-led festival will take its place, That Grape Juice reports.",
-   "source": "That Grape Juice",
-   "date": "Nov 25",
-   "url": "https://thatgrapejuice.net/2026/11/essence-festival-of-culture-is-leaving-new-orleans-after-33-years/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1568693059993-a239b9cd4957?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Rosie Kerr / Unsplash",
-    "link": "https://unsplash.com/photos/brown-and-gray-3-story-building-nUkxLPE5Fto"
-   }
+   "sec": 4,
+   "title": "Black-white death gap has narrowed by more than half since 1993, study finds",
+   "dek": "American Cancer Society researchers in Annals of Internal Medicine found excess Black deaths fell 56% for men and 68% for women by 2023; maternal and homicide gaps persist, Black Enterprise reports.",
+   "source": "Black Enterprise",
+   "date": "Dec 1",
+   "url": "https://www.blackenterprise.com/mortality-gap-narrows-three-decades/"
   },
   {
    "sec": 12,
@@ -688,7 +664,12 @@
    "dek": "NAREB's 2026 housing report puts Black homeownership at 44.6% vs. 74.3% for white households, a 29.7-point gap, up from 23.8 points in 1970, the Chicago Crusader reports from NAREB's summit.",
    "source": "Chicago Crusader",
    "date": "Nov 28",
-   "url": "https://chicagocrusader.com/black-leaders-warn-homeownership-gap-growing-wider-homeownership/"
+   "url": "https://chicagocrusader.com/black-leaders-warn-homeownership-gap-growing-wider-homeownership/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1642775955839-830e41b93682?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Matt Hardison / Unsplash",
+    "link": "https://unsplash.com/photos/a-gray-house-with-a-white-porch-and-a-brown-door-Z63xuEskzXs"
+   }
   }
  ],
  "monthly": [
