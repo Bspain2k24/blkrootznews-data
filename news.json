@@ -251,11 +251,9 @@
    "source": "The Washington Informer",
    "date": "Nov 24",
    "url": "https://www.washingtoninformer.com/americans-living-overseas-holidays/",
-   "photo": {
-    "url": "https://images.pexels.com/photos/6184491/pexels-photo-6184491.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "credit": "Yaroslav Shuraev / Pexels",
-    "link": "https://www.pexels.com/photo/christmas-decorations-and-breads-on-dinner-table-6184491/"
-   }
+   "img": "img-holiday-abroad",
+   "alt": "A Black family laughing and opening gifts by a Christmas tree in a Paris apartment, with the Eiffel Tower in the window",
+   "credit": "Courtesy photo"
   },
   {
    "sec": 10,
