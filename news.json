@@ -392,11 +392,9 @@
    "source": "TheGrio",
    "date": "Dec 2",
    "url": "https://thegrio.com/2026/12/02/druski-collect-and-praise-netflix-interview/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1618861297248-3438b3d9aae9?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Brands&People / Unsplash",
-    "link": "https://unsplash.com/photos/red-lighted-stage-with-red-light-uLRrrDtatBA"
-   }
+   "img": "img-druski",
+   "alt": "Druski laughing in a pink utility vest over a white T-shirt against a white wall",
+   "credit": "Rowmel Findley"
   },
   {
    "sec": 16,
