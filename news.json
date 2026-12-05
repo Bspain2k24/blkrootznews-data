@@ -1,28 +1,32 @@
 {
- "updated": "2026-12-03",
- "lead": 0,
+ "updated": "2026-12-05",
+ "lead": 7,
  "stories": [
   {
    "sec": 0,
-   "state": "MS",
-   "title": "Mississippi redraws the Supreme Court district that seated all its Black justices",
-   "dek": "Only four of 125 justices have been Black, all from District 1. A map from Gov. Tate Reeves's special session adds majority-white counties to it as a federal challenge goes on, Capital B reports.",
+   "state": "GA",
+   "title": "Georgia's first Black agriculture commissioner-elect faces a wave of backlash",
+   "dek": "Democrat Katherine Juhan-Arnold won 53% to 46%. Since then, a petition has questioned her credentials and the State Ethics Commission filed a disclosure complaint, Capital B reports.",
    "source": "Capital B",
    "date": "Dec 2",
-   "url": "https://capitalbnews.org/mississippi-supreme-court-redistricting-voting-rights/"
+   "url": "https://capitalbnews.org/katherine-juhan-arnold-georgia-agriculture-commissioner/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1780332514648-516e9dad94c6?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Kern Morris / Unsplash",
+    "link": "https://unsplash.com/photos/a-red-tractor-plowing-a-field-under-a-blue-sky-5Yl2TSsqMXk"
+   }
   },
   {
    "sec": 0,
-   "state": "GA",
-   "title": "Stacey Abrams' Fair Fight will wind down at the end of 2026",
-   "dek": "The voting rights group says it met its founding mission and will share its research and data with partner groups. Abrams will lead a new phase focused on state and local work, TheGrio reports.",
+   "title": "House votes to award the 761st 'Black Panthers' tank battalion a Gold Medal",
+   "dek": "H.R. 1628, from Alabama Reps. Terri Sewell and Gary Palmer, honors the first Black soldiers to fight in a U.S. armored unit in WWII. It passed by voice vote and goes to the Senate, TheGrio reports.",
    "source": "TheGrio",
-   "date": "Dec 1",
-   "url": "https://thegrio.com/2026/12/01/stacey-abrams-fair-fight-winding-down-evolution/",
+   "date": "Dec 3",
+   "url": "https://thegrio.com/2026/12/03/alabama-lawmakers-bill-black-american-world-war-two-honor/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1466780446965-2072a3de8a43?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Elliott Stallion / Unsplash",
-    "link": "https://unsplash.com/photos/polling-station-poster-on-clear-glass-door-1UY8UuUkids"
+    "url": "https://images.unsplash.com/photo-1648135589381-a07e0ca19d87?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Chad Stembridge / Unsplash",
+    "link": "https://unsplash.com/photos/the-dome-of-the-u-s-capitol-building-z8hyRY0elbM"
    }
   },
   {
@@ -50,29 +54,24 @@
   },
   {
    "sec": 2,
-   "title": "Christin Marie Nichols on growing a TikTok Shop jewelry hit",
-   "dek": "Nichols says listening to customers built Christin Marie Studio, which AfroTech calls one of TikTok Shop's top-selling jewelry brands. She says it has passed its goals, mostly through organic growth.",
-   "source": "AfroTech",
-   "date": "Nov 27",
-   "url": "https://afrotech.com/christin-marie-nichols-grew-one-of-tiktok-shops-top-jewelry-brands",
+   "title": "OWN's Tina Perry is tapped to lead BET, MTV and VH1 under Skydance",
+   "dek": "Perry will run Skydance's Talent, Music and Live group as BET's Louis Carr departs; Brian Rikuda is named head of BET, Black Enterprise reports, citing TheGrio and the L.A. Sentinel.",
+   "source": "Black Enterprise",
+   "date": "Nov 30",
+   "url": "https://www.blackenterprise.com/skydance-tina-perry-lead-bet-mtv-and-vh1/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1611107683227-e9060eccd846?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Syed F Hashemi / Unsplash",
-    "link": "https://unsplash.com/photos/gold-chain-necklace-on-white-surface-aldDZePniqg"
+    "url": "https://images.unsplash.com/photo-1758553026412-bc1da0ebd366?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Jakub Żerdzicki / Unsplash",
+    "link": "https://unsplash.com/photos/filmmakers-desk-with-camera-lenses-and-monitors-_XaZCGUFXeE"
    }
   },
   {
    "sec": 2,
-   "title": "Felicia Jackson's CPRWrap lands in 1,165 CVS stores",
-   "dek": "The Chattanooga native built the CPR aid for bystanders after freezing during her son's choking scare. It is now sold in CVS stores in 47 states and online, she told AfroTech.",
-   "source": "AfroTech",
-   "date": "Nov 30",
-   "url": "https://afrotech.com/cprwrap-a-user-friendly-cpr-aid-created-by-felicia-jackson-available-in-cvs-stores",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1766997199975-808318e1ca9b?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Markus Kammermann / Unsplash",
-    "link": "https://unsplash.com/photos/vintage-first-aid-kit-and-lantern-on-grass--SJ7rkvb6Jc"
-   }
+   "title": "Byron Allen relaunches Local Now as free streamer BuzzFeed TV on Dec. 11",
+   "dek": "The ad-supported service will carry 765 free channels, including 223 local BuzzFeed City channels. Allen bought 51% of BuzzFeed in May for about $120 million, Blex Media reports.",
+   "source": "Blex Media",
+   "date": "Dec 4",
+   "url": "https://blexmedia.com/byron-allen-takes-buzzfeed-into-free-streaming-buzzfeed-tv/"
   },
   {
    "sec": 3,
@@ -89,17 +88,12 @@
   },
   {
    "sec": 3,
-   "state": "LA",
-   "title": "Descendants raise freedom signs along Louisiana's 'Cancer Alley'",
-   "dek": "The Descendants Project and The Natural History Museum unveiled Mapping Freedom, 10 street signs and a welcome sign in the river parishes, on a Nov. 13 tour, The Black Wall Street Times reports.",
-   "source": "The Black Wall Street Times",
-   "date": "Nov 27",
-   "url": "https://theblackwallsttimes.com/2026/11/27/black-descendants-raise-signs-of-freedom-in-louisianas-river-parishes-reclaiming-history-beyond-cancer-alley/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1712519967173-436edc06f8fd?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Jaz Blakeston-Petch / Unsplash",
-    "link": "https://unsplash.com/photos/a-body-of-water-surrounded-by-trees-covered-in-spanish-moss-ef9VCs8Yox4"
-   }
+   "state": "DC",
+   "title": "Shanita Brackett named director of the Smithsonian's Black history museum",
+   "dek": "At NMAAHC since 2016 and acting director since March 2025, she starts Dec. 14 as the museum faces Trump administration scrutiny and Secretary Lonnie Bunch steps down, Capital B reports.",
+   "source": "Capital B",
+   "date": "Dec 3",
+   "url": "https://capitalbnews.org/smithsonian-shanita-brackett-african-american-museum/"
   },
   {
    "sec": 4,
@@ -141,19 +135,24 @@
   },
   {
    "sec": 5,
-   "title": "Chi McBride, star of Boston Public and Hawaii Five-0, dies at 65",
-   "dek": "The Chicago-born actor also appeared in The Fresh Prince of Bel-Air, Undercover Brother and I, Robot. His son called the death unexpected; no cause was given, The St. Louis American reports.",
-   "source": "The St. Louis American",
+   "title": "Adrienne Kennedy, Obie-winning playwright of Funnyhouse of a Negro, dies at 95",
+   "dek": "Kennedy wrote more than 20 plays and made her Broadway debut at 91 with Ohio State Murders, starring Audra McDonald. Her son confirmed her death, Blex Media reports.",
+   "source": "Blex Media",
    "date": "Dec 2",
-   "url": "https://www.stlamerican.com/entertainment/chi-mcbride-scene-stealing-character-actor-beloved-by-generations-of-viewers-dies-at-65/"
+   "url": "https://blexmedia.com/adrienne-kennedy-dies-groundbreaking-obie-winning-playwright/"
   },
   {
    "sec": 6,
-   "title": "AI shopping tools may be sidelining Black-owned brands on Cyber Monday",
-   "dek": "Adobe projected a record $15.1B in Cyber Monday sales, with AI-driven retail traffic up 88%. NewsOne reports AI picks favor big brands with ad budgets and reviews, leaving small Black brands behind.",
-   "source": "NewsOne",
-   "date": "Nov 30",
-   "url": "https://newsone.com/6876600/ai-bots-black-owned-brands-cyber-monday/"
+   "title": "About 4 in 10 Black adults have turned to AI for mental health advice, survey finds",
+   "dek": "Word In Black's survey of 764 Black adults, drawn from readers and an online panel, found 7 in 10 under 35 had done so; only 57% felt AI respected their experiences as Black people.",
+   "source": "Word In Black",
+   "date": "Dec 3",
+   "url": "https://wordinblack.com/2026/12/wib-report-black-americans-using-ai-for-mental-health/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1739269552505-9263189ce9eb?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Ninthgrid / Unsplash",
+    "link": "https://unsplash.com/photos/a-woman-sitting-on-a-couch-looking-at-her-cell-phone-TRkyQgyb4c0"
+   }
   },
   {
    "sec": 6,
@@ -170,14 +169,11 @@
   },
   {
    "sec": 7,
-   "img": "img-gta-fits",
-   "alt": "GTA VI's Jason and Lucia in matching black outfits and teal-and-black sneakers, leaning on a black SUV in front of a teal mural",
-   "credit": "\"Tiffany Couple Outfit\" by @wolfdot on gtafits.com / Rockstar Games",
-   "title": "GTA Fits lets GTA VI players share and shop Jason and Lucia's best outfits",
-   "dek": "ComicBook.com reports the fan-built site from developer squishguin lists each outfit's pieces and where to find them in Leonida, with a store map, challenges and voting.",
-   "source": "ComicBook.com",
-   "date": "Dec 2",
-   "url": "https://comicbook.com/gaming/feature/grand-theft-auto-6-players-create-gta-fits-website-to-easily-find-the-best-outfits-for-jason-lucia/"
+   "title": "The Doux co-founder Maya Smith built a Roblox salon game with her family",
+   "dek": "Black Girl Gamers talks with Smith about My Salon Empire, a free Roblox tycoon game that it reports had about 5.2 million visits by mid-November and hit No. 7 on Roblox's brand games chart.",
+   "source": "Black Girl Gamers",
+   "date": "Nov 29",
+   "url": "https://www.theblackgirlgamers.com/articles/the-douxs-maya-smith-on-my-salon-empire-your-clients-are-your-boss/"
   },
   {
    "sec": 7,
@@ -192,24 +188,13 @@
    "url": "https://aftermath.site/gta-vi-grand-theft-auto-girlsgta-girlies/"
   },
   {
-   "sec": 7,
-   "title": "The Doux's Maya Smith turns salon life into a Roblox tycoon game",
-   "dek": "My Salon Empire, built with her family, had about 5.2 million visits by mid-November and hit No. 7 on Roblox's top brand games chart in its first month, Black Girl Gamers reports.",
-   "source": "Black Girl Gamers",
-   "date": "Nov 29",
-   "url": "https://www.theblackgirlgamers.com/articles/the-douxs-maya-smith-on-my-salon-empire-your-clients-are-your-boss/"
-  },
-  {
    "sec": 8,
-   "state": "CA",
-   "img": "img-sparks-ogwumike",
-   "alt": "Nneka Ogwumike #30 of the Los Angeles Sparks celebrates after the game against the New York Liberty at Crypto.com Arena on June 21, 2026, in Los Angeles",
-   "credit": "Melina Pizano/Getty Images via Forbes",
-   "title": "Kwanza Jones and José Feliciano near a record $750M Sparks purchase",
-   "dek": "Citing Sportico, TheGrio reports the couple is close to buying the WNBA's Los Angeles Sparks from Mark Walter. The deal is not final; it would top the $300 million paid for the Sun.",
-   "source": "TheGrio",
-   "date": "Nov 19",
-   "url": "https://thegrio.com/2026/11/19/kwanza-jones-jose-feliciano-wnba-los-angeles-sparks-deal/",
+   "state": "GA",
+   "title": "Atlanta Dream buy the largest practice facility built for a WNBA team",
+   "dek": "The Dream bought the 116,000-square-foot former Overtime Elite arena at Atlantic Station and plan to move in before 2027 camp; Angel Reese praised it on Instagram, CBS Sports reports.",
+   "source": "CBS Sports",
+   "date": "Dec 4",
+   "url": "https://www.cbssports.com/wnba/news/angel-reese-atlanta-dream-transformational-new-practice-facility/",
    "photo": {
     "url": "https://images.unsplash.com/photo-1559369064-c4d65141e408?auto=format&fit=crop&w=1200&q=80",
     "credit": "Patrick Schöpflin / Unsplash",
@@ -246,14 +231,14 @@
   },
   {
    "sec": 9,
+   "img": "img-holiday-abroad",
+   "alt": "A Black family laughing and opening gifts by a Christmas tree in a Paris apartment, with the Eiffel Tower in the window",
+   "credit": "Courtesy photo",
    "title": "Americans abroad, from D.C. to Rio, keep holiday traditions alive",
    "dek": "The Washington Informer talks with Americans in Australia, Brazil and Germany, including D.C. pro hooper Kierell Green, about recreating Thanksgiving meals and Friendsgiving far from home.",
    "source": "The Washington Informer",
    "date": "Nov 24",
-   "url": "https://www.washingtoninformer.com/americans-living-overseas-holidays/",
-   "img": "img-holiday-abroad",
-   "alt": "A Black family laughing and opening gifts by a Christmas tree in a Paris apartment, with the Eiffel Tower in the window",
-   "credit": "Courtesy photo"
+   "url": "https://www.washingtoninformer.com/americans-living-overseas-holidays/"
   },
   {
    "sec": 10,
@@ -262,21 +247,21 @@
    "dek": "ForUMES says the HBCU got about 7% of Maryland's land-grant funding since 1890. The federal suit names Gov. Wes Moore and state higher-ed officials, Black Enterprise reports.",
    "source": "Black Enterprise",
    "date": "Dec 1",
-   "url": "https://www.blackenterprise.com/hbcu-6-billion-136-years-underfunding/"
+   "url": "https://www.blackenterprise.com/hbcu-6-billion-136-years-underfunding/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1760121788536-9797394e210e?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Zsófia Hajnal / Unsplash",
+    "link": "https://unsplash.com/photos/empty-lecture-hall-with-rows-of-seats-I8PUo5Xk8DU"
+   }
   },
   {
    "sec": 10,
    "state": "GA",
-   "title": "MacKenzie Scott gives Achieve Atlanta another $8 million",
-   "dek": "The nonprofit helps nearly 9,000 Atlanta Public Schools students with college choices, applications and first jobs. Scott's first $8 million gift came in 2022, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Dec 1",
-   "url": "https://thegrio.com/2026/12/01/mackenzie-scott-achieve-atlanta-8-million-donation/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1611106014123-092d7642f560?auto=format&fit=crop&w=1200&q=80",
-    "credit": "ibuki Tsubo / Unsplash",
-    "link": "https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-XV81dRUMzpo"
-   }
+   "title": "Spelman and Morehouse students press for change after assault allegations",
+   "dek": "After two alleged sexual assaults this year, both colleges announced external Title IX reviews. Students said the schools' joint statement made the cases seem minor, Capital B reports.",
+   "source": "Capital B",
+   "date": "Dec 3",
+   "url": "https://capitalbnews.org/spelman-morehouse-campus-sexual-assault/"
   },
   {
    "sec": 11,
@@ -346,7 +331,12 @@
    "dek": "Cards and transfers stopped after Nov. 19. Deposits stay at Coastal Community Bank until members move them or get a check; Ben Crump's DreamFi is the new partner, AfroTech reports.",
    "source": "AfroTech",
    "date": "Nov 23",
-   "url": "https://afrotech.com/greenwood-bank-announced-all-accounts-would-close-nov-19"
+   "url": "https://afrotech.com/greenwood-bank-announced-all-accounts-would-close-nov-19",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1560472355-536de3962603?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Stephen Phillips - Hostreviews.co.uk / Unsplash",
+    "link": "https://unsplash.com/photos/brown-wallet-em37kS8WJJQ"
+   }
   },
   {
    "sec": 14,
@@ -363,12 +353,12 @@
   },
   {
    "sec": 14,
-   "state": "NC",
-   "title": "Danielle Brooks joins Free Joan Little, a doc on a landmark 1975 acquittal",
-   "dek": "Brooks, who voices Little, and Sabrina Schmidt Gordon are executive producers of Yoruba Richen's short doc. Reel South and PBS North Carolina will distribute it, including on YouTube, Blex Media reports.",
-   "source": "Blex Media",
-   "date": "Nov 26",
-   "url": "https://blexmedia.com/free-joan-little-documentary-danielle-brooks-and-sabrina-schmidt-gordon-as-executive-producers/"
+   "state": "MS",
+   "title": "P-Valley's final season premieres Dec. 4 on Starz with two episodes",
+   "dek": "Creator Katori Hall and stars Nicco Annan, Brandee Evans, Gail Bean and J. Alphonse Nicholson tell TheGrio the season is about dreams that reach past Chucalissa.",
+   "source": "TheGrio",
+   "date": "Dec 2",
+   "url": "https://thegrio.com/2026/12/02/p-valley-season-3-cast-interview-final-season-starz/"
   },
   {
    "sec": 15,
@@ -397,31 +387,28 @@
   },
   {
    "sec": 16,
-   "img": "img-kevonstage",
-   "alt": "A scene from The Airport: a smiling pilot in uniform in the cockpit",
-   "credit": "The Airport / Tubi",
-   "title": "KevOnStage's improv sitcom The Airport lands on Tubi",
-   "dek": "All 10 episodes premiered Nov. 19. Kevin Fredricks leads a cast of more than 45 comedians and creators, including Tabitha Brown, Tony Baker and Spice Adams, That Grape Juice reports.",
-   "source": "That Grape Juice",
-   "date": "Nov 19",
-   "url": "https://thatgrapejuice.net/entertainment/2026/11/tv-trailer-kevonstages-the-airport-improv-comedy-series/",
+   "title": "Druski's megachurch comedy Collect & Praise is streaming on Netflix",
+   "dek": "The six-episode series, based on his viral sketch, co-stars Mike Epps and is the first project under Druski's multiyear Netflix deal. It premiered Dec. 1, TheGrio reports.",
+   "source": "TheGrio",
+   "date": "Dec 2",
+   "url": "https://thegrio.com/2026/12/02/druski-collect-and-praise-netflix-interview/",
    "photo": {
-    "url": "https://images.pexels.com/photos/2425131/pexels-photo-2425131.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "credit": "Luis Quintero / Pexels",
-    "link": "https://www.pexels.com/photo/2425131/"
+    "url": "https://images.unsplash.com/photo-1618861297248-3438b3d9aae9?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Brands&People / Unsplash",
+    "link": "https://unsplash.com/photos/red-lighted-stage-with-red-light-uLRrrDtatBA"
    }
   },
   {
    "sec": 16,
-   "title": "Ego Nwodim leads the space heist comedy Moon Bandits, which has wrapped",
-   "dek": "Michael Lukk Litwak's action comedy, with Liza Koshy and Cynthia Nixon, follows bandits stopping a company replacing humans with robots. No release date or platform is set, Blex Media reports.",
+   "title": "Ms. Pat's cooking comedy talk show Whiskin' It All moves to VH1 Dec. 7",
+   "dek": "In the former YouTube series, guests try to teach the comic, who can't cook, a recipe. It premieres with two half-hour episodes at 10 and 10:30 p.m. ET in a six-episode run, Blex Media reports.",
    "source": "Blex Media",
-   "date": "Nov 30",
-   "url": "https://blexmedia.com/action-comedy-moon-bandits-wraps-filming-with-ego-nwodim-among-the-ensemble-cast/",
+   "date": "Dec 4",
+   "url": "https://blexmedia.com/ms-pats-cooking-comedy-talk-show-whiskin-it-all-jumps-from-youtube-to-vh1-with-december-7-premiere-trailer/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1681381139669-0f250b9a15e3?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Sergei Akimkin / Unsplash",
-    "link": "https://unsplash.com/photos/a-full-moon-is-seen-in-the-night-sky-LVFJ-ZqRwIc"
+    "url": "https://images.unsplash.com/photo-1556910148-3adb7f0c665a?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Odiseo Castrejon / Unsplash",
+    "link": "https://unsplash.com/photos/partly-opened-blue-metal-pot-on-stove-xPPoMWL4r_A"
    }
   },
   {
@@ -478,6 +465,20 @@
    }
   },
   {
+   "sec": 14,
+   "q": true,
+   "title": "Onyx Keesha's free vertical series sends 25 holiday love notes to lesbians",
+   "dek": "25 Days of Christmas: A Love Notes Holiday Edition posts a short scripted episode daily through Dec. 25 on Instagram, Facebook, TikTok and YouTube Shorts, GAYE Magazine reports.",
+   "source": "GAYE Magazine",
+   "date": "Dec 4",
+   "url": "https://www.gayemagazine.com/onyx-keesha-has-25-love-notes-for-the-lesbians-in-new-christmas-vertical-series/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1544438369-a34666f8ff77?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Andy Holmes / Unsplash",
+    "link": "https://unsplash.com/photos/string-lights-with-bokeh-lights-background-5j7EenhzU2s"
+   }
+  },
+  {
    "sec": 12,
    "q": true,
    "title": "Pandora launches AGENDA, an R&B station centering queer artists",
@@ -511,19 +512,6 @@
    "source": "GAYE Magazine",
    "date": "Nov 21",
    "url": "https://www.gayemagazine.com/toni-bryce-talks-p-valley-season-3-black-trans-visibility-embracing-her-body/"
-  },
-  {
-   "sec": 14,
-   "q": true,
-   "state": "CA",
-   "img": "img-lena-waithe",
-   "alt": "Lena Waithe in a gray ribbed turtleneck, with braided hair and gold earrings, against a warm ochre backdrop",
-   "credit": "Chris Lowe",
-   "title": "Lena Waithe's Around the Table readings spotlight Black masc writers",
-   "dek": "Waithe's new monthly Los Angeles series stages original scripts as live readings. GAYE Magazine profiles her chief of staff, Brooklynn Fields, whose co-written script the LET OUT was read Nov. 19.",
-   "source": "GAYE Magazine",
-   "date": "Nov 19",
-   "url": "https://www.gayemagazine.com/lena-waithe-makes-room-for-a-more-black-masc-hollywood-featuring-brooklynn-fields-as-a-writer-to-watch/"
   },
   {
    "sec": 12,
@@ -592,13 +580,13 @@
    "url": "https://www.stlamerican.com/news/former-rep-curtis-succeeds-pruitt-as-st-louis-naacp-president/"
   },
   {
-   "sec": 2,
-   "state": "MO",
-   "title": "Clayton server says she was fired after filming a police encounter",
-   "dek": "Janea West, a mother of three, recorded officers with a woman outside Peel Wood Fired Pizza. Peel cited its phone and social media rules; police say they sought no discipline, The St. Louis American reports.",
-   "source": "The St. Louis American",
-   "date": "Nov 27",
-   "url": "https://www.stlamerican.com/news/community-news/she-recorded-police-then-lost-her-job/"
+   "sec": 1,
+   "state": "IN",
+   "title": "Gary council approves a U.S. Steel tax deal despite resident concerns",
+   "dek": "The deal lets Gary issue up to $195 million in bonds for Gary Works upgrades; U.S. Steel adds $4 million for housing and $14.7 million for development and safety, Capital B Gary reports.",
+   "source": "Capital B",
+   "date": "Dec 2",
+   "url": "https://gary.capitalbnews.org/gary-us-steel-tax-deal-approved/"
   },
   {
    "sec": 1,
@@ -640,15 +628,11 @@
  "weekly": [
   {
    "sec": 0,
-   "state": "GA",
-   "img": "img-kbottoms",
-   "alt": "Keisha Lance Bottoms smiling outdoors in a green suit and shirt with gold hoop earrings",
-   "credit": "Michael A. Schwarz",
-   "title": "Keisha Lance Bottoms sets a Jan. 12 inauguration as Georgia governor",
-   "dek": "The governor-elect, whom TheGrio calls the nation's first Black woman governor, will be sworn in at 11 a.m. at Atlanta's State Farm Arena, picked for its size amid public interest.",
+   "title": "Rep. Troy Carter elected chair of a record 68-member Congressional Black Caucus",
+   "dek": "The Louisiana Democrat will be the CBC's 30th chair from Jan. 3, succeeding Rep. Yvette Clarke, with a focus he calls affordability, accessibility and accountability, TheGrio reports.",
    "source": "TheGrio",
-   "date": "Nov 26",
-   "url": "https://thegrio.com/2026/11/26/keisha-lance-bottoms-georgia-inauguration-2027/"
+   "date": "Dec 2",
+   "url": "https://thegrio.com/2026/12/02/troy-carter-elected-congressional-black-caucus-chairman/"
   },
   {
    "sec": 4,
@@ -672,17 +656,13 @@
    "url": "https://www.yahoo.com/entertainment/music/articles/tyla-partynextdoor-win-chaka-khan-164519567.html"
   },
   {
-   "sec": 13,
-   "title": "Black homeownership gap is wider than in 1970, NAREB report finds",
-   "dek": "NAREB's 2026 housing report puts Black homeownership at 44.6% vs. 74.3% for white households, a 29.7-point gap, up from 23.8 points in 1970, the Chicago Crusader reports from NAREB's summit.",
-   "source": "Chicago Crusader",
-   "date": "Nov 28",
-   "url": "https://chicagocrusader.com/black-leaders-warn-homeownership-gap-growing-wider-homeownership/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1642775955839-830e41b93682?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Matt Hardison / Unsplash",
-    "link": "https://unsplash.com/photos/a-gray-house-with-a-white-porch-and-a-brown-door-Z63xuEskzXs"
-   }
+   "sec": 3,
+   "state": "DC",
+   "title": "Shanita Brackett named director of the Smithsonian's Black history museum",
+   "dek": "At NMAAHC since 2016 and acting director since March 2025, she starts Dec. 14 as the museum faces Trump administration scrutiny and Secretary Lonnie Bunch steps down, Capital B reports.",
+   "source": "Capital B",
+   "date": "Dec 3",
+   "url": "https://capitalbnews.org/smithsonian-shanita-brackett-african-american-museum/"
   }
  ],
  "monthly": [
@@ -705,15 +685,26 @@
    "url": "https://thegrio.com/2026/11/13/emanuel-nine-memorial-erected-mother-emanuel-ame-church/"
   },
   {
-   "sec": 8,
-   "title": "Valkyries-Dream Finals draws the WNBA's biggest audience since 1999",
-   "dek": "The seven-game series against the Atlanta Dream averaged 1.88 million viewers, up 30% from 2025, the league says. Game 7 drew 3.3 million, a record for a WNBA playoff game.",
-   "source": "WNBA",
-   "date": "Nov 4",
-   "img": "img-wnba",
-   "alt": "An Atlanta Dream player defends as a Golden State Valkyries player drives to the basket",
-   "credit": "Getty Images",
-   "url": "https://www.wnba.com/news/2026-wnba-finals-most-watched-since-1999"
+   "sec": 5,
+   "pin": true,
+   "featured": true,
+   "state": "NC",
+   "img": "img-douglas-tubman",
+   "alt": "Aaron Douglas's 1931 Harriet Tubman painting: blue-green silhouettes, a central figure raising arms with broken chains",
+   "credit": "Sotheby's",
+   "yt": "s-3VQTWbqUQ",
+   "vidTitle": "Kasi Lemmons on Aaron Douglas' Harriet Tubman",
+   "fbCredit": "Sotheby's",
+   "title": "Aaron Douglas's Harriet Tubman painting sells for $14.4M at Sotheby's",
+   "dek": "Bennett College sold the 1931 work, far above a $2.5M-$3.5M estimate, to fund a women's health initiative. Some students and alumni opposed the sale, Black Enterprise reports.",
+   "source": "Black Enterprise",
+   "date": "Nov 19",
+   "url": "https://www.blackenterprise.com/aaron-douglas-harriet-tubman-sotheby-auction/",
+   "photo": {
+    "url": "https://images.pexels.com/photos/14638945/pexels-photo-14638945.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "credit": "Wellington Silva / Pexels",
+    "link": "https://www.pexels.com/photo/people-taking-photos-of-the-painting-hanging-on-the-wall-14638945/"
+   }
   },
   {
    "sec": 13,
