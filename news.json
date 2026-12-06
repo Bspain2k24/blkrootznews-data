@@ -213,11 +213,9 @@
    "source": "Black Girl Gamers",
    "date": "Nov 29",
    "url": "https://www.theblackgirlgamers.com/articles/the-douxs-maya-smith-on-my-salon-empire-your-clients-are-your-boss/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1621645539688-b4b6a1c3699d?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Joshua Lawrence / Unsplash",
-    "link": "https://unsplash.com/photos/red-and-white-chair-near-glass-window-cSb1Bm5ZAxk"
-   }
+   "img": "img-doux-roblox",
+   "alt": "Two Roblox avatars from My Salon Empire beside The Doux hair products, including 808 Base Gel and Dear Mama Moisture Milk",
+   "credit": "The Doux"
   },
   {
    "sec": 7,
