@@ -1,7 +1,21 @@
 {
  "updated": "2026-12-06",
- "lead": 5,
+ "lead": 6,
  "stories": [
+  {
+   "sec": 0,
+   "state": "GA",
+   "pin": true,
+   "top": true,
+   "img": "img-abrams-14th",
+   "alt": "Stacey Abrams speaks into a microphone on a panel with Birmingham Mayor Randall Woodfin and the film's producers after an Atlanta screening of 14th",
+   "credit": "Noah Washington for The Atlanta Voice",
+   "title": "Stacey Abrams urges action after Atlanta screening of 14th",
+   "dek": "After Ava DuVernay's 14th screened at Atlantic Station, Abrams called the 14th Amendment “the everything bagel of democracy” and told students, “Power is permanent, but you have to believe you can seize it.” Birmingham Mayor Randall Woodfin and producers Tammy Thomas Garnes and Paul Garnes joined her, The Atlanta Voice reports.",
+   "source": "The Atlanta Voice",
+   "date": "Dec 5",
+   "url": "https://theatlantavoice.com/politics/stacey-abrams-urges-action-after-atlanta-screening-of-14th-f5dfb63c"
+  },
   {
    "sec": 0,
    "img": "img-ga-ag",
@@ -358,7 +372,6 @@
   {
    "sec": 14,
    "pin": true,
-   "top": true,
    "img": "img-14th",
    "alt": "A still from 14th: two women talk across a desk in a wood-paneled office beside an American flag",
    "credit": "Netflix / ARRAY",
