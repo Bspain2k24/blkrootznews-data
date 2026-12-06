@@ -193,11 +193,9 @@
    "source": "CBS Sports",
    "date": "Dec 4",
    "url": "https://www.cbssports.com/wnba/news/angel-reese-atlanta-dream-transformational-new-practice-facility/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1559369064-c4d65141e408?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Patrick Schöpflin / Unsplash",
-    "link": "https://unsplash.com/photos/basketball-court-hEQpoeUuJXA"
-   }
+   "img": "img-dream",
+   "alt": "Atlanta Dream players, including Angel Reese and Allisha Gray, high-fiving on the court",
+   "credit": "Colin Hubbard/Getty Images for WSB-TV Atlanta"
   },
   {
    "sec": 8,
