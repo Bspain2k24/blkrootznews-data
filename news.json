@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-05",
- "lead": 7,
+ "updated": "2026-12-06",
+ "lead": 5,
  "stories": [
   {
    "sec": 0,
+   "img": "img-ga-ag",
+   "alt": "Portrait of Katherine Juhan-Arnold smiling outdoors in a dark blazer",
+   "credit": "Courtesy photo",
    "state": "GA",
    "title": "Georgia's first Black agriculture commissioner-elect faces a wave of backlash",
    "dek": "Democrat Katherine Juhan-Arnold won 53% to 46%. Since then, a petition has questioned her credentials and the State Ethics Commission filed a disclosure complaint, Capital B reports.",
    "source": "Capital B",
    "date": "Dec 2",
-   "url": "https://capitalbnews.org/katherine-juhan-arnold-georgia-agriculture-commissioner/",
-   "img": "img-ga-ag",
-   "alt": "Portrait of Katherine Juhan-Arnold smiling outdoors in a dark blazer",
-   "credit": "Courtesy photo"
+   "url": "https://capitalbnews.org/katherine-juhan-arnold-georgia-agriculture-commissioner/"
   },
   {
    "sec": 0,
@@ -65,11 +65,17 @@
   },
   {
    "sec": 2,
-   "title": "Byron Allen relaunches Local Now as free streamer BuzzFeed TV on Dec. 11",
-   "dek": "The ad-supported service will carry 765 free channels, including 223 local BuzzFeed City channels. Allen bought 51% of BuzzFeed in May for about $120 million, Blex Media reports.",
-   "source": "Blex Media",
+   "state": "LA",
+   "title": "Essence chair Rich Dennis says New Orleans is playing politics with the festival",
+   "dek": "After news Nov. 24 that Essence Fest would leave, Dennis told Roland Martin the city paid late and offered less for 2027. Mayor Helena Moreno has cited unpaid vendor bills, TheGrio reports.",
+   "source": "TheGrio",
    "date": "Dec 4",
-   "url": "https://blexmedia.com/byron-allen-takes-buzzfeed-into-free-streaming-buzzfeed-tv/"
+   "url": "https://thegrio.com/2026/12/04/essence-ventures-chairman-rich-dennis-accuses-new-orleans-of-playing-politics-with-black-women/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1768066595537-fcc3d110f4e3?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Ronan Furuta / Unsplash",
+    "link": "https://unsplash.com/photos/historic-wooden-house-with-shutters-and-balcony-j2h8ot4JgVc"
+   }
   },
   {
    "sec": 3,
@@ -91,7 +97,12 @@
    "dek": "At NMAAHC since 2016 and acting director since March 2025, she starts Dec. 14 as the museum faces Trump administration scrutiny and Secretary Lonnie Bunch steps down, Capital B reports.",
    "source": "Capital B",
    "date": "Dec 3",
-   "url": "https://capitalbnews.org/smithsonian-shanita-brackett-african-american-museum/"
+   "url": "https://capitalbnews.org/smithsonian-shanita-brackett-african-american-museum/",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/National_Museum_of_African_American_History_and_Culture_%2897901%29.jpg",
+    "credit": "Rhododendrites / CC BY-SA 4.0 via Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:National_Museum_of_African_American_History_and_Culture_%2897901%29.jpg"
+   }
   },
   {
    "sec": 4,
@@ -99,7 +110,12 @@
    "dek": "American Cancer Society researchers in Annals of Internal Medicine found excess Black deaths fell 56% for men and 68% for women by 2023; maternal and homicide gaps persist, Black Enterprise reports.",
    "source": "Black Enterprise",
    "date": "Dec 1",
-   "url": "https://www.blackenterprise.com/mortality-gap-narrows-three-decades/"
+   "url": "https://www.blackenterprise.com/mortality-gap-narrows-three-decades/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1606618871497-d848be8dc159?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Kristine Wook / Unsplash",
+    "link": "https://unsplash.com/photos/black-and-silver-stethoscope-on-brown-wooden-table-kIZCzaf0jko"
+   }
   },
   {
    "sec": 4,
@@ -133,11 +149,11 @@
   },
   {
    "sec": 5,
-   "title": "Adrienne Kennedy, Obie-winning playwright of Funnyhouse of a Negro, dies at 95",
-   "dek": "Kennedy wrote more than 20 plays and made her Broadway debut at 91 with Ohio State Murders, starring Audra McDonald. Her son confirmed her death, Blex Media reports.",
+   "title": "Marlyne Barrett, Chicago Med's Maggie Lockwood, dies at 48",
+   "dek": "Barrett played the charge nurse in 198 episodes over 10 seasons and was known for The Wire. She died Dec. 5 after a brief illness her family says was unrelated to her earlier cancer, Blex Media reports.",
    "source": "Blex Media",
-   "date": "Dec 2",
-   "url": "https://blexmedia.com/adrienne-kennedy-dies-groundbreaking-obie-winning-playwright/"
+   "date": "Dec 5",
+   "url": "https://blexmedia.com/marlyne-barrett-chicago-meds-maggie-lockwood-dies-at-48/"
   },
   {
    "sec": 6,
@@ -171,7 +187,12 @@
    "dek": "Black Girl Gamers talks with Smith about My Salon Empire, a free Roblox tycoon game that it reports had about 5.2 million visits by mid-November and hit No. 7 on Roblox's brand games chart.",
    "source": "Black Girl Gamers",
    "date": "Nov 29",
-   "url": "https://www.theblackgirlgamers.com/articles/the-douxs-maya-smith-on-my-salon-empire-your-clients-are-your-boss/"
+   "url": "https://www.theblackgirlgamers.com/articles/the-douxs-maya-smith-on-my-salon-empire-your-clients-are-your-boss/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1621645539688-b4b6a1c3699d?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Joshua Lawrence / Unsplash",
+    "link": "https://unsplash.com/photos/red-and-white-chair-near-glass-window-cSb1Bm5ZAxk"
+   }
   },
   {
    "sec": 7,
@@ -187,15 +208,15 @@
   },
   {
    "sec": 8,
+   "img": "img-dream",
+   "alt": "Atlanta Dream players, including Angel Reese and Allisha Gray, high-fiving on the court",
+   "credit": "Colin Hubbard/Getty Images for WSB-TV Atlanta",
    "state": "GA",
    "title": "Atlanta Dream buy the largest practice facility built for a WNBA team",
    "dek": "The Dream bought the 116,000-square-foot former Overtime Elite arena at Atlantic Station and plan to move in before 2027 camp; Angel Reese praised it on Instagram, CBS Sports reports.",
    "source": "CBS Sports",
    "date": "Dec 4",
-   "url": "https://www.cbssports.com/wnba/news/angel-reese-atlanta-dream-transformational-new-practice-facility/",
-   "img": "img-dream",
-   "alt": "Atlanta Dream players, including Angel Reese and Allisha Gray, high-fiving on the court",
-   "credit": "Colin Hubbard/Getty Images for WSB-TV Atlanta"
+   "url": "https://www.cbssports.com/wnba/news/angel-reese-atlanta-dream-transformational-new-practice-facility/"
   },
   {
    "sec": 8,
@@ -349,12 +370,11 @@
   },
   {
    "sec": 14,
-   "state": "MS",
-   "title": "P-Valley's final season premieres Dec. 4 on Starz with two episodes",
-   "dek": "Creator Katori Hall and stars Nicco Annan, Brandee Evans, Gail Bean and J. Alphonse Nicholson tell TheGrio the season is about dreams that reach past Chucalissa.",
-   "source": "TheGrio",
-   "date": "Dec 2",
-   "url": "https://thegrio.com/2026/12/02/p-valley-season-3-cast-interview-final-season-starz/"
+   "title": "Viola Davis exits Paramount+ thriller Ascent over creative differences",
+   "dek": "Davis was set to star as corporate fixer Catriona Vail and produce through JuVee in John Logan's series. A search for a new lead is underway; Blex Media reports the split was amicable.",
+   "source": "Blex Media",
+   "date": "Dec 5",
+   "url": "https://blexmedia.com/viola-davis-exits-paramounts-ascent-over-creative-differences/"
   },
   {
    "sec": 15,
@@ -383,14 +403,14 @@
   },
   {
    "sec": 16,
+   "img": "img-druski",
+   "alt": "Druski laughing in a pink utility vest over a white T-shirt against a white wall",
+   "credit": "Rowmel Findley",
    "title": "Druski's megachurch comedy Collect & Praise is streaming on Netflix",
    "dek": "The six-episode series, based on his viral sketch, co-stars Mike Epps and is the first project under Druski's multiyear Netflix deal. It premiered Dec. 1, TheGrio reports.",
    "source": "TheGrio",
    "date": "Dec 2",
-   "url": "https://thegrio.com/2026/12/02/druski-collect-and-praise-netflix-interview/",
-   "img": "img-druski",
-   "alt": "Druski laughing in a pink utility vest over a white T-shirt against a white wall",
-   "credit": "Rowmel Findley"
+   "url": "https://thegrio.com/2026/12/02/druski-collect-and-praise-netflix-interview/"
   },
   {
    "sec": 16,
@@ -496,16 +516,14 @@
    "url": "https://www.gayemagazine.com/tevon-blair-is-building-hbcu-political-power-beyond-election-day/"
   },
   {
-   "sec": 14,
+   "sec": 1,
    "q": true,
-   "img": "img-pvalley",
-   "alt": "A scene from P-Valley in a dressing room lit by a glowing mirror frame",
-   "credit": "P-Valley",
-   "title": "Toni Bryce on P-Valley's final season and Black trans visibility",
-   "dek": "Bryce, a Black trans performer, plays house mother Nineveh. The Starz drama's nine-episode final season starts Dec. 4 with two episodes, GAYE Magazine reports.",
-   "source": "GAYE Magazine",
-   "date": "Nov 21",
-   "url": "https://www.gayemagazine.com/toni-bryce-talks-p-valley-season-3-black-trans-visibility-embracing-her-body/"
+   "state": "MD",
+   "title": "Man charged in the Baltimore killing of Asia Williams turns himself in",
+   "dek": "Police say Dashawn Taylor, 24, surrendered Dec. 1 and faces first-degree murder charges in the shooting of Williams, who was honored on Trans Day of Remembrance, Blaque/OUT reports.",
+   "source": "Blaque/OUT",
+   "date": "Dec 4",
+   "url": "https://www.blaqueout.com/blaqueoutonline/asiawilliams-update"
   },
   {
    "sec": 12,
@@ -634,20 +652,26 @@
    "dek": "American Cancer Society researchers in Annals of Internal Medicine found excess Black deaths fell 56% for men and 68% for women by 2023; maternal and homicide gaps persist, Black Enterprise reports.",
    "source": "Black Enterprise",
    "date": "Dec 1",
-   "url": "https://www.blackenterprise.com/mortality-gap-narrows-three-decades/"
+   "url": "https://www.blackenterprise.com/mortality-gap-narrows-three-decades/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1606618871497-d848be8dc159?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Kristine Wook / Unsplash",
+    "link": "https://unsplash.com/photos/black-and-silver-stethoscope-on-brown-wooden-table-kIZCzaf0jko"
+   }
   },
   {
-   "sec": 12,
-   "pin": true,
-   "featured": true,
-   "img": "img-sta26-host",
-   "alt": "Soul Train Awards 2026 key art: host Anthony Anderson in a black suit and tie beside the BET Soul Train Awards logo, with the Nov. 27 CBS and BET air date",
-   "credit": "BET / Soul Train Awards",
-   "title": "The Soul Train Awards came back home to Chicago, hosted by Anthony Anderson",
-   "dek": "Back after three years, the show aired Nov. 27 on BET and CBS. Chaka Khan got the Classic Soul honor and closed the night; Tyla's \"Chanel\" won R&B/Soul Song of the Year, TheGrio reports.",
+   "sec": 2,
+   "state": "LA",
+   "title": "Essence chair Rich Dennis says New Orleans is playing politics with the festival",
+   "dek": "After news Nov. 24 that Essence Fest would leave, Dennis told Roland Martin the city paid late and offered less for 2027. Mayor Helena Moreno has cited unpaid vendor bills, TheGrio reports.",
    "source": "TheGrio",
-   "date": "Nov 28",
-   "url": "https://www.yahoo.com/entertainment/music/articles/tyla-partynextdoor-win-chaka-khan-164519567.html"
+   "date": "Dec 4",
+   "url": "https://thegrio.com/2026/12/04/essence-ventures-chairman-rich-dennis-accuses-new-orleans-of-playing-politics-with-black-women/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1768066595537-fcc3d110f4e3?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Ronan Furuta / Unsplash",
+    "link": "https://unsplash.com/photos/historic-wooden-house-with-shutters-and-balcony-j2h8ot4JgVc"
+   }
   },
   {
    "sec": 3,
@@ -656,7 +680,12 @@
    "dek": "At NMAAHC since 2016 and acting director since March 2025, she starts Dec. 14 as the museum faces Trump administration scrutiny and Secretary Lonnie Bunch steps down, Capital B reports.",
    "source": "Capital B",
    "date": "Dec 3",
-   "url": "https://capitalbnews.org/smithsonian-shanita-brackett-african-american-museum/"
+   "url": "https://capitalbnews.org/smithsonian-shanita-brackett-african-american-museum/",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/National_Museum_of_African_American_History_and_Culture_%2897901%29.jpg",
+    "credit": "Rhododendrites / CC BY-SA 4.0 via Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:National_Museum_of_African_American_History_and_Culture_%2897901%29.jpg"
+   }
   }
  ],
  "monthly": [
