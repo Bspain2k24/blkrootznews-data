@@ -10,11 +10,9 @@
    "source": "Capital B",
    "date": "Dec 2",
    "url": "https://capitalbnews.org/katherine-juhan-arnold-georgia-agriculture-commissioner/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1780332514648-516e9dad94c6?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Kern Morris / Unsplash",
-    "link": "https://unsplash.com/photos/a-red-tractor-plowing-a-field-under-a-blue-sky-5Yl2TSsqMXk"
-   }
+   "img": "img-ga-ag",
+   "alt": "Portrait of Katherine Juhan-Arnold smiling outdoors in a dark blazer",
+   "credit": "Courtesy photo"
   },
   {
    "sec": 0,
