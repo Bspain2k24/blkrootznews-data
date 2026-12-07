@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06",
- "lead": 6,
+ "updated": "2026-12-07",
+ "lead": 7,
  "stories": [
   {
    "sec": 0,
@@ -29,26 +29,18 @@
    "url": "https://capitalbnews.org/katherine-juhan-arnold-georgia-agriculture-commissioner/"
   },
   {
-   "sec": 0,
-   "title": "House votes to award the 761st 'Black Panthers' tank battalion a Gold Medal",
-   "dek": "H.R. 1628, from Alabama Reps. Terri Sewell and Gary Palmer, honors the first Black soldiers to fight in a U.S. armored unit in WWII. It passed by voice vote and goes to the Senate, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Dec 3",
-   "url": "https://thegrio.com/2026/12/03/alabama-lawmakers-bill-black-american-world-war-two-honor/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1648135589381-a07e0ca19d87?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Chad Stembridge / Unsplash",
-    "link": "https://unsplash.com/photos/the-dome-of-the-u-s-capitol-building-z8hyRY0elbM"
-   }
-  },
-  {
    "sec": 1,
    "state": "GA",
-   "title": "Tyrie Howse, 16, is laid to rest as his family presses for answers",
-   "dek": "A Henry County officer shot the honor student Nov. 3. The GBI says he ran with a gun; family lawyers say witnesses saw him unarmed. Bodycam video is unreleased, Word In Black reports.",
-   "source": "Word In Black",
-   "date": "Nov 30",
-   "url": "https://wordinblack.com/2026/11/a-black-teen-is-buried-his-family-demands-answers/"
+   "title": "Goodr will close its Sweet Auburn grocery and deli in Atlanta on Dec. 31",
+   "dek": "Black Enterprise reports the Edgewood Avenue market, opened in July 2025 with a $330,000 Invest Atlanta grant, drew 46,000-plus visits but couldn't cover costs. Goodr's other food programs continue.",
+   "source": "Black Enterprise",
+   "date": "Dec 5",
+   "url": "https://www.blackenterprise.com/goodr-to-close-atlanta-community-market-amid-funding-shortfall/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1648421962392-428aa4da63c4?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Nathan Jeon / Unsplash",
+    "link": "https://unsplash.com/photos/apples-and-pears-are-on-display-in-a-grocery-store-JqSMv9pxPrE"
+   }
   },
   {
    "sec": 1,
@@ -133,11 +125,11 @@
   },
   {
    "sec": 4,
-   "title": "As HIV prevention funding shrinks, Black Americans still carry the heaviest toll",
-   "dek": "Black Americans were 15% of PrEP users in 2024 but 38% of new diagnoses in 2022, per AIDSVu data, as U.S. global HIV aid is cut, Word In Black reports for World AIDS Day.",
-   "source": "Word In Black",
-   "date": "Dec 1",
-   "url": "https://wordinblack.com/2026/12/as-hiv-prevention-shrinks-black-americans-still-bear-the-heaviest-toll/"
+   "title": "Small study finds immune differences in Black women with early breast cancer",
+   "dek": "TheGrio reports Brigham and Women's and Dana-Farber researchers studied 60 women and saw inflammation patterns in Black participants. The authors call it an early clue that can't show cause.",
+   "source": "TheGrio",
+   "date": "Dec 5",
+   "url": "https://thegrio.com/2026/12/05/immune-clues-breast-cancer-disparities-black-women/"
   },
   {
    "sec": 5,
@@ -173,14 +165,6 @@
    }
   },
   {
-   "sec": 5,
-   "title": "Marlyne Barrett, Chicago Med's Maggie Lockwood, dies at 48",
-   "dek": "Barrett played the charge nurse in 198 episodes over 10 seasons and was known for The Wire. She died Dec. 5 after a brief illness her family says was unrelated to her earlier cancer, Blex Media reports.",
-   "source": "Blex Media",
-   "date": "Dec 5",
-   "url": "https://blexmedia.com/marlyne-barrett-chicago-meds-maggie-lockwood-dies-at-48/"
-  },
-  {
    "sec": 6,
    "title": "About 4 in 10 Black adults have turned to AI for mental health advice, survey finds",
    "dek": "Word In Black's survey of 764 Black adults, drawn from readers and an online panel, found 7 in 10 under 35 had done so; only 57% felt AI respected their experiences as Black people.",
@@ -208,14 +192,14 @@
   },
   {
    "sec": 7,
+   "img": "img-doux-roblox",
+   "alt": "Two Roblox avatars from My Salon Empire beside The Doux hair products, including 808 Base Gel and Dear Mama Moisture Milk",
+   "credit": "The Doux",
    "title": "The Doux co-founder Maya Smith built a Roblox salon game with her family",
    "dek": "Black Girl Gamers talks with Smith about My Salon Empire, a free Roblox tycoon game that it reports had about 5.2 million visits by mid-November and hit No. 7 on Roblox's brand games chart.",
    "source": "Black Girl Gamers",
    "date": "Nov 29",
-   "url": "https://www.theblackgirlgamers.com/articles/the-douxs-maya-smith-on-my-salon-empire-your-clients-are-your-boss/",
-   "img": "img-doux-roblox",
-   "alt": "Two Roblox avatars from My Salon Empire beside The Doux hair products, including 808 Base Gel and Dear Mama Moisture Milk",
-   "credit": "The Doux"
+   "url": "https://www.theblackgirlgamers.com/articles/the-douxs-maya-smith-on-my-salon-empire-your-clients-are-your-boss/"
   },
   {
    "sec": 7,
@@ -392,14 +376,14 @@
   },
   {
    "sec": 14,
+   "img": "img-viola",
+   "alt": "Viola Davis smiling in an off-the-shoulder emerald gown and a diamond necklace against greenery",
+   "credit": "WireImage",
    "title": "Viola Davis exits Paramount+ thriller Ascent over creative differences",
    "dek": "Davis was set to star as corporate fixer Catriona Vail and produce through JuVee in John Logan's series. A search for a new lead is underway; Blex Media reports the split was amicable.",
    "source": "Blex Media",
    "date": "Dec 5",
-   "url": "https://blexmedia.com/viola-davis-exits-paramounts-ascent-over-creative-differences/",
-   "img": "img-viola",
-   "alt": "Viola Davis smiling in an off-the-shoulder emerald gown and a diamond necklace against greenery",
-   "credit": "WireImage"
+   "url": "https://blexmedia.com/viola-davis-exits-paramounts-ascent-over-creative-differences/"
   },
   {
    "sec": 15,
@@ -532,26 +516,32 @@
    }
   },
   {
-   "sec": 10,
-   "q": true,
-   "title": "Tevon Blair's Vote HBCU keeps student organizing going after the vote",
-   "dek": "The Dillard alum leads Xceleader's nonpartisan Vote HBCU, which runs voter education and campus fellows. GAYE Magazine profiles his mentoring of students, including a Black queer Hampton fellow.",
-   "source": "GAYE Magazine",
-   "date": "Nov 22",
-   "url": "https://www.gayemagazine.com/tevon-blair-is-building-hbcu-political-power-beyond-election-day/"
-  },
-  {
    "sec": 1,
    "q": true,
+   "img": "img-asia-williams",
+   "alt": "Asia Williams smiling in a selfie, wearing a denim jacket with a shearling collar",
+   "credit": "Trans Remembrance Project",
    "state": "MD",
    "title": "Man charged in the Baltimore killing of Asia Williams turns himself in",
    "dek": "Police say Dashawn Taylor, 24, surrendered Dec. 1 and faces first-degree murder charges in the shooting of Williams, who was honored on Trans Day of Remembrance, Blaque/OUT reports.",
    "source": "Blaque/OUT",
    "date": "Dec 4",
-   "url": "https://www.blaqueout.com/blaqueoutonline/asiawilliams-update",
-   "img": "img-asia-williams",
-   "alt": "Asia Williams smiling in a selfie, wearing a denim jacket with a shearling collar",
-   "credit": "Trans Remembrance Project"
+   "url": "https://www.blaqueout.com/blaqueoutonline/asiawilliams-update"
+  },
+  {
+   "sec": 1,
+   "q": true,
+   "state": "KY",
+   "title": "Creating Change 2027 heads to Louisville with an NBJC-led Black HIV institute",
+   "dek": "Blaque/OUT reports the National LGBTQ Task Force's 39th conference runs Jan. 27-31, 2027, and NBJC will lead a Black, HIV-focused institute. Registration closes Jan. 6.",
+   "source": "Blaque/OUT",
+   "date": "Dec 4",
+   "url": "https://www.blaqueout.com/blaqueoutonline/2027-creating-change",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1728260167012-fe1b6bdcb2d6?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Jon McCallon / Unsplash",
+    "link": "https://unsplash.com/photos/a-large-building-that-has-a-lot-of-windows-on-it-yuhd9Z8-t5Q"
+   }
   },
   {
    "sec": 12,
@@ -575,13 +565,13 @@
  ],
  "regional": [
   {
-   "sec": 10,
+   "sec": 11,
    "state": "DC",
-   "title": "D.C. nonprofit Tumaini takes students to Ghana, with Uber's help",
-   "dek": "Tumaini D.C.'s 10-month Sankofa program ends with a week in Ghana, including Swahili study at the University of Ghana. Uber covered airport rides this year, The Washington Informer reports.",
+   "title": "Ivy City residents push to swap a sealant plant for a climate resilience hub",
+   "dek": "The Washington Informer reports Empower D.C. backs a stalled Council bill allowing eminent domain. NEPI's owner cites DOEE and EPA tests finding no pollutants at levels of health concern.",
    "source": "The Washington Informer",
-   "date": "Nov 30",
-   "url": "https://www.washingtoninformer.com/tumaini-ghana-study-abroad/"
+   "date": "Dec 2",
+   "url": "https://www.washingtoninformer.com/ivy-city-nepi-resilience-hub/"
   },
   {
    "sec": 0,
@@ -629,13 +619,13 @@
    "url": "https://gary.capitalbnews.org/gary-us-steel-tax-deal-approved/"
   },
   {
-   "sec": 1,
+   "sec": 8,
    "state": "TX",
-   "title": "Houston's Museum Park residents fight a bid to close Palm Street",
-   "dek": "The area's neighborhood council voted 7-1 against a developer's bid to close and buy a block for a hotel and luxury homes. State Rep. Jolanda Jones says it could cause flooding, the Defender reports.",
+   "title": "Prairie View A&M wins a second straight SWAC title in triple overtime",
+   "dek": "The Houston Defender reports the Panthers beat Alabama A&M 59-57 behind backup QB Kaeden Smith and will face South Carolina State in the Celebration Bowl in Atlanta.",
    "source": "Houston Defender",
-   "date": "Nov 30",
-   "url": "https://defendernetwork.com/news/local-state/museum-park-residents-fight-proposed-palm-street-closure/"
+   "date": "Dec 6",
+   "url": "https://defendernetwork.com/sports/college-sports/prairie-view-swac-champions/"
   },
   {
    "sec": 0,
@@ -647,13 +637,13 @@
    "url": "https://theblackwallsttimes.com/2026/12/02/monroe-nichols-two-years-tulsa-mayor/"
   },
   {
-   "sec": 1,
-   "state": "CA",
-   "title": "Brotherhood Crusade hands out Thanksgiving meals in the rain in South L.A.",
-   "dek": "The group's drive-through Grab and Go on Nov. 19 at Algin Sutton Recreation Center gave out turkeys and meal items, with gift cards for the first 500 cars, the Los Angeles Sentinel reports.",
-   "source": "Los Angeles Sentinel",
-   "date": "Nov 25",
-   "url": "https://lasentinel.net/rain-couldnt-stop-the-giving-brotherhood-crusade-brings-thanksgiving-cheer-to-l-a-families.html"
+   "sec": 0,
+   "state": "WA",
+   "title": "Seattle names three police chief finalists as Black leaders press for accountability",
+   "dek": "The Seattle Medium reports Mayor Katie Wilson chose three finalists from 40-plus applicants; Black community leaders asked for a chief who will address past harm. The Council must confirm.",
+   "source": "The Seattle Medium",
+   "date": "Dec 3",
+   "url": "https://seattlemedium.com/wilson-names-police-chief-finalists-amid-calls-for-greater-accountability-and-community-trust/"
   },
   {
    "sec": 13,
@@ -718,13 +708,17 @@
  ],
  "monthly": [
   {
-   "sec": 0,
+   "sec": 3,
    "q": true,
-   "title": "Jaelynn Scott wins a Washington House seat, a first for Black trans women",
-   "dek": "Scott took about 87% of the vote in Seattle's 37th District. Gaye Magazine reports she is the first openly Black transgender woman elected to a state legislature.",
-   "source": "Gaye Magazine",
-   "date": "Nov 6",
-   "url": "https://www.gayemagazine.com/jaelynn-scott-makes-history-as-first-openly-black-transgender-state-legislator-elected-in-u-s-history/"
+   "state": "NY",
+   "img": "img-gia-love",
+   "alt": "Gia Love on a blue set in a coral draped gown and long black gloves, framed by a sculpture of looping black tubes",
+   "credit": "Community NYC",
+   "title": "Gia Love on Black trans joy and why she rejects 'Protect the Dolls'",
+   "dek": "The Bronx-born model and performer started Brooklyn's Celebration of Black Trans Women Cookout in 2021. She tells GAYE Magazine the 'dolls' slogan trivializes health care access and violence.",
+   "source": "GAYE Magazine",
+   "date": "Dec 1",
+   "url": "https://www.gayemagazine.com/activist-gia-love-on-black-trans-joy-political-erasure-and-what-allyship-actually-looks-like/"
   },
   {
    "sec": 1,
