@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07",
- "lead": 7,
+ "updated": "2026-12-08",
+ "lead": 4,
  "stories": [
   {
    "sec": 0,
@@ -30,15 +30,15 @@
   },
   {
    "sec": 1,
+   "img": "img-goodr",
+   "alt": "Inside Goodr's Community Market on Edgewood: a worker at the register beside fresh produce, flowers and coolers under a Greetings from Atlanta mural",
+   "credit": "Goodr Community Market",
    "state": "GA",
    "title": "Goodr will close its Sweet Auburn grocery and deli in Atlanta on Dec. 31",
    "dek": "Black Enterprise reports the Edgewood Avenue market, opened in July 2025 with a $330,000 Invest Atlanta grant, drew 46,000-plus visits but couldn't cover costs. Goodr's other food programs continue.",
    "source": "Black Enterprise",
    "date": "Dec 5",
-   "url": "https://www.blackenterprise.com/goodr-to-close-atlanta-community-market-amid-funding-shortfall/",
-   "img": "img-goodr",
-   "alt": "Inside Goodr's Community Market on Edgewood: a worker at the register beside fresh produce, flowers and coolers under a Greetings from Atlanta mural",
-   "credit": "Goodr Community Market"
+   "url": "https://www.blackenterprise.com/goodr-to-close-atlanta-community-market-amid-funding-shortfall/"
   },
   {
    "sec": 1,
@@ -56,15 +56,15 @@
   },
   {
    "sec": 2,
-   "title": "OWN's Tina Perry is tapped to lead BET, MTV and VH1 under Skydance",
-   "dek": "Perry will run Skydance's Talent, Music and Live group as BET's Louis Carr departs; Brian Rikuda is named head of BET, Black Enterprise reports, citing TheGrio and the L.A. Sentinel.",
-   "source": "Black Enterprise",
-   "date": "Nov 30",
-   "url": "https://www.blackenterprise.com/skydance-tina-perry-lead-bet-mtv-and-vh1/",
+   "title": "Uncle Nearest founders Fawn and Keith Weaver charged with fraud",
+   "dek": "Federal prosecutors in Manhattan say the whiskey brand's co-founders defrauded investors and lenders of more than $250 million; they were arrested Dec. 4, AfroTech reports. No response from the Weavers was reported.",
+   "source": "AfroTech",
+   "date": "Dec 7",
+   "url": "https://afrotech.com/uncle-nearest-founders-fawn-and-keith-weaver-arrested-for-defrauding-investors",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1758553026412-bc1da0ebd366?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Jakub Żerdzicki / Unsplash",
-    "link": "https://unsplash.com/photos/filmmakers-desk-with-camera-lenses-and-monitors-_XaZCGUFXeE"
+    "url": "https://images.unsplash.com/photo-1574713600544-ca13b5d573d5?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Daniel Norris / Unsplash",
+    "link": "https://unsplash.com/photos/a-shelf-filled-with-lots-of-wooden-barrels-l1kZD3_dySY"
    }
   },
   {
@@ -123,11 +123,11 @@
   },
   {
    "sec": 4,
-   "title": "Small study finds immune differences in Black women with early breast cancer",
-   "dek": "TheGrio reports Brigham and Women's and Dana-Farber researchers studied 60 women and saw inflammation patterns in Black participants. The authors call it an early clue that can't show cause.",
-   "source": "TheGrio",
-   "date": "Dec 5",
-   "url": "https://thegrio.com/2026/12/05/immune-clues-breast-cancer-disparities-black-women/"
+   "title": "Black Americans still bear the heaviest HIV toll as prevention funding shrinks",
+   "dek": "Citing AIDSVu, Word In Black reports Black Americans are diagnosed at over eight times the white rate yet were 15% of PrEP users in 2024. UNAIDS warns global prevention cuts are widening gaps.",
+   "source": "Word In Black",
+   "date": "Dec 1",
+   "url": "https://wordinblack.com/2026/12/as-hiv-prevention-shrinks-black-americans-still-bear-the-heaviest-toll/"
   },
   {
    "sec": 5,
@@ -349,15 +349,15 @@
   },
   {
    "sec": 13,
-   "title": "Greenwood Bank closes all accounts and points members to DreamFi",
-   "dek": "Cards and transfers stopped after Nov. 19. Deposits stay at Coastal Community Bank until members move them or get a check; Ben Crump's DreamFi is the new partner, AfroTech reports.",
-   "source": "AfroTech",
-   "date": "Nov 23",
-   "url": "https://afrotech.com/greenwood-bank-announced-all-accounts-would-close-nov-19",
+   "title": "Black unemployment eases to 6.4% in November, Joint Center finds",
+   "dek": "The Joint Center's analysis of the BLS jobs report puts the Black jobless rate at 6.4%, down from 6.6%, vs. 4.0% overall. Black women fell to 6.7%; Black men rose to 6.1%.",
+   "source": "Joint Center",
+   "date": "Dec 4",
+   "url": "https://jointcenter.org/november-2026-jobs-day-analysis/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1560472355-536de3962603?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Stephen Phillips - Hostreviews.co.uk / Unsplash",
-    "link": "https://unsplash.com/photos/brown-wallet-em37kS8WJJQ"
+    "url": "https://images.unsplash.com/photo-1641236709008-1b30ad669194?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Nathan Dumlao / Unsplash",
+    "link": "https://unsplash.com/photos/a-sign-that-says-help-wanted-on-a-glass-door-xRb4O75uymo"
    }
   },
   {
@@ -385,15 +385,16 @@
   },
   {
    "sec": 15,
-   "state": "NY",
-   "img": "img-chaka-mba",
-   "alt": "Chaka Khan, eyes closed and smiling, holding a gold microphone in a gold sequined top, with the Melanin Beauty Awards seal",
-   "credit": "HelloBeautiful",
-   "title": "Melanin Beauty Awards honor Chaka Khan, Jackie Aina and Shontay Lundy",
-   "dek": "MadameNoire and HelloBeautiful held their first in-person edition Nov. 18 in New York. Black Girl Sunscreen's Lundy was named beauty founder of the year, MadameNoire reports of its own event.",
+   "title": "Michaela Angela Davis named Beauty Luminary at the Melanin Beauty Awards",
+   "dek": "The writer and image activist removed her turban on stage in a nod to her book Tenderheaded, MadameNoire reports of its own awards with HelloBeautiful, which also honored Chaka Khan and Jackie Aina.",
    "source": "MadameNoire",
-   "date": "Nov 23",
-   "url": "https://madamenoire.com/1698110/melanin-beauty-awards-2026-recap/"
+   "date": "Dec 7",
+   "url": "https://madamenoire.com/1699189/michaela-angela-davis-beauty-luminary-award-melanin-beauty-awards-2026/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Shamblen Studios / Unsplash",
+    "link": "https://unsplash.com/photos/pink-and-brown-makeup-brush-set-xwM61TPMlYk"
+   }
   },
   {
    "sec": 15,
@@ -446,16 +447,16 @@
   },
   {
    "sec": 17,
-   "state": "TN",
-   "title": "A South Memphis pastor's organic farm grows into a food hub",
-   "dek": "The Rev. Marlon Foster's Green Leaf Learning Farm, the area's only USDA-certified organic farm, anchors cooking classes, a cafe and an Organic Market that opened Oct. 30, Capital B reports.",
-   "source": "Capital B",
-   "date": "Nov 24",
-   "url": "https://capitalbnews.org/south-memphis-farm-food-community/",
+   "state": "CA",
+   "title": "Roscoe's House of Chicken 'N Waffles suspends operations after 51 years",
+   "dek": "The Southern California soul food chain, founded in Long Beach in 1975 by Herb Hudson, paused all six locations until further notice without giving a reason, TheGrio reports.",
+   "source": "TheGrio",
+   "date": "Dec 6",
+   "url": "https://thegrio.com/2026/12/06/roscoes-house-chicken-waffles-suspends-operations/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1788122290883-6587385ffb8c?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Bernd Dittrich / Unsplash",
-    "link": "https://unsplash.com/photos/parallel-rows-of-green-crops-f8Yj2_dxZJk"
+    "url": "https://images.unsplash.com/photo-1567529800588-f9366316b50b?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Xavier Crook / Unsplash",
+    "link": "https://unsplash.com/photos/waffles-on-white-plate-CG4oo-uA-fs"
    }
   },
   {
@@ -590,13 +591,13 @@
    "url": "https://www.thecharlottepost.com/news/2026/11/30/sports/charlotte-ad-kevin-white-i-understand-the-pressure/"
   },
   {
-   "sec": 5,
+   "sec": 0,
    "state": "TN",
-   "title": "Civil Rights Museum exhibit revisits seven anti-Black massacres",
-   "dek": "Memphis artist Ephraim Urevbu's The Record Remains, seven mixed media works on events such as the 1866 Memphis Massacre and Tulsa 1921, runs through Dec. 31, the Tri-State Defender reports.",
+   "title": "Shelby County Mayor Mickell Lowery names five to his leadership team",
+   "dek": "New picks include Kimbra Toney-Bernard as deputy chief administrative officer, ex-Minneapolis health commissioner Damōn Chaplain as health director and ex-WREG anchor Zaneta Lowe, the Tri-State Defender reports.",
    "source": "Tri-State Defender",
-   "date": "Nov 30",
-   "url": "https://tri-statedefender.com/the-record-remains-exhibit-questions-who-gets-to-narrate-history-of-racial-violence/11/30/"
+   "date": "Dec 4",
+   "url": "https://tri-statedefender.com/shelby-county-mayor-announces-additions-to-leadership-team/12/04/"
   },
   {
    "sec": 1,
@@ -677,16 +678,15 @@
   },
   {
    "sec": 2,
-   "state": "LA",
-   "title": "Essence chair Rich Dennis says New Orleans is playing politics with the festival",
-   "dek": "After news Nov. 24 that Essence Fest would leave, Dennis told Roland Martin the city paid late and offered less for 2027. Mayor Helena Moreno has cited unpaid vendor bills, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Dec 4",
-   "url": "https://thegrio.com/2026/12/04/essence-ventures-chairman-rich-dennis-accuses-new-orleans-of-playing-politics-with-black-women/",
+   "title": "Uncle Nearest founders Fawn and Keith Weaver charged with fraud",
+   "dek": "Federal prosecutors in Manhattan say the whiskey brand's co-founders defrauded investors and lenders of more than $250 million; they were arrested Dec. 4, AfroTech reports. No response from the Weavers was reported.",
+   "source": "AfroTech",
+   "date": "Dec 7",
+   "url": "https://afrotech.com/uncle-nearest-founders-fawn-and-keith-weaver-arrested-for-defrauding-investors",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1768066595537-fcc3d110f4e3?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Ronan Furuta / Unsplash",
-    "link": "https://unsplash.com/photos/historic-wooden-house-with-shutters-and-balcony-j2h8ot4JgVc"
+    "url": "https://images.unsplash.com/photo-1574713600544-ca13b5d573d5?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Daniel Norris / Unsplash",
+    "link": "https://unsplash.com/photos/a-shelf-filled-with-lots-of-wooden-barrels-l1kZD3_dySY"
    }
   },
   {
