@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "lead": 4,
  "stories": [
   {
@@ -42,17 +42,12 @@
   },
   {
    "sec": 1,
-   "state": "TX",
-   "title": "Kelly Rowland and Tina Knowles lead Houston's first Third Ward Mile",
-   "dek": "The Nov. 28 race and walk on Emancipation Avenue sent all donations to birthFUND, Elaine Welteroth's midwifery-access nonprofit, organizers say, Atlanta Black Star reports.",
-   "source": "Atlanta Black Star",
-   "date": "Dec 1",
-   "url": "https://atlantablackstar.com/2026/12/01/tina-knowles-and-kelly-rowland-are-making-power-moves-in-houston-and-black-maternal-health-is-their-latest-mission/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1544854354-345b015943a9?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Sierra Bell / Unsplash",
-    "link": "https://unsplash.com/photos/high-rise-building-VR0W2vYVEMk"
-   }
+   "state": "GA",
+   "title": "An Augusta daughter keeps fighting the VA for her late WWII veteran father",
+   "dek": "Cpl. James Milton Hardy's claims were denied in the 1950s; a pension came the day before he died in 2017. Michelle Esposito's appeal now has priority, Capital B Augusta reports.",
+   "source": "Capital B",
+   "date": "Dec 7",
+   "url": "https://capitalbnews.org/veterans-disability-benefit-wwii/"
   },
   {
    "sec": 2,
@@ -83,16 +78,11 @@
   },
   {
    "sec": 3,
-   "q": true,
-   "state": "NY",
-   "img": "img-gia-love",
-   "alt": "Gia Love on a blue set in a coral draped gown and long black gloves, framed by a sculpture of looping black tubes",
-   "credit": "Community NYC",
-   "title": "Gia Love on Black trans joy and why she rejects 'Protect the Dolls'",
-   "dek": "The Bronx-born model and performer started Brooklyn's Celebration of Black Trans Women Cookout in 2021. She tells GAYE Magazine the 'dolls' slogan trivializes health care access and violence.",
-   "source": "GAYE Magazine",
-   "date": "Dec 1",
-   "url": "https://www.gayemagazine.com/activist-gia-love-on-black-trans-joy-political-erasure-and-what-allyship-actually-looks-like/"
+   "title": "Honda ends its HBCU Battle of the Bands showcase after 23 years",
+   "dek": "Honda said Dec. 2 the marching band showcase, started in 2003, is over, giving no reason. It says HBCU support continues through its $10M Drive the Legacy Fund, Black Enterprise reports.",
+   "source": "Black Enterprise",
+   "date": "Dec 7",
+   "url": "https://www.blackenterprise.com/honda-ends-hbcu-battle-of-the-bands-after-23-years/"
   },
   {
    "sec": 3,
@@ -123,22 +113,27 @@
   },
   {
    "sec": 4,
-   "title": "Black Americans still bear the heaviest HIV toll as prevention funding shrinks",
-   "dek": "Citing AIDSVu, Word In Black reports Black Americans are diagnosed at over eight times the white rate yet were 15% of PrEP users in 2024. UNAIDS warns global prevention cuts are widening gaps.",
-   "source": "Word In Black",
-   "date": "Dec 1",
-   "url": "https://wordinblack.com/2026/12/as-hiv-prevention-shrinks-black-americans-still-bear-the-heaviest-toll/"
+   "q": true,
+   "state": "GA",
+   "title": "Georgia prisons and jails leave Black and LGBTQ people with gaps in HIV care",
+   "dek": "Georgia's corrections department says it does not offer or continue PrEP, and an advocate says trans clients in metro Atlanta jails missed HIV meds, Capital B Atlanta reports.",
+   "source": "Capital B",
+   "date": "Dec 7",
+   "url": "https://atlanta.capitalbnews.org/georgia-prisons-jails-hiv-care-prevention/"
   },
   {
    "sec": 5,
-   "img": "img-ailey-luther",
-   "alt": "Top: Alvin Ailey dancers in Jamar Roberts' Power of Love. Bottom: Luther Vandross laughing in a leopard-print shirt",
-   "credit": "Deborah Feingold, Corbis/Getty, Reuters",
-   "title": "Alvin Ailey opens its season with Power of Love, Jamar Roberts' ballet for Luther Vandross",
-   "dek": "Artistic director Alicia Graf Mack tapped Roberts to set the company to Vandross classics like “Never Too Much” and “Dance With My Father,” a love letter to the R&B legend made with his estate, EBONY reports.",
-   "source": "EBONY",
-   "date": "Dec 1",
-   "url": "https://www.ebony.com/jamar-roberts-luther-vandross-alvin-ailey-interview/"
+   "state": "TN",
+   "title": "Memphis Art Museum opens its riverfront campus with a Hooks Brothers photo show",
+   "dek": "The lead show documents Black Southern life through Memphis's Hooks Brothers Studio (1907-1984). Shelby County residents get free admission for good, Black Enterprise reports.",
+   "source": "Black Enterprise",
+   "date": "Dec 5",
+   "url": "https://www.blackenterprise.com/memphis-art-museum-opens-new-downtown-campus-on-mississippi-river/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1580067366068-445d9fecd0f4?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Antonio Scant / Unsplash",
+    "link": "https://unsplash.com/photos/black-and-silver-camera-on-brown-wooden-table-NrcF80ZC8EI"
+   }
   },
   {
    "sec": 5,
@@ -264,17 +259,12 @@
   },
   {
    "sec": 10,
-   "state": "MD",
-   "title": "Coalition sues Maryland for $6 billion over UMES underfunding",
-   "dek": "ForUMES says the HBCU got about 7% of Maryland's land-grant funding since 1890. The federal suit names Gov. Wes Moore and state higher-ed officials, Black Enterprise reports.",
+   "state": "NC",
+   "title": "NC Central drops pastor Philip Anthony Mitchell as commencement speaker",
+   "dek": "After backlash over his past remarks, with some alumni threatening to pull funding, the Durham HBCU said Dec. 2 it had listened to graduates and student leaders, Black Enterprise reports.",
    "source": "Black Enterprise",
-   "date": "Dec 1",
-   "url": "https://www.blackenterprise.com/hbcu-6-billion-136-years-underfunding/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1760121788536-9797394e210e?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Zsófia Hajnal / Unsplash",
-    "link": "https://unsplash.com/photos/empty-lecture-hall-with-rows-of-seats-I8PUo5Xk8DU"
-   }
+   "date": "Dec 7",
+   "url": "https://www.blackenterprise.com/megachurch-pastor-commencement-speaker-backlash/"
   },
   {
    "sec": 10,
@@ -665,16 +655,13 @@
   },
   {
    "sec": 4,
-   "title": "Black-white death gap has narrowed by more than half since 1993, study finds",
-   "dek": "American Cancer Society researchers in Annals of Internal Medicine found excess Black deaths fell 56% for men and 68% for women by 2023; maternal and homicide gaps persist, Black Enterprise reports.",
-   "source": "Black Enterprise",
-   "date": "Dec 1",
-   "url": "https://www.blackenterprise.com/mortality-gap-narrows-three-decades/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1606618871497-d848be8dc159?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Kristine Wook / Unsplash",
-    "link": "https://unsplash.com/photos/black-and-silver-stethoscope-on-brown-wooden-table-kIZCzaf0jko"
-   }
+   "q": true,
+   "state": "GA",
+   "title": "Georgia prisons and jails leave Black and LGBTQ people with gaps in HIV care",
+   "dek": "Georgia's corrections department says it does not offer or continue PrEP, and an advocate says trans clients in metro Atlanta jails missed HIV meds, Capital B Atlanta reports.",
+   "source": "Capital B",
+   "date": "Dec 7",
+   "url": "https://atlanta.capitalbnews.org/georgia-prisons-jails-hiv-care-prevention/"
   },
   {
    "sec": 2,
