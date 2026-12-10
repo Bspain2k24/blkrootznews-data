@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09",
- "lead": 4,
+ "updated": "2026-12-10",
+ "lead": 1,
  "stories": [
   {
    "sec": 0,
@@ -18,15 +18,12 @@
   },
   {
    "sec": 0,
-   "img": "img-ga-ag",
-   "alt": "Portrait of Katherine Juhan-Arnold smiling outdoors in a dark blazer",
-   "credit": "Courtesy photo",
-   "state": "GA",
-   "title": "Georgia's first Black agriculture commissioner-elect faces a wave of backlash",
-   "dek": "Democrat Katherine Juhan-Arnold won 53% to 46%. Since then, a petition has questioned her credentials and the State Ethics Commission filed a disclosure complaint, Capital B reports.",
+   "state": "LA",
+   "title": "Two Black women Democrats head into Louisiana's Dec. 12 House runoffs",
+   "dek": "Pat Moore (5th District) and Chauna Banks (6th) face GOP state legislators in open seats under a new map that cut the 6th's Black voting-age share from 53% to 25%, Capital B reports.",
    "source": "Capital B",
-   "date": "Dec 2",
-   "url": "https://capitalbnews.org/katherine-juhan-arnold-georgia-agriculture-commissioner/"
+   "date": "Dec 9",
+   "url": "https://capitalbnews.org/louisiana-runoff-elections-black-voters/"
   },
   {
    "sec": 1,
@@ -64,16 +61,16 @@
   },
   {
    "sec": 2,
-   "state": "LA",
-   "title": "Essence chair Rich Dennis says New Orleans is playing politics with the festival",
-   "dek": "After news Nov. 24 that Essence Fest would leave, Dennis told Roland Martin the city paid late and offered less for 2027. Mayor Helena Moreno has cited unpaid vendor bills, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Dec 4",
-   "url": "https://thegrio.com/2026/12/04/essence-ventures-chairman-rich-dennis-accuses-new-orleans-of-playing-politics-with-black-women/",
+   "state": "MI",
+   "title": "Detroit's Mia Ray says Glam-Aholic Lifestyle hit $50.8 million in 2026 sales",
+   "dek": "The handbag and travel accessories founder, who started with a $99 tote sample, shared on Instagram that sales and orders rose 113%, Because of Them We Can reports.",
+   "source": "Because of Them We Can",
+   "date": "Dec 7",
+   "url": "https://www.becauseofthemwecan.com/mia-ray-celebrates-50-million-in-annual-sales-11-years-after-pushing-a-grocery-cart-full-of-orders/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1768066595537-fcc3d110f4e3?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Ronan Furuta / Unsplash",
-    "link": "https://unsplash.com/photos/historic-wooden-house-with-shutters-and-balcony-j2h8ot4JgVc"
+    "url": "https://images.unsplash.com/photo-1768668053205-103e18fc042d?auto=format&fit=crop&w=1200&q=80",
+    "credit": "engin akyurt / Unsplash",
+    "link": "https://unsplash.com/photos/stack-of-vintage-suitcases-in-various-colors-Djd5hnEQdHU"
    }
   },
   {
@@ -100,19 +97,6 @@
   },
   {
    "sec": 4,
-   "title": "Black-white death gap has narrowed by more than half since 1993, study finds",
-   "dek": "American Cancer Society researchers in Annals of Internal Medicine found excess Black deaths fell 56% for men and 68% for women by 2023; maternal and homicide gaps persist, Black Enterprise reports.",
-   "source": "Black Enterprise",
-   "date": "Dec 1",
-   "url": "https://www.blackenterprise.com/mortality-gap-narrows-three-decades/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1606618871497-d848be8dc159?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Kristine Wook / Unsplash",
-    "link": "https://unsplash.com/photos/black-and-silver-stethoscope-on-brown-wooden-table-kIZCzaf0jko"
-   }
-  },
-  {
-   "sec": 4,
    "q": true,
    "state": "GA",
    "title": "Georgia prisons and jails leave Black and LGBTQ people with gaps in HIV care",
@@ -120,6 +104,14 @@
    "source": "Capital B",
    "date": "Dec 7",
    "url": "https://atlanta.capitalbnews.org/georgia-prisons-jails-hiv-care-prevention/"
+  },
+  {
+   "sec": 4,
+   "title": "Black Medicare patients more often land in low-rated hospitals, study finds",
+   "dek": "A Johns Hopkins-led PLOS One study of 2019 Medicare claims found the gap even when better hospitals were nearby. It covers inpatient stays only, the university says.",
+   "source": "Johns Hopkins Bloomberg School of Public Health",
+   "date": "Dec 5",
+   "url": "https://publichealth.jhu.edu/2026/new-study-identifies-racial-inequality-in-us-hospital-admissions"
   },
   {
    "sec": 5,
@@ -172,11 +164,11 @@
   },
   {
    "sec": 6,
-   "title": "Environmental review overhaul passes as Black towns fight AI data centers",
-   "dek": "The House passed BAAJA 249-176. Critics say it could let some projects skip reviews and curb lawsuits; the NAACP is already suing xAI over Memphis turbines, Word In Black reports.",
+   "title": "Majority-Black neighborhoods twice as likely to host data centers, analysis finds",
+   "dek": "Word In Black cites a George Washington University analysis of 5,200-plus sites and Harvard's tracker of centers approved without public input, as AI drives new power demand.",
    "source": "Word In Black",
-   "date": "Dec 2",
-   "url": "https://wordinblack.com/2026/12/ai-is-the-future-environmental-racism-is-still-the-present/",
+   "date": "Dec 8",
+   "url": "https://wordinblack.com/2026/12/the-ai-data-center-rush-squeezes-black-communities/",
    "photo": {
     "url": "https://images.unsplash.com/photo-1775519520461-6b6e068d9250?auto=format&fit=crop&w=1200&q=80",
     "credit": "Eric Stoynov / Unsplash",
@@ -248,14 +240,11 @@
   },
   {
    "sec": 9,
-   "img": "img-holiday-abroad",
-   "alt": "A Black family laughing and opening gifts by a Christmas tree in a Paris apartment, with the Eiffel Tower in the window",
-   "credit": "Courtesy photo",
-   "title": "Americans abroad, from D.C. to Rio, keep holiday traditions alive",
-   "dek": "The Washington Informer talks with Americans in Australia, Brazil and Germany, including D.C. pro hooper Kierell Green, about recreating Thanksgiving meals and Friendsgiving far from home.",
-   "source": "The Washington Informer",
-   "date": "Nov 24",
-   "url": "https://www.washingtoninformer.com/americans-living-overseas-holidays/"
+   "title": "Russell Wilson and Ciara front Instagram's new sextortion alerts for parents",
+   "dek": "Parents using Instagram supervision now get alerts if teens interact with suspected sextortion accounts; the couple's video explains warning signs and how to help, TheGrio reports.",
+   "source": "TheGrio",
+   "date": "Dec 8",
+   "url": "https://thegrio.com/2026/12/08/russell-wilson-and-ciara-join-instagrams-fight-against-sextortion-as-platform-introduces-new-safety-alerts/"
   },
   {
    "sec": 10,
@@ -277,20 +266,6 @@
   },
   {
    "sec": 11,
-   "state": "AL",
-   "title": "Tuskegee engineers win an HBCU energy hackathon with a solar resilience hub",
-   "dek": "Their Red Tail Energy plan would turn a campus hall into an outage shelter with solar and battery storage, winning $7,500 at the American Association of Blacks in Energy event, US Black Engineer reports.",
-   "source": "US Black Engineer",
-   "date": "Nov 25",
-   "url": "https://www.blackengineer.com/news-2/students-showcase-energy-innovation-at-hackathon/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1762960504300-1bcbdd8d9e53?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Yuma Solar / Unsplash",
-    "link": "https://unsplash.com/photos/two-solar-panels-on-a-rooftop-with-trees-9ND1lAljXHU"
-   }
-  },
-  {
-   "sec": 11,
    "state": "MD",
    "title": "Morgan State touts a new AI degree at a Baltimore tech conference",
    "dek": "At CCG's AI NEXTGEN America conference, Morgan State's Paul Wang described its new bachelor's in AI, and Maryland lawmakers outlined a state AI workforce framework, US Black Engineer reports.",
@@ -301,6 +276,19 @@
     "url": "https://images.unsplash.com/photo-1763568258244-9d5aa9c3ce45?auto=format&fit=crop&w=1200&q=80",
     "credit": "Daniil Komov / Unsplash",
     "link": "https://unsplash.com/photos/laptop-screen-displaying-code-with-orange-glow-e0SP7dk0dTw"
+   }
+  },
+  {
+   "sec": 11,
+   "title": "Howard grad David Hill studies how AI can modernize old software",
+   "dek": "The Deloitte AI engineering lead is now a doctoral candidate at George Washington University, researching how to steer coding models to clean up legacy code, US Black Engineer reports.",
+   "source": "US Black Engineer",
+   "date": "Dec 5",
+   "url": "https://www.blackengineer.com/news-2/new-phd-plans-to-advance-ai-driven-legacy-code-modernization/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1503252947848-7338d3f92f31?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Nate Grant / Unsplash",
+    "link": "https://unsplash.com/photos/black-and-gray-laptop-displaying-codes-QQ9LainS6tI"
    }
   },
   {
@@ -388,16 +376,11 @@
   },
   {
    "sec": 15,
-   "title": "Consumer Reports finds trace lead in lipsticks, including a Black-owned brand",
-   "dek": "All 24 lipsticks tested passed the FDA draft limit of 10 ppm, but Mented Cosmetics' semi-matte averaged 1.64 ppm, above Washington state's 1.0 ppm cap, Word In Black reports.",
-   "source": "Word In Black",
-   "date": "Nov 25",
-   "url": "https://wordinblack.com/2026/11/consumer-reports-finds-there-is-still-a-little-lead-in-lipstick/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1625093742435-6fa192b6fb10?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Evangeline Sarney / Unsplash",
-    "link": "https://unsplash.com/photos/red-lipstick-on-white-surface-NnsqpLjiA94"
-   }
+   "title": "Michael Jackson's original Thriller jacket sells for $13.3 million",
+   "dek": "The red leather jacket designed by Deborah Nadoolman Landis sold at Julien's Auctions in Abu Dhabi to an unnamed buyer, a record for music video clothing, TheGrio reports.",
+   "source": "TheGrio",
+   "date": "Dec 7",
+   "url": "https://thegrio.com/2026/12/07/michael-jackson-thriller-jacket-auction/"
   },
   {
    "sec": 16,
@@ -438,42 +421,42 @@
   {
    "sec": 17,
    "state": "CA",
-   "title": "Roscoe's House of Chicken 'N Waffles suspends operations after 51 years",
-   "dek": "The Southern California soul food chain, founded in Long Beach in 1975 by Herb Hudson, paused all six locations until further notice without giving a reason, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Dec 6",
-   "url": "https://thegrio.com/2026/12/06/roscoes-house-chicken-waffles-suspends-operations/",
+   "title": "Roscoe's House of Chicken 'N Waffles closes all six locations after 51 years",
+   "dek": "The Southern California soul food chain closed Dec. 5 without giving a reason; court records show a Chapter 7 bankruptcy filing, Black Enterprise reports, citing Quartz and The New York Times.",
+   "source": "Black Enterprise",
+   "date": "Dec 8",
+   "url": "https://www.blackenterprise.com/roscoes-chicken-n-waffles-halts-operations-after-5-decades-in-the-business/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1567529800588-f9366316b50b?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Xavier Crook / Unsplash",
-    "link": "https://unsplash.com/photos/waffles-on-white-plate-CG4oo-uA-fs"
+    "url": "https://images.unsplash.com/photo-1513435268174-838c8948bdfc?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Little John / Unsplash",
+    "link": "https://unsplash.com/photos/waffles-on-plate-near-fried-chickens-and-drinks-sUlMcUsuOBk"
+   }
+  },
+  {
+   "sec": 18,
+   "title": "Children of Blood and Bone premieres in Lagos ahead of its Jan. 15 release",
+   "dek": "Gina Prince-Bythewood's film of Tomi Adeyemi's Yoruba-inspired fantasy novel stars Thuso Mbedu as Zélie; Tems curates the soundtrack. Paramount opens it in U.S. theaters Jan. 15, TheGrio reports.",
+   "source": "TheGrio",
+   "date": "Dec 8",
+   "url": "https://thegrio.com/2026/12/08/children-of-blood-and-bone-world-premiere-lagos/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1580239808566-2f1c56a693ac?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Omotayo Kofoworola / Unsplash",
+    "link": "https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-7eHPxnhY_uA"
    }
   },
   {
    "sec": 18,
    "state": "NY",
-   "title": "Brooklyn's Free Black Women's Library grows amid book bans",
-   "dek": "OlaRonke Akinmowo's book-for-a-book library now holds 5,000-plus titles by Black women and nonbinary writers and has launched its first paid fellowship, TheGrio reports.",
+   "title": "Grolier Club opens its first show devoted to Black literature",
+   "dek": "Black Brilliance: An American Chronicle shows about 100 works from journalist Alvin A. Patrick Jr.'s library, from Wheatley to Morrison. It's free in New York through Feb. 20, TheGrio reports.",
    "source": "TheGrio",
-   "date": "Nov 25",
-   "url": "https://thegrio.com/2026/11/25/in-an-era-of-book-bans-and-dei-rollbacks-the-free-black-womens-library-is-thriving/",
+   "date": "Dec 8",
+   "url": "https://thegrio.com/2026/12/08/black-brilliance-exhibition-grolier-club-black-writers/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1499447155021-4907f71b9ef5?auto=format&fit=crop&w=1200&q=80",
-    "credit": "CHUTTERSNAP / Unsplash",
-    "link": "https://unsplash.com/photos/stack-of-books-on-bookshelf-inside-library-984e1Fk4E04"
-   }
-  },
-  {
-   "sec": 18,
-   "title": "Noname's book club aims to open a free library in Rwanda",
-   "dek": "Noname Book Club needs 30,000 paying Patreon members to fund the library and has passed 15,000, TheGrio reports. The club, founded in 2019, picks a book by a Black author each month.",
-   "source": "TheGrio",
-   "date": "Nov 30",
-   "url": "https://thegrio.com/2026/11/30/noname-book-club-rwanda-free-library/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1457276587196-a9d53d84c58b?auto=format&fit=crop&w=1200&q=80",
-    "credit": "kazuend / Unsplash",
-    "link": "https://unsplash.com/photos/assorted-books-on-brown-wooden-shelf-at-daytime-DHk_mju83z0"
+    "url": "https://images.unsplash.com/photo-1473755504818-b72b6dfdc226?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Roman Kraft / Unsplash",
+    "link": "https://unsplash.com/photos/vintage-books-collection-X1exjxxBho4"
    }
   },
   {
@@ -488,20 +471,6 @@
     "url": "https://images.unsplash.com/photo-1544438369-a34666f8ff77?auto=format&fit=crop&w=1200&q=80",
     "credit": "Andy Holmes / Unsplash",
     "link": "https://unsplash.com/photos/string-lights-with-bokeh-lights-background-5j7EenhzU2s"
-   }
-  },
-  {
-   "sec": 12,
-   "q": true,
-   "title": "Pandora launches AGENDA, an R&B station centering queer artists",
-   "dek": "Built by SiriusXM/Pandora R&B programming head Akim Bryant, the station launched Nov. 25 with music and commentary from artists including Kehlani, Syd and Durand Bernarr, GAYE Magazine reports.",
-   "source": "GAYE Magazine",
-   "date": "Nov 25",
-   "url": "https://www.gayemagazine.com/pandora-launches-agenda-a-dedicated-rb-station-centering-queer-artists-culture/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1767474365536-ef81bfa24c8a?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Jacob Hodgson / Unsplash",
-    "link": "https://unsplash.com/photos/vintage-microphone-in-a-recording-studio-Jymh4EctxLs"
    }
   },
   {
@@ -550,17 +519,31 @@
     "credit": "Mona Rivas / Unsplash",
     "link": "https://unsplash.com/photos/microphone-on-a-stage-ready-to-perform-hQf5S42jIjQ"
    }
+  },
+  {
+   "sec": 1,
+   "q": true,
+   "title": "NBJC gives $38,000 in grants to groups serving Black LGBTQ+ youth",
+   "dek": "The National Black Justice Collective says 38 organizations, 14 of them new, will each get $1,000 for work such as housing, mental health care, education and creative programs.",
+   "source": "NBJC",
+   "date": "Dec 8",
+   "url": "https://nbjc.org/national-black-justice-collective-awards-38000-in-2026-benevolence-grants-supporting-black-lgbtq-sgl-youth-nationwide/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1755467228012-27d1c5037c64?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Valentin / Unsplash",
+    "link": "https://unsplash.com/photos/rainbow-flag-waves-with-a-building-behind-it-i3IsNU08MyY"
+   }
   }
  ],
  "regional": [
   {
-   "sec": 11,
-   "state": "DC",
-   "title": "Ivy City residents push to swap a sealant plant for a climate resilience hub",
-   "dek": "The Washington Informer reports Empower D.C. backs a stalled Council bill allowing eminent domain. NEPI's owner cites DOEE and EPA tests finding no pollutants at levels of health concern.",
+   "sec": 0,
+   "state": "MD",
+   "title": "Sens. Angela Alsobrooks and Lisa Blunt Rochester get Democratic leadership posts",
+   "dek": "Schumer named Maryland's Alsobrooks a deputy conference secretary and Delaware's Blunt Rochester House liaison on Dec. 3, The Washington Informer reports.",
    "source": "The Washington Informer",
-   "date": "Dec 2",
-   "url": "https://www.washingtoninformer.com/ivy-city-nepi-resilience-hub/"
+   "date": "Dec 3",
+   "url": "https://www.washingtoninformer.com/alsobrooks-blunt-rochester-senate-roles/"
   },
   {
    "sec": 0,
@@ -572,13 +555,16 @@
    "url": "https://www.phillytrib.com/news/local_news/council-president-kenyatta-johnson-drops-controversial-philadelphia-ad-tax-plan-to-thunderous-applause/article_b778ef36-f16d-4e9b-96ff-c49d9175a7cf.html"
   },
   {
-   "sec": 8,
-   "state": "NC",
-   "title": "Kevin White, Charlotte's first Black athletics director, on the pressure to win",
-   "dek": "Nine months in, the former Clemson deputy AD hired coach Wes Miller and brought in an NFL consultant to review football, The Charlotte Post reports. He says he feels a duty to open doors for others.",
-   "source": "The Charlotte Post",
-   "date": "Nov 30",
-   "url": "https://www.thecharlottepost.com/news/2026/11/30/sports/charlotte-ad-kevin-white-i-understand-the-pressure/"
+   "sec": 0,
+   "img": "img-ga-ag",
+   "alt": "Portrait of Katherine Juhan-Arnold smiling outdoors in a dark blazer",
+   "credit": "Courtesy photo",
+   "state": "GA",
+   "title": "Georgia's first Black agriculture commissioner-elect faces a wave of backlash",
+   "dek": "Democrat Katherine Juhan-Arnold won 53% to 46%. Since then, a petition has questioned her credentials and the State Ethics Commission filed a disclosure complaint, Capital B reports.",
+   "source": "Capital B",
+   "date": "Dec 2",
+   "url": "https://capitalbnews.org/katherine-juhan-arnold-georgia-agriculture-commissioner/"
   },
   {
    "sec": 0,
@@ -590,13 +576,13 @@
    "url": "https://tri-statedefender.com/shelby-county-mayor-announces-additions-to-leadership-team/12/04/"
   },
   {
-   "sec": 1,
+   "sec": 4,
    "state": "MO",
-   "title": "Former state Rep. Courtney Curtis to lead the St. Louis NAACP",
-   "dek": "Curtis, a Ferguson native, succeeds Adolphus M. Pruitt II, who retires after 16 years as branch president. The handover is set to finish by Dec. 30, The St. Louis American reports.",
+   "title": "St. Louis County health director Kanika Cunningham resigns",
+   "dek": "In a letter to County Executive Sam Page, effective Jan. 3, she said politics had trumped residents' health, citing the council's closure of three county clinics, The St. Louis American reports.",
    "source": "The St. Louis American",
-   "date": "Dec 2",
-   "url": "https://www.stlamerican.com/news/former-rep-curtis-succeeds-pruitt-as-st-louis-naacp-president/"
+   "date": "Dec 7",
+   "url": "https://www.stlamerican.com/news/local-news/cunningham-resigns-as-county-health-director/"
   },
   {
    "sec": 1,
@@ -647,11 +633,12 @@
  "weekly": [
   {
    "sec": 0,
-   "title": "Rep. Troy Carter elected chair of a record 68-member Congressional Black Caucus",
-   "dek": "The Louisiana Democrat will be the CBC's 30th chair from Jan. 3, succeeding Rep. Yvette Clarke, with a focus he calls affordability, accessibility and accountability, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Dec 2",
-   "url": "https://thegrio.com/2026/12/02/troy-carter-elected-congressional-black-caucus-chairman/"
+   "state": "LA",
+   "title": "Two Black women Democrats head into Louisiana's Dec. 12 House runoffs",
+   "dek": "Pat Moore (5th District) and Chauna Banks (6th) face GOP state legislators in open seats under a new map that cut the 6th's Black voting-age share from 53% to 25%, Capital B reports.",
+   "source": "Capital B",
+   "date": "Dec 9",
+   "url": "https://capitalbnews.org/louisiana-runoff-elections-black-voters/"
   },
   {
    "sec": 4,
