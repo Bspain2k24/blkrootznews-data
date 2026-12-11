@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "lead": 1,
  "stories": [
   {
@@ -44,7 +44,12 @@
    "dek": "Cpl. James Milton Hardy's claims were denied in the 1950s; a pension came the day before he died in 2017. Michelle Esposito's appeal now has priority, Capital B Augusta reports.",
    "source": "Capital B",
    "date": "Dec 7",
-   "url": "https://capitalbnews.org/veterans-disability-benefit-wwii/"
+   "url": "https://capitalbnews.org/veterans-disability-benefit-wwii/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1740597960775-edabd0f6d22a?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Danny Burke / Unsplash",
+    "link": "https://unsplash.com/photos/an-american-flag-waving-in-the-wind-dNvIHg3Xf30"
+   }
   },
   {
    "sec": 2,
@@ -79,20 +84,25 @@
    "dek": "Honda said Dec. 2 the marching band showcase, started in 2003, is over, giving no reason. It says HBCU support continues through its $10M Drive the Legacy Fund, Black Enterprise reports.",
    "source": "Black Enterprise",
    "date": "Dec 7",
-   "url": "https://www.blackenterprise.com/honda-ends-hbcu-battle-of-the-bands-after-23-years/"
+   "url": "https://www.blackenterprise.com/honda-ends-hbcu-battle-of-the-bands-after-23-years/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1712412134604-60151ec58616?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Laura Rivera / Unsplash",
+    "link": "https://unsplash.com/photos/a-black-and-white-photo-of-a-trumpet-1GNNRZj-LVI"
+   }
   },
   {
    "sec": 3,
-   "state": "DC",
-   "title": "Shanita Brackett named director of the Smithsonian's Black history museum",
-   "dek": "At NMAAHC since 2016 and acting director since March 2025, she starts Dec. 14 as the museum faces Trump administration scrutiny and Secretary Lonnie Bunch steps down, Capital B reports.",
+   "state": "LA",
+   "title": "New Orleans announces ONYX Fest for Essence Fest's old July 4 weekend",
+   "dek": "After Essence said it is leaving after 31 years, the city unveiled a Black culture and music festival from the Black-owned Black Promoters Collective. Lineup comes after Mardi Gras, Capital B reports.",
    "source": "Capital B",
-   "date": "Dec 3",
-   "url": "https://capitalbnews.org/smithsonian-shanita-brackett-african-american-museum/",
+   "date": "Dec 9",
+   "url": "https://capitalbnews.org/new-orleans-onyx-festival-essence-fest/",
    "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/National_Museum_of_African_American_History_and_Culture_%2897901%29.jpg",
-    "credit": "Rhododendrites / CC BY-SA 4.0 via Wikimedia Commons",
-    "link": "https://commons.wikimedia.org/wiki/File:National_Museum_of_African_American_History_and_Culture_%2897901%29.jpg"
+    "url": "https://images.unsplash.com/photo-1618963188222-dcce6aa91a78?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Sunny Morgan / Unsplash",
+    "link": "https://unsplash.com/photos/a-building-with-a-balcony-and-a-clock-on-it-gPCJm_bCbQs"
    }
   },
   {
@@ -151,15 +161,15 @@
   },
   {
    "sec": 6,
-   "title": "About 4 in 10 Black adults have turned to AI for mental health advice, survey finds",
-   "dek": "Word In Black's survey of 764 Black adults, drawn from readers and an online panel, found 7 in 10 under 35 had done so; only 57% felt AI respected their experiences as Black people.",
-   "source": "Word In Black",
-   "date": "Dec 3",
-   "url": "https://wordinblack.com/2026/12/wib-report-black-americans-using-ai-for-mental-health/",
+   "title": "Kai Cenat signs a multiyear deal across Twitch, Prime Video and Amazon MGM",
+   "dek": "Some big livestreams go to Twitch and Prime Video a week before YouTube, and Amazon MGM gets a first look at series. Variety put its value at up to $125M; Amazon declined comment, AfroTech reports.",
+   "source": "AfroTech",
+   "date": "Dec 9",
+   "url": "https://afrotech.com/kai-cenat-signs-multi-year-agreement-with-amazon",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1739269552505-9263189ce9eb?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Ninthgrid / Unsplash",
-    "link": "https://unsplash.com/photos/a-woman-sitting-on-a-couch-looking-at-her-cell-phone-TRkyQgyb4c0"
+    "url": "https://images.unsplash.com/photo-1552820081-00b3187b7a57?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Maik Jonietz / Unsplash",
+    "link": "https://unsplash.com/photos/focus-photography-of-gray-condenser-microphone-and-pop-filter-2mQSmmge7t8"
    }
   },
   {
@@ -257,12 +267,17 @@
   },
   {
    "sec": 10,
-   "state": "GA",
-   "title": "Spelman and Morehouse students press for change after assault allegations",
-   "dek": "After two alleged sexual assaults this year, both colleges announced external Title IX reviews. Students said the schools' joint statement made the cases seem minor, Capital B reports.",
-   "source": "Capital B",
-   "date": "Dec 3",
-   "url": "https://capitalbnews.org/spelman-morehouse-campus-sexual-assault/"
+   "state": "CA",
+   "title": "Charles R. Drew University marks 60 years in Watts with record enrollment",
+   "dek": "Founded after the 1965 uprising, the historically Black graduate school hit record enrollment in 2026 and recovered about $23M of $28M in cut NIH funds, the Los Angeles Sentinel reports.",
+   "source": "Los Angeles Sentinel",
+   "date": "Dec 10",
+   "url": "https://lasentinel.net/at-60-charles-r-drew-university-continues-to-train-health-leaders-and-expand-opportunity.html",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1606618871497-d848be8dc159?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Kristine Wook / Unsplash",
+    "link": "https://unsplash.com/photos/black-and-silver-stethoscope-on-brown-wooden-table-kIZCzaf0jko"
+   }
   },
   {
    "sec": 11,
@@ -487,18 +502,18 @@
    "url": "https://www.blaqueout.com/blaqueoutonline/asiawilliams-update"
   },
   {
-   "sec": 1,
+   "sec": 0,
    "q": true,
-   "state": "KY",
-   "title": "Creating Change 2027 heads to Louisville with an NBJC-led Black HIV institute",
-   "dek": "Blaque/OUT reports the National LGBTQ Task Force's 39th conference runs Jan. 27-31, 2027, and NBJC will lead a Black, HIV-focused institute. Registration closes Jan. 6.",
-   "source": "Blaque/OUT",
-   "date": "Dec 4",
-   "url": "https://www.blaqueout.com/blaqueoutonline/2027-creating-change",
+   "state": "TX",
+   "title": "Black gay HIV advocate Deondre Moore named HRC's Texas director",
+   "dek": "The Beaumont native and former presidential HIV adviser, who was HRC's Dallas field organizer, plans an Agenda tour of four Texas cities in January before the Legislature meets, GAYE Magazine reports.",
+   "source": "GAYE Magazine",
+   "date": "Dec 10",
+   "url": "https://www.gayemagazine.com/black-gay-hiv-advocate-deondre-moore-named-hrc-texas-director/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1728260167012-fe1b6bdcb2d6?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Jon McCallon / Unsplash",
-    "link": "https://unsplash.com/photos/a-large-building-that-has-a-lot-of-windows-on-it-yuhd9Z8-t5Q"
+    "url": "https://images.unsplash.com/photo-1621956507902-a7924d5eacf7?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Natilyn Hicks Photography / Unsplash",
+    "link": "https://unsplash.com/photos/brown-concrete-dome-building-under-white-clouds-during-daytime-q4aLdUTa9JE"
    }
   },
   {
@@ -539,32 +554,29 @@
   {
    "sec": 0,
    "state": "MD",
-   "title": "Sens. Angela Alsobrooks and Lisa Blunt Rochester get Democratic leadership posts",
-   "dek": "Schumer named Maryland's Alsobrooks a deputy conference secretary and Delaware's Blunt Rochester House liaison on Dec. 3, The Washington Informer reports.",
+   "title": "Aisha Braveboy sworn in for her first full term as Prince George's executive",
+   "dek": "Braveboy, who first won a June 2025 special election, took the oath Dec. 7 with all 11 County Council members at the county's 15th joint inauguration, The Washington Informer reports.",
    "source": "The Washington Informer",
-   "date": "Dec 3",
-   "url": "https://www.washingtoninformer.com/alsobrooks-blunt-rochester-senate-roles/"
+   "date": "Dec 8",
+   "url": "https://www.washingtoninformer.com/joint-inauguration-prince-georges-county/"
   },
   {
-   "sec": 0,
+   "sec": 10,
    "state": "PA",
-   "title": "Philly Council President Kenyatta Johnson drops his ad tax plan",
-   "dek": "Johnson had proposed extending the city's 7% outdoor ad tax to TV, radio, print and digital ads to raise up to $100 million a year for schools. He pulled it after pushback, the Tribune reports.",
+   "title": "Mayor Cherelle Parker presses Council for $48 million a year for Philly schools",
+   "dek": "Parker said cuts kept 340 school jobs safe for now, and asked Harrisburg for $834 million more a year after a court found state funding unconstitutional, The Philadelphia Tribune reports.",
    "source": "The Philadelphia Tribune",
-   "date": "Dec 2",
-   "url": "https://www.phillytrib.com/news/local_news/council-president-kenyatta-johnson-drops-controversial-philadelphia-ad-tax-plan-to-thunderous-applause/article_b778ef36-f16d-4e9b-96ff-c49d9175a7cf.html"
+   "date": "Dec 8",
+   "url": "https://www.phillytrib.com/news/local_news/speaking-to-council-mayor-parker-uses-history-lesson-in-search-of-48-million-for-philly/article_3dbf7e0b-7e2a-4092-a196-3590a1541e31.html"
   },
   {
-   "sec": 0,
-   "img": "img-ga-ag",
-   "alt": "Portrait of Katherine Juhan-Arnold smiling outdoors in a dark blazer",
-   "credit": "Courtesy photo",
-   "state": "GA",
-   "title": "Georgia's first Black agriculture commissioner-elect faces a wave of backlash",
-   "dek": "Democrat Katherine Juhan-Arnold won 53% to 46%. Since then, a petition has questioned her credentials and the State Ethics Commission filed a disclosure complaint, Capital B reports.",
-   "source": "Capital B",
-   "date": "Dec 2",
-   "url": "https://capitalbnews.org/katherine-juhan-arnold-georgia-agriculture-commissioner/"
+   "sec": 2,
+   "state": "AL",
+   "title": "Birmingham resource center helps Black owners open a clinic and an ice cream shop",
+   "dek": "Marking 30 years, the Birmingham Business Resource Center backed loans for a Fairfield physical therapy clinic and Dream Flavors, which the Times calls downtown's first Black-owned ice cream shop.",
+   "source": "The Birmingham Times",
+   "date": "Dec 10",
+   "url": "https://www.birminghamtimes.com/2026/12/small-business-big-dreams-entrepreneurs-find-guidance-opportunity-through-birmingham-business-resource-center/"
   },
   {
    "sec": 0,
@@ -585,13 +597,13 @@
    "url": "https://www.stlamerican.com/news/local-news/cunningham-resigns-as-county-health-director/"
   },
   {
-   "sec": 1,
+   "sec": 0,
    "state": "IN",
-   "title": "Gary council approves a U.S. Steel tax deal despite resident concerns",
-   "dek": "The deal lets Gary issue up to $195 million in bonds for Gary Works upgrades; U.S. Steel adds $4 million for housing and $14.7 million for development and safety, Capital B Gary reports.",
+   "title": "Jacquese White picked for Gary's 6th District council seat",
+   "dek": "The library board president won a 4-1 caucus vote and serves through 2027. She wants more college options for Gary students and to clear blighted schools in Glen Park, Capital B Gary reports.",
    "source": "Capital B",
-   "date": "Dec 2",
-   "url": "https://gary.capitalbnews.org/gary-us-steel-tax-deal-approved/"
+   "date": "Dec 7",
+   "url": "https://gary.capitalbnews.org/gary-common-council-jacquese-white/"
   },
   {
    "sec": 8,
@@ -603,31 +615,31 @@
    "url": "https://defendernetwork.com/sports/college-sports/prairie-view-swac-champions/"
   },
   {
-   "sec": 0,
+   "sec": 17,
    "state": "OK",
-   "title": "Tulsa Mayor Monroe Nichols marks two years with housing and crime numbers",
-   "dek": "Nichols cites about 1,500 people housed this year and homicides down 17%. He aims for 'functional zero' homelessness by 2030 and flags a 9-year North-South life gap, The Black Wall Street Times reports.",
+   "title": "Tulsa's Sisserou's Caribbean Restaurant reopens after a community fundraiser",
+   "dek": "The 13-year-old Dominican-rooted spot reopened Dec. 7 with a slimmer menu and shorter hours; a $100,000 drive aims to cover debts and bring staff back, The Black Wall Street Times reports.",
    "source": "The Black Wall Street Times",
-   "date": "Dec 2",
-   "url": "https://theblackwallsttimes.com/2026/12/02/monroe-nichols-two-years-tulsa-mayor/"
+   "date": "Dec 10",
+   "url": "https://theblackwallsttimes.com/2026/12/10/sisserous-caribbean-restaurant-reopens-after-tulsa-community-rallies-to-save-it/"
+  },
+  {
+   "sec": 1,
+   "state": "CA",
+   "title": "100 Black Women's Oakland Bay Area chapter hits a record 60 members",
+   "dek": "Chapter president Shari Wooldridge says it offers up to 25 scholarships a year and runs a mentoring program for girls 12 to 17, though some sponsors pulled back amid the DEI fight, the Sentinel reports.",
+   "source": "Los Angeles Sentinel",
+   "date": "Dec 10",
+   "url": "https://lasentinel.net/100-black-women-coalition-turns-advocacy-into-opportunity.html"
   },
   {
    "sec": 0,
    "state": "WA",
-   "title": "Seattle names three police chief finalists as Black leaders press for accountability",
-   "dek": "The Seattle Medium reports Mayor Katie Wilson chose three finalists from 40-plus applicants; Black community leaders asked for a chief who will address past harm. The Council must confirm.",
+   "title": "Rep. Marilyn Strickland elected a Congressional Black Caucus vice chair",
+   "dek": "The Washington Democrat will be the CBC's second vice chair as it grows to a record 68 members, and communications vice chair of the New Democrat Coalition, The Seattle Medium reports.",
    "source": "The Seattle Medium",
-   "date": "Dec 3",
-   "url": "https://seattlemedium.com/wilson-names-police-chief-finalists-amid-calls-for-greater-accountability-and-community-trust/"
-  },
-  {
-   "sec": 13,
-   "state": "WA",
-   "title": "Seattle plan to cut housing fees up to 80% draws Central District pushback",
-   "dek": "Councilmember Dionne Foster's MHA Accelerator aims to restart stalled building. Opponents say it could forgo $241 million for affordable homes in areas facing displacement, The Seattle Medium reports.",
-   "source": "The Seattle Medium",
-   "date": "Dec 2",
-   "url": "https://seattlemedium.com/fosters-proposal-seeks-to-reignite-seattle-housing-market/"
+   "date": "Dec 9",
+   "url": "https://seattlemedium.com/strickland-elected-congressional-black-caucus-vice-chair-expands-capitol-hill-influence/"
   }
  ],
  "weekly": [
@@ -665,16 +677,16 @@
   },
   {
    "sec": 3,
-   "state": "DC",
-   "title": "Shanita Brackett named director of the Smithsonian's Black history museum",
-   "dek": "At NMAAHC since 2016 and acting director since March 2025, she starts Dec. 14 as the museum faces Trump administration scrutiny and Secretary Lonnie Bunch steps down, Capital B reports.",
+   "state": "LA",
+   "title": "New Orleans announces ONYX Fest for Essence Fest's old July 4 weekend",
+   "dek": "After Essence said it is leaving after 31 years, the city unveiled a Black culture and music festival from the Black-owned Black Promoters Collective. Lineup comes after Mardi Gras, Capital B reports.",
    "source": "Capital B",
-   "date": "Dec 3",
-   "url": "https://capitalbnews.org/smithsonian-shanita-brackett-african-american-museum/",
+   "date": "Dec 9",
+   "url": "https://capitalbnews.org/new-orleans-onyx-festival-essence-fest/",
    "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/National_Museum_of_African_American_History_and_Culture_%2897901%29.jpg",
-    "credit": "Rhododendrites / CC BY-SA 4.0 via Wikimedia Commons",
-    "link": "https://commons.wikimedia.org/wiki/File:National_Museum_of_African_American_History_and_Culture_%2897901%29.jpg"
+    "url": "https://images.unsplash.com/photo-1618963188222-dcce6aa91a78?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Sunny Morgan / Unsplash",
+    "link": "https://unsplash.com/photos/a-building-with-a-balcony-and-a-clock-on-it-gPCJm_bCbQs"
    }
   }
  ],
