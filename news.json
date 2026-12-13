@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12",
- "lead": 6,
+ "updated": "2026-12-13",
+ "lead": 1,
  "stories": [
   {
    "sec": 0,
@@ -18,24 +18,31 @@
   },
   {
    "sec": 0,
-   "state": "LA",
-   "title": "Two Black women Democrats head into Louisiana's Dec. 12 House runoffs",
-   "dek": "Pat Moore (5th District) and Chauna Banks (6th) face GOP state legislators in open seats under a new map that cut the 6th's Black voting-age share from 53% to 25%, Capital B reports.",
-   "source": "Capital B",
-   "date": "Dec 9",
-   "url": "https://capitalbnews.org/louisiana-runoff-elections-black-voters/"
+   "state": "IL",
+   "title": "Juliana Stratton picked for Senate Democrats' new freshman leadership seat",
+   "dek": "Rolling Out reports incoming Democratic senators chose Illinois' Sen.-elect Stratton, putting three Black women in Senate Democratic leadership at once, which it calls a first.",
+   "source": "Rolling Out",
+   "date": "Dec 11",
+   "url": "https://rollingout.com/2026/12/11/3-black-women-in-senate-leadership/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1648135589381-a07e0ca19d87?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Chad Stembridge / Unsplash",
+    "link": "https://unsplash.com/photos/the-dome-of-the-u-s-capitol-building-z8hyRY0elbM"
+   }
   },
   {
    "sec": 1,
-   "img": "img-goodr",
-   "alt": "Inside Goodr's Community Market on Edgewood: a worker at the register beside fresh produce, flowers and coolers under a Greetings from Atlanta mural",
-   "credit": "Goodr Community Market",
-   "state": "GA",
-   "title": "Goodr will close its Sweet Auburn grocery and deli in Atlanta on Dec. 31",
-   "dek": "Black Enterprise reports the Edgewood Avenue market, opened in July 2025 with a $330,000 Invest Atlanta grant, drew 46,000-plus visits but couldn't cover costs. Goodr's other food programs continue.",
-   "source": "Black Enterprise",
-   "date": "Dec 5",
-   "url": "https://www.blackenterprise.com/goodr-to-close-atlanta-community-market-amid-funding-shortfall/"
+   "state": "IN",
+   "title": "Gary residents ask regulators for relief after NIPSCO's August storm outages",
+   "dek": "Almost 40 people signed up to speak at a state utility commission hearing in Gary, where nearly a third of NIPSCO customers lost power for two weeks, Capital B Gary reports.",
+   "source": "Capital B",
+   "date": "Dec 11",
+   "url": "https://gary.capitalbnews.org/gary-nipsco-storm-hearing/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1741323398831-90322fa39aa7?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Alivia Alva / Unsplash",
+    "link": "https://unsplash.com/photos/power-lines-and-transformers-on-a-utility-pole-88Chc9OJ3sg"
+   }
   },
   {
    "sec": 1,
@@ -112,11 +119,11 @@
   },
   {
    "sec": 4,
-   "title": "Black Medicare patients more often land in low-rated hospitals, study finds",
-   "dek": "A Johns Hopkins-led PLOS One study of 2019 Medicare claims found the gap even when better hospitals were nearby. It covers inpatient stays only, the university says.",
-   "source": "Johns Hopkins Bloomberg School of Public Health",
-   "date": "Dec 5",
-   "url": "https://publichealth.jhu.edu/2026/new-study-identifies-racial-inequality-in-us-hospital-admissions"
+   "title": "Rutgers pathology chair Dr. Valerie Fitzhugh on reading biopsy results",
+   "dek": "In a Rolling Out Q&A, Fitzhugh explains what pathologists do, how to read lab reports and seek second opinions, and the barriers Black patients face to a timely diagnosis.",
+   "source": "Rolling Out",
+   "date": "Dec 12",
+   "url": "https://rollingout.com/2026/12/12/valerie-fitzhugh-pathology/"
   },
   {
    "sec": 5,
@@ -182,14 +189,16 @@
   },
   {
    "sec": 7,
-   "img": "img-doux-roblox",
-   "alt": "Two Roblox avatars from My Salon Empire beside The Doux hair products, including 808 Base Gel and Dear Mama Moisture Milk",
-   "credit": "The Doux",
-   "title": "The Doux co-founder Maya Smith built a Roblox salon game with her family",
-   "dek": "Black Girl Gamers talks with Smith about My Salon Empire, a free Roblox tycoon game that it reports had about 5.2 million visits by mid-November and hit No. 7 on Roblox's brand games chart.",
+   "title": "Black Girl Gamers on Ubisoft's reported cancellation of a Civil War Assassin's Creed",
+   "dek": "Game File reported Ubisoft scrapped a game with a formerly enslaved hero. Black Girl Gamers' Amatullah Shaw argues the \"too political\" reason is a cop-out. Ubisoft didn't comment.",
    "source": "Black Girl Gamers",
-   "date": "Nov 29",
-   "url": "https://www.theblackgirlgamers.com/articles/the-douxs-maya-smith-on-my-salon-empire-your-clients-are-your-boss/"
+   "date": "Dec 6",
+   "url": "https://www.theblackgirlgamers.com/articles/the-canceled-assassins-creed-civil-war-game-wasnt-too-political-it-was-just-too-close-to-home/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Javier Martínez / Unsplash",
+    "link": "https://unsplash.com/photos/game-controller-in-neon-light-hUD0PUczwJQ"
+   }
   },
   {
    "sec": 7,
@@ -231,16 +240,16 @@
   },
   {
    "sec": 9,
-   "state": "TN",
-   "title": "Selling Memphis host Mitanní Spruill-LeSueur named a Peabody duckmaster",
-   "dek": "The real estate founder and host led the Peabody Memphis hotel's daily duck march as honorary duckmaster, an honor Oprah Winfrey has also held, the Tri-State Defender reports.",
-   "source": "Tri-State Defender",
-   "date": "Nov 28",
-   "url": "https://tri-statedefender.com/real-estate-maven-thrilled-to-serve-as-peabody-hotels-honorary-duckmaster/11/28/",
+   "state": "IL",
+   "title": "Dealership president Karen Sutton-Ford's winter checklist for your car",
+   "dek": "The head of family-owned Sutton Ford in Matteson, Illinois, tells Rolling Out to check batteries, tire tread and fluids, and to keep a scraper, blanket and jump starter in the car.",
+   "source": "Rolling Out",
+   "date": "Dec 11",
+   "url": "https://rollingout.com/2026/12/11/karen-sutton-ford-winter-vehicle-checks/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1657273395662-92a386f6fcad?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Sandra Alekseeva / Unsplash",
-    "link": "https://unsplash.com/photos/a-group-of-ducks-on-a-stone-surface-Tn5uB_MmJmQ"
+    "url": "https://images.unsplash.com/photo-1579370587579-bd21f619315d?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Erik Mclean / Unsplash",
+    "link": "https://unsplash.com/photos/a-white-car-is-parked-in-the-snow-_t_Cyst6HEA"
    }
   },
   {
@@ -281,16 +290,15 @@
   },
   {
    "sec": 11,
-   "state": "MD",
-   "title": "Morgan State touts a new AI degree at a Baltimore tech conference",
-   "dek": "At CCG's AI NEXTGEN America conference, Morgan State's Paul Wang described its new bachelor's in AI, and Maryland lawmakers outlined a state AI workforce framework, US Black Engineer reports.",
-   "source": "US Black Engineer",
-   "date": "Nov 29",
-   "url": "https://www.blackengineer.com/news-2/responsible-ai-education-and-workforce-readiness/",
+   "title": "New permitting law could weaken tools against environmental racism, critics say",
+   "dek": "Capital B reports the law signed Dec. 3 narrows parts of NEPA and other rules. The NAACP and others warn of harm to Black communities; the National Urban League backs it.",
+   "source": "Capital B",
+   "date": "Dec 10",
+   "url": "https://capitalbnews.org/trump-baaja-black-communities-environmental-justice/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1763568258244-9d5aa9c3ce45?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Daniil Komov / Unsplash",
-    "link": "https://unsplash.com/photos/laptop-screen-displaying-code-with-orange-glow-e0SP7dk0dTw"
+    "url": "https://images.unsplash.com/photo-1757266706012-9dcf5e1626c8?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Jakub Żerdzicki / Unsplash",
+    "link": "https://unsplash.com/photos/industrial-complex-with-smokestacks-near-a-body-of-water-egxP7rjwbZc"
    }
   },
   {
@@ -321,24 +329,24 @@
   },
   {
    "sec": 12,
-   "title": "Maceo Parker, James Brown's funk saxophonist, dies at 83",
-   "dek": "Parker joined Brown's band in 1964, played on \"Cold Sweat\" and later with Parliament-Funkadelic and Prince. His death was announced on his social accounts, The St. Louis American reports.",
-   "source": "The St. Louis American",
-   "date": "Dec 2",
-   "url": "https://www.stlamerican.com/entertainment/maceo-parker-whose-horn-helped-shape-the-sound-of-black-america-dies-at-83/"
+   "title": "Jazz baritone Tyreek McDole talks his Theo Croker-produced album CHROMA",
+   "dek": "The Sarah Vaughan competition winner tells Rolling Out about his second album, out now on Artwork Records, its song choices and why he admires Kendrick Lamar.",
+   "source": "Rolling Out",
+   "date": "Dec 12",
+   "url": "https://rollingout.com/2026/12/12/tyreek-mcdole-chroma-kendrick-coltrane/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1767474365536-ef81bfa24c8a?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Jacob Hodgson / Unsplash",
+    "link": "https://unsplash.com/photos/vintage-microphone-in-a-recording-studio-Jymh4EctxLs"
+   }
   },
   {
    "sec": 13,
-   "title": "Black homeownership gap is wider than in 1970, NAREB report finds",
-   "dek": "NAREB's 2026 housing report puts Black homeownership at 44.6% vs. 74.3% for white households, a 29.7-point gap, up from 23.8 points in 1970, the Chicago Crusader reports from NAREB's summit.",
-   "source": "Chicago Crusader",
-   "date": "Nov 28",
-   "url": "https://chicagocrusader.com/black-leaders-warn-homeownership-gap-growing-wider-homeownership/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1642775955839-830e41b93682?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Matt Hardison / Unsplash",
-    "link": "https://unsplash.com/photos/a-gray-house-with-a-white-porch-and-a-brown-door-Z63xuEskzXs"
-   }
+   "title": "Black Americans less likely to recover money lost to scams, report finds",
+   "dek": "Word In Black reports a Consumer Reports survey found 29% of scam victims who got money back were Black, vs. 45% white. Credit card payers recovered funds most often.",
+   "source": "Word In Black",
+   "date": "Dec 9",
+   "url": "https://wordinblack.com/2026/12/10-things-black-americans-should-know-about-digital-scams/"
   },
   {
    "sec": 13,
@@ -646,12 +654,17 @@
  "weekly": [
   {
    "sec": 0,
-   "state": "LA",
-   "title": "Two Black women Democrats head into Louisiana's Dec. 12 House runoffs",
-   "dek": "Pat Moore (5th District) and Chauna Banks (6th) face GOP state legislators in open seats under a new map that cut the 6th's Black voting-age share from 53% to 25%, Capital B reports.",
-   "source": "Capital B",
-   "date": "Dec 9",
-   "url": "https://capitalbnews.org/louisiana-runoff-elections-black-voters/"
+   "state": "IL",
+   "title": "Juliana Stratton picked for Senate Democrats' new freshman leadership seat",
+   "dek": "Rolling Out reports incoming Democratic senators chose Illinois' Sen.-elect Stratton, putting three Black women in Senate Democratic leadership at once, which it calls a first.",
+   "source": "Rolling Out",
+   "date": "Dec 11",
+   "url": "https://rollingout.com/2026/12/11/3-black-women-in-senate-leadership/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1648135589381-a07e0ca19d87?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Chad Stembridge / Unsplash",
+    "link": "https://unsplash.com/photos/the-dome-of-the-u-s-capitol-building-z8hyRY0elbM"
+   }
   },
   {
    "sec": 4,
@@ -706,13 +719,17 @@
    "url": "https://www.gayemagazine.com/activist-gia-love-on-black-trans-joy-political-erasure-and-what-allyship-actually-looks-like/"
   },
   {
-   "sec": 1,
-   "state": "SC",
-   "title": "Charleston opens a memorial to the Emanuel Nine at Mother Emanuel",
-   "dek": "The 6,000-square-foot stone memorial beside the church opens Nov. 14 with a 9 a.m. public ceremony. TheGrio reports it cost $20 million, funded mostly by donations.",
-   "source": "TheGrio",
-   "date": "Nov 13",
-   "url": "https://thegrio.com/2026/11/13/emanuel-nine-memorial-erected-mother-emanuel-ame-church/"
+   "sec": 11,
+   "title": "New permitting law could weaken tools against environmental racism, critics say",
+   "dek": "Capital B reports the law signed Dec. 3 narrows parts of NEPA and other rules. The NAACP and others warn of harm to Black communities; the National Urban League backs it.",
+   "source": "Capital B",
+   "date": "Dec 10",
+   "url": "https://capitalbnews.org/trump-baaja-black-communities-environmental-justice/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1757266706012-9dcf5e1626c8?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Jakub Żerdzicki / Unsplash",
+    "link": "https://unsplash.com/photos/industrial-complex-with-smokestacks-near-a-body-of-water-egxP7rjwbZc"
+   }
   },
   {
    "sec": 5,
