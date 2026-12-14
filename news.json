@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "lead": 1,
  "stories": [
   {
@@ -47,15 +47,15 @@
   {
    "sec": 1,
    "state": "GA",
-   "title": "An Augusta daughter keeps fighting the VA for her late WWII veteran father",
-   "dek": "Cpl. James Milton Hardy's claims were denied in the 1950s; a pension came the day before he died in 2017. Michelle Esposito's appeal now has priority, Capital B Augusta reports.",
+   "title": "Fulton County eviction filings keep climbing as families crowd Atlanta court",
+   "dek": "Capital B Atlanta reports 35,219 Fulton evictions were filed by Nov. 17, per Judge Cassandra Kirk's office, and the Atlanta Volunteer Lawyers Foundation says about 99% of its clients are Black.",
    "source": "Capital B",
-   "date": "Dec 7",
-   "url": "https://capitalbnews.org/veterans-disability-benefit-wwii/",
+   "date": "Dec 10",
+   "url": "https://atlanta.capitalbnews.org/atlanta-eviction-court-families/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1740597960775-edabd0f6d22a?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Danny Burke / Unsplash",
-    "link": "https://unsplash.com/photos/an-american-flag-waving-in-the-wind-dNvIHg3Xf30"
+    "url": "https://images.unsplash.com/photo-1663625318264-695d2d04f11a?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Alicia Christin Gerald / Unsplash",
+    "link": "https://unsplash.com/photos/a-room-with-boxes-and-a-window-bV7WI-AeiTA"
    }
   },
   {
@@ -77,7 +77,12 @@
    "dek": "United Way made its interim chief permanent Dec. 1. She led United Way of the National Capital Area for more than 13 years and held executive roles at Fannie Mae, Black Enterprise reports.",
    "source": "Black Enterprise",
    "date": "Dec 9",
-   "url": "https://www.blackenterprise.com/delta-sigma-theta-rosie-allen-herring-united-way-worldwide/"
+   "url": "https://www.blackenterprise.com/delta-sigma-theta-rosie-allen-herring-united-way-worldwide/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Benjamin Child / Unsplash",
+    "link": "https://unsplash.com/photos/oval-brown-wooden-conference-table-and-chairs-inside-conference-room-GWe0dlVD9e0"
+   }
   },
   {
    "sec": 3,
@@ -346,7 +351,12 @@
    "dek": "Word In Black reports a Consumer Reports survey found 29% of scam victims who got money back were Black, vs. 45% white. Credit card payers recovered funds most often.",
    "source": "Word In Black",
    "date": "Dec 9",
-   "url": "https://wordinblack.com/2026/12/10-things-black-americans-should-know-about-digital-scams/"
+   "url": "https://wordinblack.com/2026/12/10-things-black-americans-should-know-about-digital-scams/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1633265486064-086b219458ec?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Towfiqu barbhuiya / Unsplash",
+    "link": "https://unsplash.com/photos/a-golden-padlock-sitting-on-top-of-a-keyboard-FnA5pAzqhMM"
+   }
   },
   {
    "sec": 13,
@@ -375,14 +385,11 @@
   },
   {
    "sec": 14,
-   "img": "img-viola",
-   "alt": "Viola Davis smiling in an off-the-shoulder emerald gown and a diamond necklace against greenery",
-   "credit": "WireImage",
-   "title": "Viola Davis exits Paramount+ thriller Ascent over creative differences",
-   "dek": "Davis was set to star as corporate fixer Catriona Vail and produce through JuVee in John Logan's series. A search for a new lead is underway; Blex Media reports the split was amicable.",
-   "source": "Blex Media",
-   "date": "Dec 5",
-   "url": "https://blexmedia.com/viola-davis-exits-paramounts-ascent-over-creative-differences/"
+   "title": "Katori Hall and Nicco Annan say goodbye as P-Valley starts its final season",
+   "dek": "The Starz drama's third and last season airs Fridays on Starz and the Starz app. Hall tells Rolling Out she ended it on her own terms and plans to return to theater.",
+   "source": "Rolling Out",
+   "date": "Dec 10",
+   "url": "https://rollingout.com/2026/12/10/katori-hall-nicco-annan-final-season-p-valley/"
   },
   {
    "sec": 15,
@@ -399,11 +406,16 @@
   },
   {
    "sec": 15,
-   "title": "Michael Jackson's original Thriller jacket sells for $13.3 million",
-   "dek": "The red leather jacket designed by Deborah Nadoolman Landis sold at Julien's Auctions in Abu Dhabi to an unnamed buyer, a record for music video clothing, TheGrio reports.",
+   "title": "Russell Wilson says his and Ciara's kids' line 3BRAND has hit $450M in sales",
+   "dek": "Wilson put the figure on a Dec. 9 podcast; TheGrio notes it is his account of sales, not profit, with no public financials. The 2021 line now spans 100-plus items, sold at Macy's and Dick's.",
    "source": "TheGrio",
-   "date": "Dec 7",
-   "url": "https://thegrio.com/2026/12/07/michael-jackson-thriller-jacket-auction/"
+   "date": "Dec 12",
+   "url": "https://thegrio.com/2026/12/12/russell-wilson-ciara-3brand-sales/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1624192647570-1131acc12ccf?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Megan Lee / Unsplash",
+    "link": "https://unsplash.com/photos/assorted-clothes-hanged-on-clothes-hanger-3BF8aytKNGY"
+   }
   },
   {
    "sec": 16,
@@ -617,11 +629,11 @@
   {
    "sec": 8,
    "state": "TX",
-   "title": "Prairie View A&M wins a second straight SWAC title in triple overtime",
-   "dek": "The Houston Defender reports the Panthers beat Alabama A&M 59-57 behind backup QB Kaeden Smith and will face South Carolina State in the Celebration Bowl in Atlanta.",
+   "title": "Texas Southern hires ex-Campbell coach Mike Minter to lead its football team",
+   "dek": "TSU regents unanimously approved a four-year deal at $325,000 a year for the former Carolina Panthers safety after a 3-8 season, the Houston Defender reports.",
    "source": "Houston Defender",
-   "date": "Dec 6",
-   "url": "https://defendernetwork.com/sports/college-sports/prairie-view-swac-champions/"
+   "date": "Dec 10",
+   "url": "https://defendernetwork.com/sports/college-sports/mike-minter-tsu-head-coach/"
   },
   {
    "sec": 17,
@@ -667,14 +679,12 @@
    }
   },
   {
-   "sec": 4,
-   "q": true,
-   "state": "GA",
-   "title": "Georgia prisons and jails leave Black and LGBTQ people with gaps in HIV care",
-   "dek": "Georgia's corrections department says it does not offer or continue PrEP, and an advocate says trans clients in metro Atlanta jails missed HIV meds, Capital B Atlanta reports.",
-   "source": "Capital B",
-   "date": "Dec 7",
-   "url": "https://atlanta.capitalbnews.org/georgia-prisons-jails-hiv-care-prevention/"
+   "sec": 8,
+   "title": "Prairie View A&M routs South Carolina State to win the Celebration Bowl",
+   "dek": "The Panthers won 51-34 in Atlanta for their first outright HBCU national title since 1964; QB Tevin Carter threw for 309 yards and two TDs and ran for two more, TheGrio reports.",
+   "source": "TheGrio",
+   "date": "Dec 12",
+   "url": "https://thegrio.com/2026/12/12/prairie-view-south-carolina-state-celebration-bowl-2026/"
   },
   {
    "sec": 2,
