@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14",
- "lead": 1,
+ "updated": "2026-12-15",
+ "lead": 2,
  "stories": [
   {
    "sec": 0,
@@ -18,58 +18,43 @@
   },
   {
    "sec": 0,
-   "state": "IL",
-   "title": "Juliana Stratton picked for Senate Democrats' new freshman leadership seat",
-   "dek": "Rolling Out reports incoming Democratic senators chose Illinois' Sen.-elect Stratton, putting three Black women in Senate Democratic leadership at once, which it calls a first.",
-   "source": "Rolling Out",
-   "date": "Dec 11",
-   "url": "https://rollingout.com/2026/12/11/3-black-women-in-senate-leadership/",
+   "state": "LA",
+   "title": "Black Democrats Pat Moore and Chauna Banks lose Louisiana House runoffs",
+   "dek": "The Dec. 12 losses followed a new map that cut the 6th District's Black voting-age population from 53% to 25%, per AP. An organizer said Black voters were energized, Capital B reports.",
+   "source": "Capital B",
+   "date": "Dec 14",
+   "url": "https://capitalbnews.org/louisiana-runoff-elections-black-voters/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1648135589381-a07e0ca19d87?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Chad Stembridge / Unsplash",
-    "link": "https://unsplash.com/photos/the-dome-of-the-u-s-capitol-building-z8hyRY0elbM"
+    "url": "https://images.unsplash.com/photo-1637506201943-504718ab435d?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Karson / Unsplash",
+    "link": "https://unsplash.com/photos/F5TumdAyWdE"
    }
   },
   {
    "sec": 1,
-   "state": "IN",
-   "title": "Gary residents ask regulators for relief after NIPSCO's August storm outages",
-   "dek": "Almost 40 people signed up to speak at a state utility commission hearing in Gary, where nearly a third of NIPSCO customers lost power for two weeks, Capital B Gary reports.",
-   "source": "Capital B",
+   "state": "OK",
+   "title": "Congress votes to make Tulsa's Black Wall Street a national monument",
+   "dek": "The Senate gave final approval Dec. 10, two days after the House. The bill awaits the president's signature and sets up an advisory panel mostly of Greenwood descendants, The Black Wall Street Times reports.",
+   "source": "The Black Wall Street Times",
    "date": "Dec 11",
-   "url": "https://gary.capitalbnews.org/gary-nipsco-storm-hearing/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1741323398831-90322fa39aa7?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Alivia Alva / Unsplash",
-    "link": "https://unsplash.com/photos/power-lines-and-transformers-on-a-utility-pole-88Chc9OJ3sg"
-   }
+   "url": "https://theblackwallsttimes.com/2026/12/11/congress-approves-black-wall-street-national-monument-in-tulsa-sends-bill-to-trump/"
   },
   {
    "sec": 1,
-   "state": "GA",
-   "title": "Fulton County eviction filings keep climbing as families crowd Atlanta court",
-   "dek": "Capital B Atlanta reports 35,219 Fulton evictions were filed by Nov. 17, per Judge Cassandra Kirk's office, and the Atlanta Volunteer Lawyers Foundation says about 99% of its clients are Black.",
-   "source": "Capital B",
-   "date": "Dec 10",
-   "url": "https://atlanta.capitalbnews.org/atlanta-eviction-court-families/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1663625318264-695d2d04f11a?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Alicia Christin Gerald / Unsplash",
-    "link": "https://unsplash.com/photos/a-room-with-boxes-and-a-window-bV7WI-AeiTA"
-   }
+   "state": "PA",
+   "title": "Naomi Whitehead, 116, is now the world's oldest living person",
+   "dek": "Guinness World Records recognized the Greenville, Pennsylvania, resident, born on a Georgia farm in 1910, a day after England's Ethel Caterham died at 117, The St. Louis American reports.",
+   "source": "The St. Louis American",
+   "date": "Dec 11",
+   "url": "https://www.stlamerican.com/news/national-news/116-year-old-naomi-whitehead-of-pennsylvania-named-worlds-oldest-living-person/"
   },
   {
    "sec": 2,
-   "title": "Uncle Nearest founders Fawn and Keith Weaver charged with fraud",
-   "dek": "Federal prosecutors in Manhattan say the whiskey brand's co-founders defrauded investors and lenders of more than $250 million; they were arrested Dec. 4, AfroTech reports. No response from the Weavers was reported.",
-   "source": "AfroTech",
-   "date": "Dec 7",
-   "url": "https://afrotech.com/uncle-nearest-founders-fawn-and-keith-weaver-arrested-for-defrauding-investors",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1574713600544-ca13b5d573d5?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Daniel Norris / Unsplash",
-    "link": "https://unsplash.com/photos/a-shelf-filled-with-lots-of-wooden-barrels-l1kZD3_dySY"
-   }
+   "title": "Uncle Nearest's Fawn Weaver released from jail as fraud case moves to New York",
+   "dek": "She left custody Dec. 7 after a hearing in North Texas. Her lawyer says she is \"absolutely not guilty\"; prosecutors allege a fraud of more than $250 million, Black Enterprise reports.",
+   "source": "Black Enterprise",
+   "date": "Dec 10",
+   "url": "https://www.blackenterprise.com/fawn-weaver-released-jail-250-million-uncle-nearest-fraud-case/"
   },
   {
    "sec": 2,
@@ -82,6 +67,19 @@
     "url": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&fit=crop&w=1200&q=80",
     "credit": "Benjamin Child / Unsplash",
     "link": "https://unsplash.com/photos/oval-brown-wooden-conference-table-and-chairs-inside-conference-room-GWe0dlVD9e0"
+   }
+  },
+  {
+   "sec": 3,
+   "title": "Coming to America joins the National Film Registry",
+   "dek": "The Library of Congress chose the 1988 Eddie Murphy comedy as one of 25 films for 2026. It is his second on the list, after Beverly Hills Cop in 2024, Atlanta Black Star reports.",
+   "source": "Atlanta Black Star",
+   "date": "Dec 12",
+   "url": "https://atlantablackstar.com/2026/12/12/eddie-murphys-coming-to-america-dared-to-show-africa-as-powerful-and-prosperous-now-its-being-preserved-for-generations-to-learn-from/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1717915604557-94283edbcc1b?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Toni Pomar / Unsplash",
+    "link": "https://unsplash.com/photos/an-empty-theater-with-red-seats-and-a-projector-screen-j5bRXs1iFy0"
    }
   },
   {
@@ -99,50 +97,35 @@
    }
   },
   {
-   "sec": 3,
-   "state": "LA",
-   "title": "New Orleans announces ONYX Fest for Essence Fest's old July 4 weekend",
-   "dek": "After Essence said it is leaving after 31 years, the city unveiled a Black culture and music festival from the Black-owned Black Promoters Collective. Lineup comes after Mardi Gras, Capital B reports.",
-   "source": "Capital B",
-   "date": "Dec 9",
-   "url": "https://capitalbnews.org/new-orleans-onyx-festival-essence-fest/",
+   "sec": 4,
+   "state": "GA",
+   "title": "Hundreds line up for New Birth's free dental and vision clinic near Atlanta",
+   "dek": "Some slept in their cars before the two-day fair in Stonecrest, run with Remote Area Medical and Eastside Dental Group. Demand was so high the line was cut off, TheGrio reports.",
+   "source": "TheGrio",
+   "date": "Dec 12",
+   "url": "https://thegrio.com/2026/12/12/new-birth-missionary-free-health-clinic-charitable-black-churches/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1618963188222-dcce6aa91a78?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Sunny Morgan / Unsplash",
-    "link": "https://unsplash.com/photos/a-building-with-a-balcony-and-a-clock-on-it-gPCJm_bCbQs"
+    "url": "https://images.unsplash.com/photo-1643660527071-52e37cf7c7ea?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Ozkan Guner / Unsplash",
+    "link": "https://unsplash.com/photos/a-dental-room-with-a-blue-chair-and-dental-equipment-AQG6C_xYEpA"
    }
   },
   {
    "sec": 4,
-   "q": true,
    "state": "GA",
-   "title": "Georgia prisons and jails leave Black and LGBTQ people with gaps in HIV care",
-   "dek": "Georgia's corrections department says it does not offer or continue PrEP, and an advocate says trans clients in metro Atlanta jails missed HIV meds, Capital B Atlanta reports.",
-   "source": "Capital B",
-   "date": "Dec 7",
-   "url": "https://atlanta.capitalbnews.org/georgia-prisons-jails-hiv-care-prevention/"
-  },
-  {
-   "sec": 4,
-   "title": "Rutgers pathology chair Dr. Valerie Fitzhugh on reading biopsy results",
-   "dek": "In a Rolling Out Q&A, Fitzhugh explains what pathologists do, how to read lab reports and seek second opinions, and the barriers Black patients face to a timely diagnosis.",
+   "title": "Emory's Dr. Antoine Trammell makes the case for early Alzheimer's checks",
+   "dek": "The lead physician at the Atlanta Memory Assessment Clinic, which serves about 38 Georgia counties, tells Rolling Out why full evaluations matter more than any single test.",
    "source": "Rolling Out",
-   "date": "Dec 12",
-   "url": "https://rollingout.com/2026/12/12/valerie-fitzhugh-pathology/"
+   "date": "Dec 13",
+   "url": "https://rollingout.com/2026/12/13/dr-antoine-r-trammell-early-alzheimers/"
   },
   {
    "sec": 5,
-   "state": "DC",
-   "title": "Shanita Brackett named director of the Smithsonian's Black history museum",
-   "dek": "Acting director since 2025 and on staff since 2016, she becomes NMAAHC's third leader Dec. 14, the Smithsonian said. The museum is under a review ordered by Trump in March 2025, Black Enterprise reports.",
-   "source": "Black Enterprise",
-   "date": "Dec 8",
-   "url": "https://www.blackenterprise.com/shanita-brackett-smithsonian-national-museum-of-african-american-history-and-culture/",
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/National_Museum_of_African_American_History_and_Culture_%2897901%29.jpg",
-    "credit": "Rhododendrites / CC BY-SA 4.0 via Wikimedia Commons",
-    "link": "https://commons.wikimedia.org/wiki/File:National_Museum_of_African_American_History_and_Culture_%2897901%29.jpg"
-   }
+   "title": "Lisa Cortés' documentary on Ebony magazine will premiere at Sundance",
+   "dek": "The Empire of Ebony traces the magazine John and Eunice Johnson launched in 1945, tensions included. The festival runs Jan. 21-31 in Boulder, Colorado, Blex Media reports.",
+   "source": "Blex Media",
+   "date": "Dec 12",
+   "url": "https://blexmedia.com/lisa-cortes-documentary-the-empire-of-ebony/"
   },
   {
    "sec": 5,
@@ -272,12 +255,12 @@
   },
   {
    "sec": 10,
-   "state": "NC",
-   "title": "NC Central drops pastor Philip Anthony Mitchell as commencement speaker",
-   "dek": "After backlash over his past remarks, with some alumni threatening to pull funding, the Durham HBCU said Dec. 2 it had listened to graduates and student leaders, Black Enterprise reports.",
-   "source": "Black Enterprise",
-   "date": "Dec 7",
-   "url": "https://www.blackenterprise.com/megachurch-pastor-commencement-speaker-backlash/"
+   "state": "MD",
+   "title": "HBCU Honors salutes Ruth E. Carter, Michael Lomax and 2 Chainz",
+   "dek": "Roy Wood Jr. hosted the fourth annual event, taped Dec. 9 at National Harbor, Maryland, with student scholarships and pitch competitions, The Washington Informer reports.",
+   "source": "The Washington Informer",
+   "date": "Dec 14",
+   "url": "https://www.washingtoninformer.com/fourth-annual-hbcu-honors/"
   },
   {
    "sec": 10,
@@ -334,16 +317,24 @@
   },
   {
    "sec": 12,
-   "title": "Jazz baritone Tyreek McDole talks his Theo Croker-produced album CHROMA",
-   "dek": "The Sarah Vaughan competition winner tells Rolling Out about his second album, out now on Artwork Records, its song choices and why he admires Kendrick Lamar.",
-   "source": "Rolling Out",
-   "date": "Dec 12",
-   "url": "https://rollingout.com/2026/12/12/tyreek-mcdole-chroma-kendrick-coltrane/",
+   "title": "The Weeknd releases GTA VI song My Only Vice and plays it at The Game Awards",
+   "dek": "The track with Justice is on the game's 30-track original score. He also joined Michael McDonald for Starting From Zero, another song from it, That Grape Juice reports.",
+   "source": "That Grape Juice",
+   "date": "Dec 13",
+   "url": "https://thatgrapejuice.net/2026/12/the-weeknd-drops-my-only-vice-performs-it-at-game-awards/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1767474365536-ef81bfa24c8a?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Jacob Hodgson / Unsplash",
-    "link": "https://unsplash.com/photos/vintage-microphone-in-a-recording-studio-Jymh4EctxLs"
+    "url": "https://images.unsplash.com/photo-1734383129264-9aa632340cd1?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Caroline Eymond Laritaz / Unsplash",
+    "link": "https://unsplash.com/photos/a-sound-mixing-console-in-a-recording-studio-1x7KZ4I7ZvM"
    }
+  },
+  {
+   "sec": 13,
+   "title": "White House panel takes up mortgage claims against Fed Governor Lisa Cook",
+   "dek": "The hearing was set for Dec. 14. Cook denies intent to defraud and has not been charged; the Supreme Court in June left a block on her firing in place, Rolling Out reports.",
+   "source": "Rolling Out",
+   "date": "Dec 14",
+   "url": "https://rollingout.com/2026/12/14/lisa-cook-hearing-trump-fed-firing/"
   },
   {
    "sec": 13,
@@ -356,19 +347,6 @@
     "url": "https://images.unsplash.com/photo-1633265486064-086b219458ec?auto=format&fit=crop&w=1200&q=80",
     "credit": "Towfiqu barbhuiya / Unsplash",
     "link": "https://unsplash.com/photos/a-golden-padlock-sitting-on-top-of-a-keyboard-FnA5pAzqhMM"
-   }
-  },
-  {
-   "sec": 13,
-   "title": "Black unemployment eases to 6.4% in November, Joint Center finds",
-   "dek": "The Joint Center's analysis of the BLS jobs report puts the Black jobless rate at 6.4%, down from 6.6%, vs. 4.0% overall. Black women fell to 6.7%; Black men rose to 6.1%.",
-   "source": "Joint Center",
-   "date": "Dec 4",
-   "url": "https://jointcenter.org/november-2026-jobs-day-analysis/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1641236709008-1b30ad669194?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Nathan Dumlao / Unsplash",
-    "link": "https://unsplash.com/photos/a-sign-that-says-help-wanted-on-a-glass-door-xRb4O75uymo"
    }
   },
   {
@@ -385,36 +363,37 @@
   },
   {
    "sec": 14,
-   "title": "Katori Hall and Nicco Annan say goodbye as P-Valley starts its final season",
-   "dek": "The Starz drama's third and last season airs Fridays on Starz and the Starz app. Hall tells Rolling Out she ended it on her own terms and plans to return to theater.",
+   "title": "Nicco Annan looks back on building Uncle Clifford as P-Valley winds down",
+   "dek": "The Detroit-raised actor tells Rolling Out about his years shaping the nonbinary club owner with Katori Hall, his 2023 NAACP Image Award and the roles he wants next.",
    "source": "Rolling Out",
-   "date": "Dec 10",
-   "url": "https://rollingout.com/2026/12/10/katori-hall-nicco-annan-final-season-p-valley/"
-  },
-  {
-   "sec": 15,
-   "title": "Michaela Angela Davis named Beauty Luminary at the Melanin Beauty Awards",
-   "dek": "The writer and image activist removed her turban on stage in a nod to her book Tenderheaded, MadameNoire reports of its own awards with HelloBeautiful, which also honored Chaka Khan and Jackie Aina.",
-   "source": "MadameNoire",
-   "date": "Dec 7",
-   "url": "https://madamenoire.com/1699189/michaela-angela-davis-beauty-luminary-award-melanin-beauty-awards-2026/",
+   "date": "Dec 14",
+   "url": "https://rollingout.com/2026/12/14/nicco-annan-p-valley-uncle-clifford/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Shamblen Studios / Unsplash",
-    "link": "https://unsplash.com/photos/pink-and-brown-makeup-brush-set-xwM61TPMlYk"
+    "url": "https://images.unsplash.com/photo-1578337834535-357ad7dccdfd?auto=format&fit=crop&w=1200&q=80",
+    "credit": "team voyas / Unsplash",
+    "link": "https://unsplash.com/photos/red-pleated-stage-curtain-bvHWrljtz8U"
    }
   },
   {
    "sec": 15,
-   "title": "Russell Wilson says his and Ciara's kids' line 3BRAND has hit $450M in sales",
-   "dek": "Wilson put the figure on a Dec. 9 podcast; TheGrio notes it is his account of sales, not profit, with no public financials. The 2021 line now spans 100-plus items, sold at Macy's and Dick's.",
+   "state": "NY",
+   "title": "Audra McDonald and Magic Johnson will co-chair the 2027 Met Gala",
+   "dek": "They join Jacob Elordi, Margot Robbie and Anna Wintour on May 3 in New York. The dress code is \"Simply Extraordinary,\" tied to a show on everyday clothes, TheGrio reports.",
    "source": "TheGrio",
-   "date": "Dec 12",
-   "url": "https://thegrio.com/2026/12/12/russell-wilson-ciara-3brand-sales/",
+   "date": "Dec 10",
+   "url": "https://thegrio.com/2026/12/10/magic-johnson-audra-mcdonald-2027-met-gala/"
+  },
+  {
+   "sec": 15,
+   "title": "How Russell Wilson built kids' label 3BRAND after Nike passed on the idea",
+   "dek": "Wilson says he won back his hand-drawn logo and partnered with children's wear maker Haddad. The $450M revenue figure is his own, from a podcast, AfroTech reports.",
+   "source": "AfroTech",
+   "date": "Dec 14",
+   "url": "https://afrotech.com/russell-wilson-ciara-childrens-apparel-brand-generated-450m-in-revenue",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1624192647570-1131acc12ccf?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Megan Lee / Unsplash",
-    "link": "https://unsplash.com/photos/assorted-clothes-hanged-on-clothes-hanger-3BF8aytKNGY"
+    "url": "https://images.unsplash.com/photo-1581112105372-894a39d04cc1?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Charlota Blunarova / Unsplash",
+    "link": "https://unsplash.com/photos/blue-red-and-yellow-clothes-hanged-on-black-metal-rack-wWiLeqND1Ag"
    }
   },
   {
@@ -456,16 +435,16 @@
   },
   {
    "sec": 17,
-   "state": "CA",
-   "title": "Roscoe's House of Chicken 'N Waffles closes all six locations after 51 years",
-   "dek": "The Southern California soul food chain closed Dec. 5 without giving a reason; court records show a Chapter 7 bankruptcy filing, Black Enterprise reports, citing Quartz and The New York Times.",
-   "source": "Black Enterprise",
-   "date": "Dec 8",
-   "url": "https://www.blackenterprise.com/roscoes-chicken-n-waffles-halts-operations-after-5-decades-in-the-business/",
+   "state": "NY",
+   "title": "Brandon Hurst grew two Brooklyn Chick-fil-As into a business and a foundation",
+   "dek": "The East Atlanta native employs nearly 200 people, offers housing and mental health support, and pledges half the franchise fee for ex-staff who become owners, AfroTech reports.",
+   "source": "AfroTech",
+   "date": "Dec 11",
+   "url": "https://afrotech.com/brooklyn-chick-fil-a-owner-operator-brandon-j-hurst-is-building-a-legacy",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1513435268174-838c8948bdfc?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Little John / Unsplash",
-    "link": "https://unsplash.com/photos/waffles-on-plate-near-fried-chickens-and-drinks-sUlMcUsuOBk"
+    "url": "https://images.unsplash.com/photo-1702677780313-079f79a6bed8?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Michael Moloney / Unsplash",
+    "link": "https://unsplash.com/photos/a-row-of-buildings-with-trees-in-front-of-them-XUZ0DUrDXkc"
    }
   },
   {
@@ -484,15 +463,15 @@
   {
    "sec": 18,
    "state": "NY",
-   "title": "Grolier Club opens its first show devoted to Black literature",
-   "dek": "Black Brilliance: An American Chronicle shows about 100 works from journalist Alvin A. Patrick Jr.'s library, from Wheatley to Morrison. It's free in New York through Feb. 20, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Dec 8",
-   "url": "https://thegrio.com/2026/12/08/black-brilliance-exhibition-grolier-club-black-writers/",
+   "title": "Talib Kweli's daughter brings Brooklyn's Nkiru Bookstore back online",
+   "dek": "Diani Eshe Greene, 27, leads the relaunch of the Black bookstore founded in 1976 by Leothy Miller Owens. Its Fort Greene shop closed in 2002, Black Enterprise reports.",
+   "source": "Black Enterprise",
+   "date": "Dec 10",
+   "url": "https://www.blackenterprise.com/talib-kweli-daughter-brooklyn-nkiru-bookstore/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1473755504818-b72b6dfdc226?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Roman Kraft / Unsplash",
-    "link": "https://unsplash.com/photos/vintage-books-collection-X1exjxxBho4"
+    "url": "https://images.unsplash.com/photo-1648999528869-5292670c6681?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Katelyn Warner / Unsplash",
+    "link": "https://unsplash.com/photos/a-book-shelf-filled-with-lots-of-books-ZDywUJ1_Zt0"
    }
   },
   {
@@ -575,11 +554,11 @@
   {
    "sec": 0,
    "state": "MD",
-   "title": "Aisha Braveboy sworn in for her first full term as Prince George's executive",
-   "dek": "Braveboy, who first won a June 2025 special election, took the oath Dec. 7 with all 11 County Council members at the county's 15th joint inauguration, The Washington Informer reports.",
+   "title": "Prince George's County swears in a new court clerk and register of wills",
+   "dek": "Qiana Johnson-Finley, former head of the nonprofit Life After Release, is court clerk; Jocelyn Route is described as the first Afro-Latina register of wills there, The Washington Informer reports.",
    "source": "The Washington Informer",
-   "date": "Dec 8",
-   "url": "https://www.washingtoninformer.com/joint-inauguration-prince-georges-county/"
+   "date": "Dec 14",
+   "url": "https://www.washingtoninformer.com/qiana-johnson-finley-swearing-in/"
   },
   {
    "sec": 10,
@@ -591,49 +570,49 @@
    "url": "https://www.phillytrib.com/news/local_news/speaking-to-council-mayor-parker-uses-history-lesson-in-search-of-48-million-for-philly/article_3dbf7e0b-7e2a-4092-a196-3590a1541e31.html"
   },
   {
-   "sec": 2,
+   "sec": 10,
    "state": "AL",
-   "title": "Birmingham resource center helps Black owners open a clinic and an ice cream shop",
-   "dek": "Marking 30 years, the Birmingham Business Resource Center backed loans for a Fairfield physical therapy clinic and Dream Flavors, which the Times calls downtown's first Black-owned ice cream shop.",
+   "title": "Miles College names a campus street for Judge U.W. Clemon",
+   "dek": "The Fairfield HBCU dedicated U.W. Clemon Way to its alumnus for his work in law and public service; he then spoke with students and staff, The Birmingham Times reports.",
    "source": "The Birmingham Times",
-   "date": "Dec 10",
-   "url": "https://www.birminghamtimes.com/2026/12/small-business-big-dreams-entrepreneurs-find-guidance-opportunity-through-birmingham-business-resource-center/"
+   "date": "Dec 13",
+   "url": "https://www.birminghamtimes.com/2026/12/miles-college-honors-judge-u-w-clemon-with-dedication-of-u-w-clemon-way/"
   },
   {
-   "sec": 6,
+   "sec": 5,
    "state": "TN",
-   "title": "Memphis drafts tiered zoning rules for power-hungry data centers",
-   "dek": "A city panel plans four tiers by power use, with special-use permits for the two largest. Neighborhoods within 5 miles of Colossus I get $3.26M in 2026 benefit funds, the Tri-State Defender reports.",
+   "title": "Memphis plans a monument where nearly 4,000 enslaved people were sold",
+   "dek": "Nick Cave, Nekisha Durrett and Alison Saar are finalists for the downtown site tied to Nathan Bedford Forrest's slave trading. Public and committee votes will follow, the Tri-State Defender reports.",
    "source": "Tri-State Defender",
-   "date": "Dec 10",
-   "url": "https://tri-statedefender.com/memphis-looks-to-rewrite-zoning-rules-for-power-hungry-data-centers/12/10/"
+   "date": "Dec 11",
+   "url": "https://tri-statedefender.com/planned-monument-reckons-with-treacherous-history-of-a-slave-market-in-downtown-memphis/12/11/"
   },
   {
-   "sec": 4,
-   "state": "MO",
-   "title": "St. Louis County health director Kanika Cunningham resigns",
-   "dek": "In a letter to County Executive Sam Page, effective Jan. 3, she said politics had trumped residents' health, citing the council's closure of three county clinics, The St. Louis American reports.",
-   "source": "The St. Louis American",
-   "date": "Dec 7",
-   "url": "https://www.stlamerican.com/news/local-news/cunningham-resigns-as-county-health-director/"
+   "sec": 17,
+   "state": "IL",
+   "title": "FoodLab Chicago will take its free food-business training citywide",
+   "dek": "The Greater Chatham Initiative program began on the South Side and coaches restaurant owners, bakers and caterers. New programming is set for spring 2027, the Chicago Defender reports.",
+   "source": "Chicago Defender",
+   "date": "Dec 12",
+   "url": "https://chicagodefender.com/foodlab-chicago-to-expand-citywide-opening-doors-for-more-local-food-entrepreneurs/"
   },
   {
-   "sec": 0,
-   "state": "IN",
-   "title": "Jacquese White picked for Gary's 6th District council seat",
-   "dek": "The library board president won a 4-1 caucus vote and serves through 2027. She wants more college options for Gary students and to clear blighted schools in Glen Park, Capital B Gary reports.",
-   "source": "Capital B",
-   "date": "Dec 7",
-   "url": "https://gary.capitalbnews.org/gary-common-council-jacquese-white/"
+   "sec": 10,
+   "state": "MI",
+   "title": "Detroit school board approves $151.5M to cool 16 more schools",
+   "dek": "The vote follows months of complaints about hot classrooms. Planning starts in early 2027 and work should finish by 2031; other schools still need funding, the Michigan Chronicle reports.",
+   "source": "Michigan Chronicle",
+   "date": "Dec 11",
+   "url": "https://michiganchronicle.com/detroit-schools-approve-151-5m-hvac-investment-after-months-of-parent-community-complaints/"
   },
   {
-   "sec": 8,
+   "sec": 10,
    "state": "TX",
-   "title": "Texas Southern hires ex-Campbell coach Mike Minter to lead its football team",
-   "dek": "TSU regents unanimously approved a four-year deal at $325,000 a year for the former Carolina Panthers safety after a 3-8 season, the Houston Defender reports.",
+   "title": "Houston ISD chief Mike Miles resigns with an $821,428 payout",
+   "dek": "The appointed board named Chief of Schools Kasey Bailey interim leader. Elected trustees objected to the severance, and the state takeover continues, the Houston Defender reports.",
    "source": "Houston Defender",
    "date": "Dec 10",
-   "url": "https://defendernetwork.com/sports/college-sports/mike-minter-tsu-head-coach/"
+   "url": "https://defendernetwork.com/news/education/mike-miles-resigns-hisd/"
   },
   {
    "sec": 17,
@@ -645,13 +624,13 @@
    "url": "https://theblackwallsttimes.com/2026/12/10/sisserous-caribbean-restaurant-reopens-after-tulsa-community-rallies-to-save-it/"
   },
   {
-   "sec": 1,
+   "sec": 0,
    "state": "CA",
-   "title": "100 Black Women's Oakland Bay Area chapter hits a record 60 members",
-   "dek": "Chapter president Shari Wooldridge says it offers up to 25 scholarships a year and runs a mentoring program for girls 12 to 17, though some sponsors pulled back amid the DEI fight, the Sentinel reports.",
+   "title": "Karen Bass hands Los Angeles to new Mayor Nithya Raman",
+   "dek": "Raman, the city's first Asian American mayor, was sworn in Dec. 13 with Bass present. The Sentinel reviews Bass' record on homelessness and housing and asks what comes next for South LA.",
    "source": "Los Angeles Sentinel",
-   "date": "Dec 10",
-   "url": "https://lasentinel.net/100-black-women-coalition-turns-advocacy-into-opportunity.html"
+   "date": "Dec 13",
+   "url": "https://lasentinel.net/nithya-raman-makes-history-as-karen-bass-graciously-passes-the-torch.html"
   },
   {
    "sec": 0,
@@ -664,6 +643,15 @@
   }
  ],
  "weekly": [
+  {
+   "sec": 1,
+   "state": "OK",
+   "title": "Congress votes to make Tulsa's Black Wall Street a national monument",
+   "dek": "The Senate gave final approval Dec. 10, two days after the House. The bill awaits the president's signature and sets up an advisory panel mostly of Greenwood descendants, The Black Wall Street Times reports.",
+   "source": "The Black Wall Street Times",
+   "date": "Dec 11",
+   "url": "https://theblackwallsttimes.com/2026/12/11/congress-approves-black-wall-street-national-monument-in-tulsa-sends-bill-to-trump/"
+  },
   {
    "sec": 0,
    "state": "IL",
@@ -685,19 +673,6 @@
    "source": "TheGrio",
    "date": "Dec 12",
    "url": "https://thegrio.com/2026/12/12/prairie-view-south-carolina-state-celebration-bowl-2026/"
-  },
-  {
-   "sec": 2,
-   "title": "Uncle Nearest founders Fawn and Keith Weaver charged with fraud",
-   "dek": "Federal prosecutors in Manhattan say the whiskey brand's co-founders defrauded investors and lenders of more than $250 million; they were arrested Dec. 4, AfroTech reports. No response from the Weavers was reported.",
-   "source": "AfroTech",
-   "date": "Dec 7",
-   "url": "https://afrotech.com/uncle-nearest-founders-fawn-and-keith-weaver-arrested-for-defrauding-investors",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1574713600544-ca13b5d573d5?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Daniel Norris / Unsplash",
-    "link": "https://unsplash.com/photos/a-shelf-filled-with-lots-of-wooden-barrels-l1kZD3_dySY"
-   }
   },
   {
    "sec": 3,
@@ -764,17 +739,13 @@
    }
   },
   {
-   "sec": 13,
-   "title": "Black family wealth fell 25% as U.S. wealth rose, Fed survey shows",
-   "dek": "Median Black family net worth dropped from $49,100 to $36,800 between 2022 and 2025, the only group to fall, per the Federal Reserve survey, The Community Voice reports.",
-   "source": "The Community Voice",
-   "date": "Nov 14",
-   "url": "https://www.communityvoiceks.com/2026/11/14/black-family-wealth-decline-2025/",
-   "photo": {
-    "url": "https://images.pexels.com/photos/210705/pexels-photo-210705.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "credit": "Pixabay / Pexels",
-    "link": "https://www.pexels.com/photo/banknotes-and-coins-beside-gray-safety-box-210705/"
-   }
+   "sec": 1,
+   "state": "OK",
+   "title": "Congress votes to make Tulsa's Black Wall Street a national monument",
+   "dek": "The Senate gave final approval Dec. 10, two days after the House. The bill awaits the president's signature and sets up an advisory panel mostly of Greenwood descendants, The Black Wall Street Times reports.",
+   "source": "The Black Wall Street Times",
+   "date": "Dec 11",
+   "url": "https://theblackwallsttimes.com/2026/12/11/congress-approves-black-wall-street-national-monument-in-tulsa-sends-bill-to-trump/"
   }
  ]
 }
