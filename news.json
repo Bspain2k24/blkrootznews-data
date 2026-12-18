@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17",
- "lead": 1,
+ "updated": "2026-12-18",
+ "lead": 21,
  "stories": [
   {
    "sec": 0,
@@ -106,7 +106,12 @@
    "dek": "In a Word In Black survey of close to 1,000 people, 41% of Black respondents who use AI had sought such advice. Panelists said the benefits are unproven and the tools can miss risk.",
    "source": "Word In Black",
    "date": "Dec 16",
-   "url": "https://wordinblack.com/2026/12/ai-and-black-mental-health-helping-or-hurting/"
+   "url": "https://wordinblack.com/2026/12/ai-and-black-mental-health-helping-or-hurting/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1739269552505-9263189ce9eb?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Ninthgrid / Unsplash",
+    "link": "https://unsplash.com/photos/a-woman-sitting-on-a-couch-looking-at-her-cell-phone-TRkyQgyb4c0"
+   }
   },
   {
    "sec": 5,
@@ -115,7 +120,12 @@
    "dek": "The Tony nominee joins the musical at the Broadway Theatre on Feb. 1. He succeeds Corbin Bleu, whose last performance moved up to Jan. 3.",
    "source": "Blex Media",
    "date": "Dec 16",
-   "url": "https://blexmedia.com/tony-nominee-ephraim-sykes-joins-the-great-gatsby-on-broadway/"
+   "url": "https://blexmedia.com/tony-nominee-ephraim-sykes-joins-the-great-gatsby-on-broadway/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1578337834535-357ad7dccdfd?auto=format&fit=crop&w=1200&q=80",
+    "credit": "team voyas / Unsplash",
+    "link": "https://unsplash.com/photos/red-pleated-stage-curtain-bvHWrljtz8U"
+   }
   },
   {
    "sec": 5,
@@ -158,7 +168,12 @@
    "dek": "Prime Minister Andrew Holness says the privately funded project would create thousands of jobs. It still needs Cabinet review and regulatory approval, AfroTech reports from the Tech Beach Retreat.",
    "source": "AfroTech",
    "date": "Dec 15",
-   "url": "https://afrotech.com/jamaica-was-declared-a-stem-island"
+   "url": "https://afrotech.com/jamaica-was-declared-a-stem-island",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1530225029356-e301a685e6b1?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Lakeisha Bennett / Unsplash",
+    "link": "https://unsplash.com/photos/photo-of-beach-during-daytime-WAP2_qkTe18"
+   }
   },
   {
    "sec": 7,
@@ -179,19 +194,24 @@
    "dek": "Saudi Arabia's Public Investment Fund says EA chief Andrew Wilson will lead Savvy Entertainment, pending regulators. Aftermath reports that EA workers fear for the company's future.",
    "source": "Aftermath",
    "date": "Dec 16",
-   "url": "https://aftermath.site/electronic-arts-savvy-pif/"
+   "url": "https://aftermath.site/electronic-arts-savvy-pif/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Alexey Savchenko / Unsplash",
+    "link": "https://unsplash.com/photos/game-controller-on-wooden-surface-k4Akpt5-Sfk"
+   }
   },
   {
    "sec": 8,
-   "title": "A'ja Wilson wants the next WNBA commissioner to put players first",
-   "dek": "Cathy Engelbert retires at the end of 2026. NBA commissioner Adam Silver expects to name a successor early in 2027; the players' union will meet finalists and give feedback.",
-   "source": "Roundtable Sports via Yahoo Sports",
-   "date": "Dec 16",
-   "url": "https://sports.yahoo.com/wnba/articles/ja-wilson-says-wnba-needs-174918538.html",
+   "title": "Unrivaled is giving Black women coaches the head jobs the WNBA hasn't",
+   "dek": "Andscape reports five Black women coach in the 3-on-3 league this season, while none of the WNBA's 15 head coaches is a Black woman. Sources say some WNBA teams blocked assistants from Unrivaled jobs.",
+   "source": "Andscape",
+   "date": "Dec 17",
+   "url": "https://andscape.com/features/unrivaled-womens-basketball-coaches-nola-henry-wnba-black-women/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1600534220378-df36338afc40?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Sayan Ghosh / Unsplash",
-    "link": "https://unsplash.com/photos/basketball-court-with-green-surface-DT6tSBz1Hi4"
+    "url": "https://images.unsplash.com/photo-1559369064-c4d65141e408?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Patrick Schöpflin / Unsplash",
+    "link": "https://unsplash.com/photos/basketball-court-hEQpoeUuJXA"
    }
   },
   {
@@ -224,7 +244,12 @@
    "dek": "Chelsea Gordon says many mothers don't qualify for government aid, and WIC doesn't cover diapers. Rapper Loe Shimmy hosted a Dec. 13 benefit dinner for the nonprofit at The Gathering Spot.",
    "source": "Rolling Out",
    "date": "Dec 15",
-   "url": "https://rollingout.com/2026/12/15/chelsea-gordon-bridges-the-gap-mothers/"
+   "url": "https://rollingout.com/2026/12/15/chelsea-gordon-bridges-the-gap-mothers/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1695998575453-f155392a95ba?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Šárka Hyková / Unsplash",
+    "link": "https://unsplash.com/photos/a-stack-of-diapers-sitting-on-top-of-a-lush-green-field-TgVsbTe_-Bk"
+   }
   },
   {
    "sec": 10,
@@ -241,11 +266,11 @@
   },
   {
    "sec": 10,
-   "title": "Over half of Black professors in a pilot study have considered leaving academia",
-   "dek": "Columbia-led researchers surveyed 250 people and call the results preliminary. Some 41% reported frequent trouble sleeping, and 92% said they mentor Black students or junior faculty.",
-   "source": "Black Enterprise",
-   "date": "Dec 14",
-   "url": "https://www.blackenterprise.com/black-professors-face-workplace-health-challenges-new-study-finds/"
+   "title": "Lawsuits seek billions owed to Black land-grant colleges",
+   "dek": "Suits say Maryland underfunded UMES by $6 billion and Missouri shorted Lincoln University by $361 million. A 2023 federal review found 16 states owed 1890 schools over $12 billion, Capital B reports.",
+   "source": "Capital B",
+   "date": "Dec 16",
+   "url": "https://capitalbnews.org/1890-initiative-hbcu-land-grant-lawsuits/"
   },
   {
    "sec": 11,
@@ -288,12 +313,16 @@
   },
   {
    "sec": 12,
-   "state": "NY",
-   "title": "Shirley Caesar honored as A Night of Inspiration fills Carnegie Hall",
-   "dek": "The sixth edition of Ray Chew and Vivian Scott Chew's concert, held Dec. 5, also honored Donald Lawrence and featured Tramaine Hawkins, Regina Belle and Jonathan McReynolds.",
-   "source": "MadameNoire",
-   "date": "Dec 16",
-   "url": "https://madamenoire.com/1700494/a-night-of-inspiration-carnegie-hall-recap/"
+   "title": "Usher's New Look and Big Sean's foundation put $5M into music jobs for youth",
+   "dek": "Paid internships, training and entry-level jobs in music and live events start in Atlanta, Detroit and Los Angeles for ages 14 to 24, Rolling Out reports. Applications have not opened yet.",
+   "source": "Rolling Out",
+   "date": "Dec 17",
+   "url": "https://rollingout.com/2026/12/17/usher-big-sean-5m-youth-who-qualifies/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1734383129264-9aa632340cd1?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Caroline Eymond Laritaz / Unsplash",
+    "link": "https://unsplash.com/photos/a-sound-mixing-console-in-a-recording-studio-1x7KZ4I7ZvM"
+   }
   },
   {
    "sec": 13,
@@ -335,7 +364,12 @@
    "dek": "Hulu will open season three with three episodes. Creator Dan Fogelman calls it his most ambitious yet; Elijah Wood joins the cast as an astronaut.",
    "source": "Blex Media",
    "date": "Dec 16",
-   "url": "https://blexmedia.com/paradise-final-season-gets-april-26-premiere-date-as-hulu-releases-first-look-photos/"
+   "url": "https://blexmedia.com/paradise-final-season-gets-april-26-premiere-date-as-hulu-releases-first-look-photos/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1586081467622-7acbbc73da3f?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Piotr Cichosz / Unsplash",
+    "link": "https://unsplash.com/photos/black-remote-control-on-brown-wooden-table-hiGHXVAgpUo"
+   }
   },
   {
    "sec": 15,
@@ -344,7 +378,12 @@
    "dek": "At a Fashion Institute of Technology talk, the stylist said the brand's CEO finally agreed after a text. The archival pieces come from Lee Alexander McQueen's Plato's Atlantis show.",
    "source": "AfroTech",
    "date": "Dec 16",
-   "url": "https://afrotech.com/law-roach-anatomy-press-tour-zendaya-dune"
+   "url": "https://afrotech.com/law-roach-anatomy-press-tour-zendaya-dune",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1756027843099-9aa45b538762?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Valentino Mazzariello / Unsplash",
+    "link": "https://unsplash.com/photos/clothing-rack-with-various-shirts-and-dresses-on-display-LxgOZ6n5-4g"
+   }
   },
   {
    "sec": 15,
@@ -406,16 +445,16 @@
   },
   {
    "sec": 18,
-   "state": "VA",
-   "title": "Virginia middle school pulls John Lewis's March: Book Two after a complaint",
-   "dek": "Hanover County officials say the graphic novel is out of circulation while a committee reviews it. Board policy says challenged books may stay in use during a review.",
-   "source": "What I'm Reading",
-   "date": "Dec 14",
-   "url": "https://www.whatimreading.net/p/john-lewis-graphic-novel-removed-hanover-county-virginia",
+   "state": "GA",
+   "title": "Kennedy Ryan returns to Skyland with a fourth novel in November 2027",
+   "dek": "The untitled book continues her Atlanta-set romance series about Black women, once thought to end with Can't Get Enough. TheGrio says TV work pushed it back from August.",
+   "source": "TheGrio",
+   "date": "Dec 17",
+   "url": "https://thegrio.com/2026/12/17/kennedy-ryan-skyland-new-book-2027/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1694180847438-261238ab1710?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Wojciech Pacześ / Unsplash",
-    "link": "https://unsplash.com/photos/a-book-shelf-filled-with-lots-of-books-RBxh2DjoQWY"
+    "url": "https://images.unsplash.com/photo-1686161238569-f32e92b6c363?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Kelsy Gagnebin / Unsplash",
+    "link": "https://unsplash.com/photos/a-stack-of-books-sitting-on-top-of-a-table-jcD8lXN27Xs"
    }
   },
   {
@@ -433,19 +472,14 @@
    }
   },
   {
-   "sec": 5,
+   "sec": 14,
    "q": true,
-   "state": "CA",
-   "title": "Oakland library shows Lenn Keller's photographs of queer Black life",
-   "dek": "Keller, a Black lesbian photographer, founded the Bay Area Lesbian Archives in 2014 and died in 2020. The Elmhurst branch exhibit runs through February.",
-   "source": "KALW",
-   "date": "Dec 16",
-   "url": "https://www.kalw.org/bay-area-news/2026-12-16/lenn-keller-photo-exhibition",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1483006117034-88fb35988047?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Ethan Robertson / Unsplash",
-    "link": "https://unsplash.com/photos/black-and-gray-folding-camera-nwfuaYecNUs"
-   }
+   "state": "NY",
+   "title": "Black queer web series NATIVES adds an Insecure producer",
+   "dek": "Jim Kleverweis joins Ronald Hinton's YouTube series about LGBTQ+ New Yorkers raised in public housing as an executive producer. Episodes 1 and 2 are out; the team is raising funds for 3 and 4, GAYE Magazine reports.",
+   "source": "GAYE Magazine",
+   "date": "Dec 17",
+   "url": "https://www.gayemagazine.com/black-queer-web-series-natives-adds-hbos-insecure-producer-jim-kleverweis/"
   },
   {
    "sec": 1,
@@ -633,18 +667,12 @@
    "url": "https://thegrio.com/2026/12/12/prairie-view-south-carolina-state-celebration-bowl-2026/"
   },
   {
-   "sec": 3,
-   "state": "GA",
-   "title": "Essence Fest is moving to Atlanta in 2027 after 30-plus years in New Orleans",
-   "dek": "Mayor Andre Dickens announced a multiyear deal; the 2027 festival runs July 1-4. Sundial pledged 35% of vendor and production spending to local small and minority-owned businesses, Capital B Atlanta reports.",
+   "sec": 10,
+   "title": "Lawsuits seek billions owed to Black land-grant colleges",
+   "dek": "Suits say Maryland underfunded UMES by $6 billion and Missouri shorted Lincoln University by $361 million. A 2023 federal review found 16 states owed 1890 schools over $12 billion, Capital B reports.",
    "source": "Capital B",
-   "date": "Dec 10",
-   "url": "https://capitalbnews.org/essence-festival-atlanta-2027/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1611106014123-092d7642f560?auto=format&fit=crop&w=1200&q=80",
-    "credit": "ibuki Tsubo / Unsplash",
-    "link": "https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-XV81dRUMzpo"
-   }
+   "date": "Dec 16",
+   "url": "https://capitalbnews.org/1890-initiative-hbcu-land-grant-lawsuits/"
   }
  ],
  "monthly": [
