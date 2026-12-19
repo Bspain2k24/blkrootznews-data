@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18",
- "lead": 21,
+ "updated": "2026-12-19",
+ "lead": 1,
  "stories": [
   {
    "sec": 0,
@@ -18,11 +18,17 @@
   },
   {
    "sec": 0,
-   "title": "NAACP sues for records on plan to drop race questions from the 2030 Census",
-   "dek": "The suit says the Commerce Department and Census Bureau denied its October records requests. The proposed rules, it argues, would be a major shift in how House seats are divided.",
-   "source": "TheGrio",
-   "date": "Dec 16",
-   "url": "https://thegrio.com/2026/12/16/naacp-trump-administration-2030-census-lawsuit/"
+   "state": "AL",
+   "title": "Supreme Court vacates ruling that Alabama's map discriminated against Black voters",
+   "dek": "The brief, unsigned order wipes out a finding that the 2023 map, which cut one of two Black-majority districts, was intentionally discriminatory. Justice Ketanji Brown Jackson dissented, Rolling Out reports.",
+   "source": "Rolling Out",
+   "date": "Dec 18",
+   "url": "https://rollingout.com/2026/12/18/supreme-court-alabama-map/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1466780446965-2072a3de8a43?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Elliott Stallion / Unsplash",
+    "link": "https://unsplash.com/photos/polling-station-poster-on-clear-glass-door-1UY8UuUkids"
+   }
   },
   {
    "sec": 1,
@@ -116,15 +122,15 @@
   {
    "sec": 5,
    "state": "NY",
-   "title": "Ephraim Sykes will play Nick Carraway in The Great Gatsby on Broadway",
-   "dek": "The Tony nominee joins the musical at the Broadway Theatre on Feb. 1. He succeeds Corbin Bleu, whose last performance moved up to Jan. 3.",
-   "source": "Blex Media",
-   "date": "Dec 16",
-   "url": "https://blexmedia.com/tony-nominee-ephraim-sykes-joins-the-great-gatsby-on-broadway/",
+   "title": "Harlem's Apollo Theater reopens after an $80 million renovation",
+   "dek": "A community celebration marks the return, with performers back on the main stage in spring 2027. Upgrades include new seats, a cafe, better sound and LED signs that recreate the old neon, TheGrio reports.",
+   "source": "TheGrio",
+   "date": "Dec 18",
+   "url": "https://thegrio.com/2026/12/18/apollo-theater-80-million-renovations/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1578337834535-357ad7dccdfd?auto=format&fit=crop&w=1200&q=80",
-    "credit": "team voyas / Unsplash",
-    "link": "https://unsplash.com/photos/red-pleated-stage-curtain-bvHWrljtz8U"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Apollo_Theater%2C_Harlem_%28November_2006%29.jpg",
+    "credit": "Witchblue / CC BY 3.0 via Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Apollo_Theater,_Harlem_(November_2006).jpg"
    }
   },
   {
@@ -151,11 +157,12 @@
   },
   {
    "sec": 6,
-   "title": "NAACP and Kapor Foundation publish a civil rights guide to AI policy",
-   "dek": "The free 37-page guide sets out eight priorities. They include banning facial recognition, pausing data center construction until communities are protected, and funding AI education.",
-   "source": "HYFIN",
-   "date": "Dec 11",
-   "url": "https://hyfin.org/culture/naacp-kapor-foundation-ai-policy-guide-black-communities",
+   "state": "TN",
+   "title": "Satellite data shows pollution from xAI's Memphis data center, MIT team says",
+   "dek": "Researchers using NASA's TEMPO satellite estimate about 1,900 pounds of nitrogen oxides an hour near Black South Memphis neighborhoods, nearly 19 times the permit rate, Word In Black reports.",
+   "source": "Word In Black",
+   "date": "Dec 17",
+   "url": "https://wordinblack.com/2026/12/pollution-from-elon-musks-data-center-can-be-seen-from-space/",
    "photo": {
     "url": "https://images.unsplash.com/photo-1775519520461-6b6e068d9250?auto=format&fit=crop&w=1200&q=80",
     "credit": "Eric Stoynov / Unsplash",
@@ -360,15 +367,15 @@
   },
   {
    "sec": 14,
-   "title": "Sterling K. Brown's Paradise returns April 26 for its final season",
-   "dek": "Hulu will open season three with three episodes. Creator Dan Fogelman calls it his most ambitious yet; Elijah Wood joins the cast as an astronaut.",
+   "title": "Eddie Murphy lands his first series lead in Peacock drama The Chairman",
+   "dek": "Peacock ordered the series, Murphy's first regular TV role since SNL. Guy Ritchie directs; plot details and a premiere date have not been announced, Blex Media reports.",
    "source": "Blex Media",
-   "date": "Dec 16",
-   "url": "https://blexmedia.com/paradise-final-season-gets-april-26-premiere-date-as-hulu-releases-first-look-photos/",
+   "date": "Dec 18",
+   "url": "https://blexmedia.com/eddie-murphys-drama-the-chairman-lands-series-order-at-peacock/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1586081467622-7acbbc73da3f?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Piotr Cichosz / Unsplash",
-    "link": "https://unsplash.com/photos/black-remote-control-on-brown-wooden-table-hiGHXVAgpUo"
+    "url": "https://images.unsplash.com/photo-1775733861979-a62ccc4d8f9c?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Jose P. Ortiz / Unsplash",
+    "link": "https://unsplash.com/photos/professional-cinema-camera-rig-on-a-tripod-tzhZ_Py70xA"
    }
   },
   {
@@ -391,7 +398,12 @@
    "dek": "The streamer says he did not want to tie his passion to someone else's brand. The line, named with a nod to soccer, opens with a laceless slip-in shoe and a slide.",
    "source": "AfroTech",
    "date": "Dec 11",
-   "url": "https://afrotech.com/why-ishowspeed-launches-shoe-brand-without-partners-heres-why"
+   "url": "https://afrotech.com/why-ishowspeed-launches-shoe-brand-without-partners-heres-why",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1634671494478-18ae96453241?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Kimia Zarifi / Unsplash",
+    "link": "https://unsplash.com/photos/a-pair-of-white-shoes-sitting-on-top-of-a-wooden-stool-1NXsoyQaP5M"
+   }
   },
   {
    "sec": 16,
@@ -482,17 +494,18 @@
    "url": "https://www.gayemagazine.com/black-queer-web-series-natives-adds-hbos-insecure-producer-jim-kleverweis/"
   },
   {
-   "sec": 1,
+   "sec": 14,
    "q": true,
-   "img": "img-asia-williams",
-   "alt": "Asia Williams smiling in a selfie, wearing a denim jacket with a shearling collar",
-   "credit": "Trans Remembrance Project",
-   "state": "MD",
-   "title": "Man charged in the Baltimore killing of Asia Williams turns himself in",
-   "dek": "Police say Dashawn Taylor, 24, surrendered Dec. 1 and faces first-degree murder charges in the shooting of Williams, who was honored on Trans Day of Remembrance, Blaque/OUT reports.",
-   "source": "Blaque/OUT",
-   "date": "Dec 4",
-   "url": "https://www.blaqueout.com/blaqueoutonline/asiawilliams-update"
+   "title": "Drag Race star Monét X Change joins NBC's The Voice: Celebrity",
+   "dek": "The opera-trained performer is among 18 celebrities in the first season, which premieres Feb. 1 at 8 p.m. ET on NBC and streams next day on Peacock, GAYE Magazine reports.",
+   "source": "GAYE Magazine",
+   "date": "Dec 17",
+   "url": "https://www.gayemagazine.com/from-drag-race-to-the-voice-monet-x-change-joins-celebrity-cast/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Jonathan Velasquez / Unsplash",
+    "link": "https://unsplash.com/photos/macro-photography-of-silver-and-black-studio-microphone-condenser-c1ZN57GfDB0"
+   }
   },
   {
    "sec": 0,
@@ -529,17 +542,17 @@
    }
   },
   {
-   "sec": 1,
+   "sec": 12,
    "q": true,
-   "title": "NBJC gives $38,000 in grants to groups serving Black LGBTQ+ youth",
-   "dek": "The National Black Justice Collective says 38 organizations, 14 of them new, will each get $1,000 for work such as housing, mental health care, education and creative programs.",
-   "source": "NBJC",
-   "date": "Dec 8",
-   "url": "https://nbjc.org/national-black-justice-collective-awards-38000-in-2026-benevolence-grants-supporting-black-lgbtq-sgl-youth-nationwide/",
+   "title": "Soulidified's Malik Heard, openly gay, is reshaping the boy band",
+   "dek": "The R&B group formed on Netflix's Building the Band. In its \"Repeat\" video, out Dec. 4, Heard dances with a male love interest, GAYE Magazine reports.",
+   "source": "GAYE Magazine",
+   "date": "Dec 18",
+   "url": "https://www.gayemagazine.com/malik-heard-of-soulidified-is-rewriting-the-boy-band-playbook/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1755467228012-27d1c5037c64?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Valentin / Unsplash",
-    "link": "https://unsplash.com/photos/rainbow-flag-waves-with-a-building-behind-it-i3IsNU08MyY"
+    "url": "https://images.unsplash.com/photo-1764669930307-4ba89f8469af?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Soundsitive Studio / Unsplash",
+    "link": "https://unsplash.com/photos/recording-studio-with-keyboard-microphone-and-guitar-sBQzees_IcQ"
    }
   }
  ],
@@ -574,11 +587,11 @@
   {
    "sec": 5,
    "state": "TN",
-   "title": "Memphis plans a monument where nearly 4,000 enslaved people were sold",
-   "dek": "Nick Cave, Nekisha Durrett and Alison Saar are finalists for the downtown site tied to Nathan Bedford Forrest's slave trading. Public and committee votes will follow, the Tri-State Defender reports.",
+   "title": "Civil rights museum's free King Day revisits the Poor People's Campaign",
+   "dek": "The Memphis museum hosts a day of service Jan. 18 with youth programs, food and blood drives, and a new exhibit marking the campaign's 60th anniversary, the Tri-State Defender reports.",
    "source": "Tri-State Defender",
-   "date": "Dec 11",
-   "url": "https://tri-statedefender.com/planned-monument-reckons-with-treacherous-history-of-a-slave-market-in-downtown-memphis/12/11/"
+   "date": "Dec 17",
+   "url": "https://tri-statedefender.com/national-civil-rights-museums-king-day-2027-revisits-poor-peoples-campaign/12/17/"
   },
   {
    "sec": 13,
@@ -637,34 +650,45 @@
  ],
  "weekly": [
   {
-   "sec": 1,
-   "state": "OK",
-   "title": "Congress votes to make Tulsa's Black Wall Street a national monument",
-   "dek": "The Senate gave final approval Dec. 10, two days after the House. The bill awaits the president's signature and sets up an advisory panel mostly of Greenwood descendants, The Black Wall Street Times reports.",
-   "source": "The Black Wall Street Times",
-   "date": "Dec 11",
-   "url": "https://theblackwallsttimes.com/2026/12/11/congress-approves-black-wall-street-national-monument-in-tulsa-sends-bill-to-trump/",
+   "sec": 0,
+   "state": "AL",
+   "title": "Supreme Court vacates ruling that Alabama's map discriminated against Black voters",
+   "dek": "The brief, unsigned order wipes out a finding that the 2023 map, which cut one of two Black-majority districts, was intentionally discriminatory. Justice Ketanji Brown Jackson dissented, Rolling Out reports.",
+   "source": "Rolling Out",
+   "date": "Dec 18",
+   "url": "https://rollingout.com/2026/12/18/supreme-court-alabama-map/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1633458550452-4c5164807318?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Lucas Alexander / Unsplash",
-    "link": "https://unsplash.com/photos/a-body-of-water-with-a-city-in-the-background-Lgrfhl-kGCc"
+    "url": "https://images.unsplash.com/photo-1466780446965-2072a3de8a43?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Elliott Stallion / Unsplash",
+    "link": "https://unsplash.com/photos/polling-station-poster-on-clear-glass-door-1UY8UuUkids"
    }
   },
   {
-   "sec": 0,
-   "title": "NAACP sues for records on plan to drop race questions from the 2030 Census",
-   "dek": "The suit says the Commerce Department and Census Bureau denied its October records requests. The proposed rules, it argues, would be a major shift in how House seats are divided.",
+   "sec": 5,
+   "state": "NY",
+   "title": "Harlem's Apollo Theater reopens after an $80 million renovation",
+   "dek": "A community celebration marks the return, with performers back on the main stage in spring 2027. Upgrades include new seats, a cafe, better sound and LED signs that recreate the old neon, TheGrio reports.",
    "source": "TheGrio",
-   "date": "Dec 16",
-   "url": "https://thegrio.com/2026/12/16/naacp-trump-administration-2030-census-lawsuit/"
+   "date": "Dec 18",
+   "url": "https://thegrio.com/2026/12/18/apollo-theater-80-million-renovations/",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Apollo_Theater%2C_Harlem_%28November_2006%29.jpg",
+    "credit": "Witchblue / CC BY 3.0 via Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Apollo_Theater,_Harlem_(November_2006).jpg"
+   }
   },
   {
    "sec": 8,
-   "title": "Prairie View A&M routs South Carolina State to win the Celebration Bowl",
-   "dek": "The Panthers won 51-34 in Atlanta for their first outright HBCU national title since 1964; QB Tevin Carter threw for 309 yards and two TDs and ran for two more, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Dec 12",
-   "url": "https://thegrio.com/2026/12/12/prairie-view-south-carolina-state-celebration-bowl-2026/"
+   "title": "Unrivaled is giving Black women coaches the head jobs the WNBA hasn't",
+   "dek": "Andscape reports five Black women coach in the 3-on-3 league this season, while none of the WNBA's 15 head coaches is a Black woman. Sources say some WNBA teams blocked assistants from Unrivaled jobs.",
+   "source": "Andscape",
+   "date": "Dec 17",
+   "url": "https://andscape.com/features/unrivaled-womens-basketball-coaches-nola-henry-wnba-black-women/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1559369064-c4d65141e408?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Patrick Schöpflin / Unsplash",
+    "link": "https://unsplash.com/photos/basketball-court-hEQpoeUuJXA"
+   }
   },
   {
    "sec": 10,
@@ -703,25 +727,17 @@
    }
   },
   {
-   "sec": 5,
-   "pin": true,
-   "featured": true,
-   "state": "NC",
-   "img": "img-douglas-tubman",
-   "alt": "Aaron Douglas's 1931 Harriet Tubman painting: blue-green silhouettes, a central figure raising arms with broken chains",
-   "credit": "Sotheby's",
-   "yt": "s-3VQTWbqUQ",
-   "vidTitle": "Kasi Lemmons on Aaron Douglas' Harriet Tubman",
-   "fbCredit": "Sotheby's",
-   "title": "Aaron Douglas's Harriet Tubman painting sells for $14.4M at Sotheby's",
-   "dek": "Bennett College sold the 1931 work, far above a $2.5M-$3.5M estimate, to fund a women's health initiative. Some students and alumni opposed the sale, Black Enterprise reports.",
-   "source": "Black Enterprise",
-   "date": "Nov 19",
-   "url": "https://www.blackenterprise.com/aaron-douglas-harriet-tubman-sotheby-auction/",
+   "sec": 0,
+   "state": "AL",
+   "title": "Supreme Court vacates ruling that Alabama's map discriminated against Black voters",
+   "dek": "The brief, unsigned order wipes out a finding that the 2023 map, which cut one of two Black-majority districts, was intentionally discriminatory. Justice Ketanji Brown Jackson dissented, Rolling Out reports.",
+   "source": "Rolling Out",
+   "date": "Dec 18",
+   "url": "https://rollingout.com/2026/12/18/supreme-court-alabama-map/",
    "photo": {
-    "url": "https://images.pexels.com/photos/14638945/pexels-photo-14638945.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "credit": "Wellington Silva / Pexels",
-    "link": "https://www.pexels.com/photo/people-taking-photos-of-the-painting-hanging-on-the-wall-14638945/"
+    "url": "https://images.unsplash.com/photo-1466780446965-2072a3de8a43?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Elliott Stallion / Unsplash",
+    "link": "https://unsplash.com/photos/polling-station-poster-on-clear-glass-door-1UY8UuUkids"
    }
   },
   {
