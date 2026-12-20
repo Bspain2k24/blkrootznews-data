@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "lead": 1,
  "stories": [
   {
@@ -32,12 +32,12 @@
   },
   {
    "sec": 1,
-   "state": "MD",
-   "title": "Descendants of 272 people sold by Maryland Jesuits press for more than an apology",
-   "dek": "At a Bowie, Maryland, cemetery, families remembered those sold in 1838 to support what is now Georgetown. Descendants' priorities include genealogy access, career readiness and counseling.",
-   "source": "The Washington Informer",
-   "date": "Dec 15",
-   "url": "https://www.washingtoninformer.com/gu272-descendants-honor-ancestors/"
+   "state": "NY",
+   "title": "Black engineer questions all-white jury after Long Island detective's acquittal",
+   "dek": "Jurors cleared off-duty detective John Murphy on Dec. 15 of hate crime and harassment charges over a 2024 confrontation. Derick Anhwere is suing; the village denies liability, TheGrio reports.",
+   "source": "TheGrio",
+   "date": "Dec 19",
+   "url": "https://thegrio.com/2026/12/19/black-engineer-john-murphy-hate-crime-case-2/"
   },
   {
    "sec": 1,
@@ -50,16 +50,15 @@
   },
   {
    "sec": 2,
-   "state": "GA",
-   "title": "Brown Sugar Babe grew from an Atlanta kitchen into a $20 million fragrance brand",
-   "dek": "Founder Maekaeda Gibbons launched the company in 2018. She tells TheGrio it made more than $20 million in 2025, the year it opened its first Atlanta store.",
-   "source": "TheGrio",
-   "date": "Dec 16",
-   "url": "https://thegrio.com/2026/12/16/how-brown-sugar-babe-turned-black-womens-love-affair-with-fragrance-into-a-multimillion-dollar-business/",
+   "title": "Serena Williams tops Forbes' list of the highest-paid women athletes",
+   "dek": "Forbes estimates she earned $40.2 million, nearly all off the court, after returning to tennis in June. Coco Gauff is second at $37.8 million, AfroTech reports.",
+   "source": "AfroTech",
+   "date": "Dec 18",
+   "url": "https://afrotech.com/serena-williams-is-now-the-highest-paid-female-athlete-of-2026",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1621274784001-2269206f5813?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Timothy L Brock / Unsplash",
-    "link": "https://unsplash.com/photos/clear-glass-bottle-on-black-table-nJTtR-zIguE"
+    "url": "https://images.unsplash.com/photo-1627314387807-df615e8567de?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Matthias David / Unsplash",
+    "link": "https://unsplash.com/photos/tennis-ball-on-tennis-court-0wbYOLZwDPY"
    }
   },
   {
@@ -68,21 +67,21 @@
    "dek": "Approved 2-1 on Dec. 7, the rules take effect April 8. Critics say Black employees lose a way to show patterns of bias; the EEOC chair cites costs and long delays.",
    "source": "The Washington Informer",
    "date": "Dec 15",
-   "url": "https://www.washingtoninformer.com/eeoc-rules-dismantle-federal-safeguards/"
+   "url": "https://www.washingtoninformer.com/eeoc-rules-dismantle-federal-safeguards/",
+   "photo": {
+    "url": "https://images.pexels.com/photos/17065813/pexels-photo-17065813.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "credit": "Jakub Zerdzicki / Pexels",
+    "link": "https://www.pexels.com/photo/documents-17065813/"
+   }
   },
   {
    "sec": 3,
    "state": "GA",
-   "title": "Keisha Lance Bottoms shares her father Major Lance's link to Elton John",
-   "dek": "Georgia's governor-elect told Jimmy Kimmel that the late R&B singer took a young John and his band on a European tour, and that he said he had opened for the Beatles.",
-   "source": "TheGrio",
-   "date": "Dec 16",
-   "url": "https://thegrio.com/2026/12/16/keisha-lance-bottoms-father-major-lance-beatles-elton-john/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1659545730194-cbdb852f299d?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Stephen Harlan / Unsplash",
-    "link": "https://unsplash.com/photos/a-record-player-with-a-record-on-it-uFRUlkiSN9Q"
-   }
+   "title": "The Atlanta Hawks bring the city's roller rink culture to the NBA",
+   "dek": "The Hawks' new Flight Crew Skate Team, with skaters like Steve Cantrell chosen at Cascade Skating Rink, debuts Dec. 20 at halftime against Oklahoma City, Rolling Out reports.",
+   "source": "Rolling Out",
+   "date": "Dec 18",
+   "url": "https://rollingout.com/2026/12/18/steve-cantrell-atlantas-rink-culture-nba/"
   },
   {
    "sec": 3,
@@ -210,16 +209,11 @@
   },
   {
    "sec": 8,
-   "title": "Unrivaled is giving Black women coaches the head jobs the WNBA hasn't",
-   "dek": "Andscape reports five Black women coach in the 3-on-3 league this season, while none of the WNBA's 15 head coaches is a Black woman. Sources say some WNBA teams blocked assistants from Unrivaled jobs.",
-   "source": "Andscape",
-   "date": "Dec 17",
-   "url": "https://andscape.com/features/unrivaled-womens-basketball-coaches-nola-henry-wnba-black-women/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1559369064-c4d65141e408?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Patrick Schöpflin / Unsplash",
-    "link": "https://unsplash.com/photos/basketball-court-hEQpoeUuJXA"
-   }
+   "title": "A'ja Wilson announces she is engaged to Bam Adebayo and expecting a baby",
+   "dek": "The Las Vegas Aces star shared both pieces of news in a Vogue feature. She and the Miami Heat center went public as a couple in 2025, TheGrio reports.",
+   "source": "TheGrio",
+   "date": "Dec 19",
+   "url": "https://thegrio.com/2026/12/19/a-ja-wilson-bam-adebayo-engaged-pregnant/"
   },
   {
    "sec": 8,
@@ -260,15 +254,16 @@
   },
   {
    "sec": 10,
-   "title": "Federal move against law school accreditor raises questions for six HBCUs",
-   "dek": "The Education Department moved to end recognition of the ABA's accrediting council, which plans to appeal. Existing accreditation and student aid are not automatically revoked.",
-   "source": "Black Enterprise",
-   "date": "Dec 15",
-   "url": "https://www.blackenterprise.com/trumps-accreditation-hbcu-law-school/",
+   "state": "IN",
+   "title": "Every Gary public school got a D or F in Indiana's new ratings",
+   "dek": "Five schools got Ds and three got Fs, while about 70% of Indiana schools earned an A or B. The superintendent cited chronic absenteeism, Capital B Gary reports.",
+   "source": "Capital B",
+   "date": "Dec 18",
+   "url": "https://gary.capitalbnews.org/gary-public-schools-indiana-grades-2026/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1752697589128-f8e110a86af3?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Krists Luhaers / Unsplash",
-    "link": "https://unsplash.com/photos/books-on-law-and-human-rights-are-on-a-shelf-oQWCAU-JLHI"
+    "url": "https://images.unsplash.com/photo-1727109369808-fbab005cca4b?auto=format&fit=crop&w=1200&q=80",
+    "credit": "C Cai / Unsplash",
+    "link": "https://unsplash.com/photos/an-empty-classroom-with-desks-and-a-chalkboard-nkgAw4SFsWM"
    }
   },
   {
@@ -491,7 +486,12 @@
    "dek": "Jim Kleverweis joins Ronald Hinton's YouTube series about LGBTQ+ New Yorkers raised in public housing as an executive producer. Episodes 1 and 2 are out; the team is raising funds for 3 and 4, GAYE Magazine reports.",
    "source": "GAYE Magazine",
    "date": "Dec 17",
-   "url": "https://www.gayemagazine.com/black-queer-web-series-natives-adds-hbos-insecure-producer-jim-kleverweis/"
+   "url": "https://www.gayemagazine.com/black-queer-web-series-natives-adds-hbos-insecure-producer-jim-kleverweis/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1760768550727-00f5e02feb72?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Brandi Alexandra / Unsplash",
+    "link": "https://unsplash.com/photos/camera-on-tripod-in-a-minimalist-studio-setting-Afmj6XG2yVg"
+   }
   },
   {
    "sec": 14,
