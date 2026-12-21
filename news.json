@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "lead": 1,
  "stories": [
   {
@@ -32,12 +32,12 @@
   },
   {
    "sec": 1,
-   "state": "NY",
-   "title": "Black engineer questions all-white jury after Long Island detective's acquittal",
-   "dek": "Jurors cleared off-duty detective John Murphy on Dec. 15 of hate crime and harassment charges over a 2024 confrontation. Derick Anhwere is suing; the village denies liability, TheGrio reports.",
+   "state": "TN",
+   "title": "Memphis man freed after nearly 20 years as judge vacates murder conviction",
+   "dek": "Judge Javier Bailey II threw out Andrew Hayes's conviction in a 2007 killing, and prosecutors, who called it wrongful, won't retry him. He walked free Dec. 18, TheGrio reports.",
    "source": "TheGrio",
-   "date": "Dec 19",
-   "url": "https://thegrio.com/2026/12/19/black-engineer-john-murphy-hate-crime-case-2/"
+   "date": "Dec 20",
+   "url": "https://thegrio.com/2026/12/20/memphis-judge-andrew-hayes-wrongful-conviction/"
   },
   {
    "sec": 1,
@@ -183,15 +183,15 @@
   },
   {
    "sec": 7,
-   "title": "Black Girl Gamers on Ubisoft's reported cancellation of a Civil War Assassin's Creed",
-   "dek": "Game File reported Ubisoft scrapped a game with a formerly enslaved hero. Black Girl Gamers' Amatullah Shaw argues the \"too political\" reason is a cop-out. Ubisoft didn't comment.",
-   "source": "Black Girl Gamers",
-   "date": "Dec 6",
-   "url": "https://www.theblackgirlgamers.com/articles/the-canceled-assassins-creed-civil-war-game-wasnt-too-political-it-was-just-too-close-to-home/",
+   "title": "Kai Cenat signs a multiyear Amazon deal spanning Twitch and Prime Video",
+   "dek": "Some big events will stream on Twitch and Prime Video a week before YouTube, and Amazon MGM gets a first look at his projects. Amazon disputes a reported $125M value, Black Enterprise reports.",
+   "source": "Black Enterprise",
+   "date": "Dec 14",
+   "url": "https://www.blackenterprise.com/kai-cenat-125-million-amazon-deal-twitch-prime-video/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Javier Martínez / Unsplash",
-    "link": "https://unsplash.com/photos/game-controller-in-neon-light-hUD0PUczwJQ"
+    "url": "https://images.unsplash.com/photo-1632318901408-b9322722abac?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Thomas De Braekeleer / Unsplash",
+    "link": "https://unsplash.com/photos/a-computer-desk-with-two-monitors-and-a-microphone-Mr21-mhS5eE"
    }
   },
   {
@@ -209,11 +209,16 @@
   },
   {
    "sec": 8,
-   "title": "A'ja Wilson announces she is engaged to Bam Adebayo and expecting a baby",
-   "dek": "The Las Vegas Aces star shared both pieces of news in a Vogue feature. She and the Miami Heat center went public as a couple in 2025, TheGrio reports.",
+   "title": "A'ja Wilson's pregnancy puts the WNBA's new salary cap exception in focus",
+   "dek": "Under the league's new labor deal, a pregnant player's salary no longer counts against the cap and she must OK any trade. Wilson and the Aces haven't said if she'll miss time, TheGrio reports.",
    "source": "TheGrio",
-   "date": "Dec 19",
-   "url": "https://thegrio.com/2026/12/19/a-ja-wilson-bam-adebayo-engaged-pregnant/"
+   "date": "Dec 20",
+   "url": "https://thegrio.com/2026/12/20/aja-wilson-pregnant-wnba-cba-maternity-pay-aces/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1659194726492-2f66a13ed3ea?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Isabela Kronemberger / Unsplash",
+    "link": "https://unsplash.com/photos/a-basketball-hoop-with-a-basketball-mtGf2k3vNUM"
+   }
   },
   {
    "sec": 8,
@@ -236,7 +241,12 @@
    "dek": "The first Third Ward Mile finished at Emancipation Park on Nov. 28. Donations went to birthFUND, a maternal health nonprofit.",
    "source": "Houston Defender",
    "date": "Dec 9",
-   "url": "https://defendernetwork.com/people/dn-news-profiles/marathoner-sharada-maddox-brings-third-ward-mile-to-houston/"
+   "url": "https://defendernetwork.com/people/dn-news-profiles/marathoner-sharada-maddox-brings-third-ward-mile-to-houston/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1760114852767-517ab9bb4d89?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Sincerely Media / Unsplash",
+    "link": "https://unsplash.com/photos/running-track-lanes-numbered-five-and-four-25ZNUrsebKo"
+   }
   },
   {
    "sec": 9,
@@ -420,7 +430,12 @@
    "dek": "Season two arrived Dec. 15 and sends 12-year-old Kevin through juvenile court. Writers Mike Price and Matt Claybrooks say the jokes come from loving the Philadelphia neighborhood, not mocking it.",
    "source": "Rolling Out",
    "date": "Dec 15",
-   "url": "https://rollingout.com/2026/12/15/mike-price-matt-claybrooks-on-little-kev/"
+   "url": "https://rollingout.com/2026/12/15/mike-price-matt-claybrooks-on-little-kev/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1512204231446-d520ee0a0873?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Annie Spratt / Unsplash",
+    "link": "https://unsplash.com/photos/bowl-of-popcorn--lgZua7pnMQ"
+   }
   },
   {
    "sec": 17,
@@ -508,19 +523,13 @@
    }
   },
   {
-   "sec": 0,
+   "sec": 3,
    "q": true,
-   "state": "TX",
-   "title": "Black gay HIV advocate Deondre Moore named HRC's Texas director",
-   "dek": "The Beaumont native and former presidential HIV adviser, who was HRC's Dallas field organizer, plans an Agenda tour of four Texas cities in January before the Legislature meets, GAYE Magazine reports.",
+   "title": "Native Son's 101 list honors influential Black gay and queer men",
+   "dek": "Emil Wilbekin's group named its seventh annual list, including Colman Domingo, Law Roach, Rep. Everton Blair Jr. and Chi Ossé, as it marks 10 years, GAYE Magazine reports.",
    "source": "GAYE Magazine",
-   "date": "Dec 10",
-   "url": "https://www.gayemagazine.com/black-gay-hiv-advocate-deondre-moore-named-hrc-texas-director/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1621956507902-a7924d5eacf7?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Natilyn Hicks Photography / Unsplash",
-    "link": "https://unsplash.com/photos/brown-concrete-dome-building-under-white-clouds-during-daytime-q4aLdUTa9JE"
-   }
+   "date": "Dec 19",
+   "url": "https://www.gayemagazine.com/native-son-unveils-its-2026-list-of-101-influential-black-gay-queer-men/"
   },
   {
    "sec": 12,
