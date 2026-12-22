@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21",
- "lead": 1,
+ "updated": "2026-12-22",
+ "lead": 2,
  "stories": [
   {
    "sec": 0,
@@ -32,12 +32,12 @@
   },
   {
    "sec": 1,
-   "state": "TN",
-   "title": "Memphis man freed after nearly 20 years as judge vacates murder conviction",
-   "dek": "Judge Javier Bailey II threw out Andrew Hayes's conviction in a 2007 killing, and prosecutors, who called it wrongful, won't retry him. He walked free Dec. 18, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Dec 20",
-   "url": "https://thegrio.com/2026/12/20/memphis-judge-andrew-hayes-wrongful-conviction/"
+   "state": "NY",
+   "title": "Buffalo Tops gunman convicted on federal hate crime charges",
+   "dek": "A federal jury found Payton Gendron guilty of killing 10 Black people at a Buffalo Tops market in May 2022. The same jury returns early next year to weigh the death penalty, Rolling Out reports.",
+   "source": "Rolling Out",
+   "date": "Dec 21",
+   "url": "https://rollingout.com/2026/12/21/payton-gendron-buffalo-hate-crimes/"
   },
   {
    "sec": 1,
@@ -81,21 +81,20 @@
    "dek": "The Hawks' new Flight Crew Skate Team, with skaters like Steve Cantrell chosen at Cascade Skating Rink, debuts Dec. 20 at halftime against Oklahoma City, Rolling Out reports.",
    "source": "Rolling Out",
    "date": "Dec 18",
-   "url": "https://rollingout.com/2026/12/18/steve-cantrell-atlantas-rink-culture-nba/"
+   "url": "https://rollingout.com/2026/12/18/steve-cantrell-atlantas-rink-culture-nba/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1475859880971-f389e8a1bda8?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Charlotte Coneybeer / Unsplash",
+    "link": "https://unsplash.com/photos/roller-disco-led-sign-Q5RTxSWooZo"
+   }
   },
   {
    "sec": 3,
-   "state": "NY",
-   "title": "A Soulful Christmas brings its Soul Train-style party back for a 10th year",
-   "dek": "The 1970s-inspired revue, directed by co-creator Kendrell Bowman, plays five shows Dec. 18-20 at the Sheen Center in Manhattan, with music made famous by the Temptations, the Jackson 5 and the Supremes.",
-   "source": "GAYE Magazine",
-   "date": "Dec 15",
-   "url": "https://www.gayemagazine.com/a-soulful-christmas-marks-10-years-of-soul-train-joy-off-broadway/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1560987617-6de57e3d0574?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Matthew LeJune / Unsplash",
-    "link": "https://unsplash.com/photos/assorted-mirror-balls-lot-onKZfGmLmgo"
-   }
+   "title": "Lena Waithe, Robert Glasper and Kara Young among first Black Genius Prize winners",
+   "dek": "The Black Genius Foundation gives seven artists, including poet Mahogany L. Browne and choreographer Camille A. Brown, an unrestricted $25,000 each, TheGrio reports.",
+   "source": "TheGrio",
+   "date": "Dec 21",
+   "url": "https://thegrio.com/2026/12/21/lena-waithe-robert-glasper-kara-young-among-inaugural-black-genius-prize-honorees/"
   },
   {
    "sec": 4,
@@ -170,15 +169,15 @@
   },
   {
    "sec": 6,
-   "title": "Jamaica weighs a multibillion-dollar AI campus in its STEM Island push",
-   "dek": "Prime Minister Andrew Holness says the privately funded project would create thousands of jobs. It still needs Cabinet review and regulatory approval, AfroTech reports from the Tech Beach Retreat.",
-   "source": "AfroTech",
-   "date": "Dec 15",
-   "url": "https://afrotech.com/jamaica-was-declared-a-stem-island",
+   "title": "Spelman wins an HBCU hackathon built on AI \"vibe coding\"",
+   "dek": "About 150 students from 38 HBCUs had six hours to build prototypes at the Toyota-hosted challenge. Spelman's inventory tool Hoju beat Delaware State and Xavier of Louisiana, Black Enterprise reports.",
+   "source": "Black Enterprise",
+   "date": "Dec 21",
+   "url": "https://www.blackenterprise.com/spelman-college-hackathon-tech-innovation-challenge/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1530225029356-e301a685e6b1?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Lakeisha Bennett / Unsplash",
-    "link": "https://unsplash.com/photos/photo-of-beach-during-daytime-WAP2_qkTe18"
+    "url": "https://images.unsplash.com/photo-1503252947848-7338d3f92f31?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Nate Grant / Unsplash",
+    "link": "https://unsplash.com/photos/black-and-gray-laptop-displaying-codes-QQ9LainS6tI"
    }
   },
   {
@@ -342,7 +341,12 @@
    "dek": "The hearing was set for Dec. 14. Cook denies intent to defraud and has not been charged; the Supreme Court in June left a block on her firing in place, Rolling Out reports.",
    "source": "Rolling Out",
    "date": "Dec 14",
-   "url": "https://rollingout.com/2026/12/14/lisa-cook-hearing-trump-fed-firing/"
+   "url": "https://rollingout.com/2026/12/14/lisa-cook-hearing-trump-fed-firing/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1728825445493-1a6e89164511?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Jakub Żerdzicki / Unsplash",
+    "link": "https://unsplash.com/photos/a-calculator-keychain-and-house-model-on-a-table-R2mMFDpe1eM"
+   }
   },
   {
    "sec": 13,
@@ -613,12 +617,12 @@
   },
   {
    "sec": 1,
-   "state": "MO",
-   "title": "After $313,000 in repairs, a St. Louis tornado survivor still can't go home",
-   "dek": "Stacie Nash's family home was hit in May 2025. She says it needs about $200,000 more in work; her contractor did not respond to a request for comment.",
-   "source": "St. Louis Public Radio via The St. Louis American",
-   "date": "Dec 14",
-   "url": "https://www.stlamerican.com/news/local-news/313k-and-18-months-later-stacie-nashs-tornado-damaged-home-is-still-unlivable/"
+   "state": "IL",
+   "title": "Englewood group breaks ground on Ujima Hive, a South Side resiliency hub",
+   "dek": "Grow Greater Englewood's hub on S. Stewart Ave. will offer free groceries, a pay-it-forward cafe, family health services and job training. It is expected to open in fall 2027.",
+   "source": "Chicago Defender",
+   "date": "Dec 18",
+   "url": "https://chicagodefender.com/grow-greater-englewood-to-break-ground-on-ujima-hive-a-new-resiliency-hub-designed-to-serve-chicagos-south-side/"
   },
   {
    "sec": 8,
@@ -700,12 +704,13 @@
    }
   },
   {
-   "sec": 10,
-   "title": "Lawsuits seek billions owed to Black land-grant colleges",
-   "dek": "Suits say Maryland underfunded UMES by $6 billion and Missouri shorted Lincoln University by $361 million. A 2023 federal review found 16 states owed 1890 schools over $12 billion, Capital B reports.",
-   "source": "Capital B",
-   "date": "Dec 16",
-   "url": "https://capitalbnews.org/1890-initiative-hbcu-land-grant-lawsuits/"
+   "sec": 1,
+   "state": "NY",
+   "title": "Buffalo Tops gunman convicted on federal hate crime charges",
+   "dek": "A federal jury found Payton Gendron guilty of killing 10 Black people at a Buffalo Tops market in May 2022. The same jury returns early next year to weigh the death penalty, Rolling Out reports.",
+   "source": "Rolling Out",
+   "date": "Dec 21",
+   "url": "https://rollingout.com/2026/12/21/payton-gendron-buffalo-hate-crimes/"
   }
  ],
  "monthly": [
