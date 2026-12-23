@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "lead": 2,
  "stories": [
   {
@@ -41,12 +41,17 @@
   },
   {
    "sec": 1,
-   "state": "MS",
-   "title": "Two Delta mothers who lost sons to gunfire build support for other families",
-   "dek": "Lekitha Hill and Rose Jordan-Conrad co-founded A Journey In Our Shoes in Clarksdale, offering grief support and mentoring. Coahoma County recorded 17 firearm deaths in 2024, Capital B reports.",
+   "state": "TN",
+   "title": "A P-Valley actor is growing fresh food for his Memphis neighbors",
+   "dek": "Bertram Williams Jr., who plays Woody on Starz's P-Valley, runs a front-yard garden called Hood Homestead and school gardens; Capital B cites about 32% of Memphians living in a food desert.",
    "source": "Capital B",
-   "date": "Dec 15",
-   "url": "https://capitalbnews.org/mississippi-delta-gun-violence/"
+   "date": "Dec 17",
+   "url": "https://capitalbnews.org/p-valley-woody-bertram-williams-jr-memphis-farmer/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1507484467459-0c01be16726e?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Markus Spiske / Unsplash",
+    "link": "https://unsplash.com/photos/green-and-red-plant-Yy-dHQP-Ax0"
+   }
   },
   {
    "sec": 2,
@@ -63,15 +68,15 @@
   },
   {
    "sec": 2,
-   "title": "EEOC rules end independent hearings and class complaints for federal workers",
-   "dek": "Approved 2-1 on Dec. 7, the rules take effect April 8. Critics say Black employees lose a way to show patterns of bias; the EEOC chair cites costs and long delays.",
-   "source": "The Washington Informer",
-   "date": "Dec 15",
-   "url": "https://www.washingtoninformer.com/eeoc-rules-dismantle-federal-safeguards/",
+   "title": "Nike ends its nearly 20-year partnership with Kevin Durant",
+   "dek": "Nike told ESPN Durant is no longer a Nike athlete, effective immediately. TheGrio, citing reports, ties the split to his investment in the new Futures Basketball League for top youth players.",
+   "source": "TheGrio",
+   "date": "Dec 21",
+   "url": "https://thegrio.com/2026/12/21/kevin-durant-lifetime-nike-contract-terminated/",
    "photo": {
-    "url": "https://images.pexels.com/photos/17065813/pexels-photo-17065813.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "credit": "Jakub Zerdzicki / Pexels",
-    "link": "https://www.pexels.com/photo/documents-17065813/"
+    "url": "https://images.unsplash.com/photo-1769200181741-96cd4739f8c1?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Piyanshu Sharma / Unsplash",
+    "link": "https://unsplash.com/photos/a-worn-basketball-hoop-against-a-cloudy-sky-kqYzyZwKHqw"
    }
   },
   {
@@ -98,11 +103,11 @@
   },
   {
    "sec": 4,
-   "title": "Virgil Miller's death at 45 puts focus on colorectal cancer in younger adults",
-   "dek": "The American Cancer Society says it is the leading cancer killer of Americans under 50, and that Black men die at a 40% higher rate than white men. Screening is advised from 45.",
-   "source": "TheGrio",
-   "date": "Dec 16",
-   "url": "https://thegrio.com/2026/12/16/gayle-kings-son-in-law-virgil-a-millers-death-highlights-a-troubling-rise-in-colorectal-cancer-among-young-people/"
+   "title": "Black-owned birth centers are closing even as demand for care grows",
+   "dek": "Capital B counted about 30 Black-owned birth centers in the U.S. and found at least a fifth have closed since 2024, with operators citing low insurance payments and costly licensing rules.",
+   "source": "Capital B",
+   "date": "Dec 21",
+   "url": "https://capitalbnews.org/black-birth-centers-maternal-health/"
   },
   {
    "sec": 4,
@@ -281,7 +286,12 @@
    "dek": "Suits say Maryland underfunded UMES by $6 billion and Missouri shorted Lincoln University by $361 million. A 2023 federal review found 16 states owed 1890 schools over $12 billion, Capital B reports.",
    "source": "Capital B",
    "date": "Dec 16",
-   "url": "https://capitalbnews.org/1890-initiative-hbcu-land-grant-lawsuits/"
+   "url": "https://capitalbnews.org/1890-initiative-hbcu-land-grant-lawsuits/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1788122290883-6587385ffb8c?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Bernd Dittrich / Unsplash",
+    "link": "https://unsplash.com/photos/parallel-rows-of-green-crops-f8Yj2_dxZJk"
+   }
   },
   {
    "sec": 11,
@@ -533,7 +543,12 @@
    "dek": "Emil Wilbekin's group named its seventh annual list, including Colman Domingo, Law Roach, Rep. Everton Blair Jr. and Chi Ossé, as it marks 10 years, GAYE Magazine reports.",
    "source": "GAYE Magazine",
    "date": "Dec 19",
-   "url": "https://www.gayemagazine.com/native-son-unveils-its-2026-list-of-101-influential-black-gay-queer-men/"
+   "url": "https://www.gayemagazine.com/native-son-unveils-its-2026-list-of-101-influential-black-gay-queer-men/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1516119555254-e3b36f4b6769?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Alexander Grey / Unsplash",
+    "link": "https://unsplash.com/photos/closeup-photo-of-multicolored-stripe-flag-MIb2S5z8VJo"
+   }
   },
   {
    "sec": 12,
@@ -571,22 +586,22 @@
  ],
  "regional": [
   {
-   "sec": 2,
+   "sec": 0,
    "state": "DC",
-   "title": "D.C.'s $25 minimum wage measure qualifies for an April special election",
-   "dek": "Officials verified 24,392 signatures, above the 22,471 required. Initiative 87 would raise pay from $18.40 an hour by July 2029 and end the lower tipped wage by 2031.",
+   "title": "Organizer Corey Shaw Jr. picked as D.C.'s interim at-large council member",
+   "dek": "The D.C. Democratic Party chose the Gen Z Empower DC organizer from eight finalists. He serves until the winner of the April 6, 2027 special election is certified, the Informer reports.",
    "source": "The Washington Informer",
-   "date": "Dec 15",
-   "url": "https://www.washingtoninformer.com/dc-initiative-87-qualifies/"
+   "date": "Dec 18",
+   "url": "https://www.washingtoninformer.com/corey-shaw-jr-dc-council/"
   },
   {
-   "sec": 10,
+   "sec": 4,
    "state": "PA",
-   "title": "Philadelphia families press for answers as 17 schools head toward closure",
-   "dek": "The district has set up 50 transition committees under its $3 billion facilities plan. The teachers union wants the mayor to step in and says $25.4 million could repair the schools instead.",
+   "title": "Report finds Black Philadelphia mothers are overreported for drug use",
+   "dek": "A report by Pregnancy Justice, a Penn Carey Law clinic and a Penn hospital group says Black patients were 46% of births but 57% of drug-use reports, which it ties to unequal testing.",
    "source": "The Philadelphia Tribune",
-   "date": "Dec 15",
-   "url": "https://www.phillytrib.com/news/local_news/school-closures-raise-alarms-for-some-families-district-has-50-transition-committees-to-help/article_d8898039-ffff-4650-b2f8-fcf47133312f.html"
+   "date": "Dec 18",
+   "url": "https://www.phillytrib.com/news/local_news/report-finds-racial-disparities-in-drug-testing-of-philadelphia-mothers/article_80667e69-e6ea-4121-9967-73213e932d77.html"
   },
   {
    "sec": 18,
@@ -643,13 +658,13 @@
    "url": "https://theblackwallsttimes.com/2026/12/15/greenwood-trust-evans-fintube-redevelopment/"
   },
   {
-   "sec": 1,
+   "sec": 10,
    "state": "CA",
-   "title": "Black residents remain the top target of racial hate crimes in L.A. County",
-   "dek": "The county's 2025 report counts 302 anti-Black crimes, down from 351. Black people are about 9% of residents but 44% of racial hate crime victims. It covers documented cases only.",
+   "title": "Black women's group Legacy Ladies gets its name on a Charles R. Drew lobby",
+   "dek": "The university named a lobby for Legacy Ladies, Inc., which gave $50,000 in scholarships to 10 medical students in 2025 and set up an endowed scholarship this year, the Sentinel reports.",
    "source": "Los Angeles Sentinel",
-   "date": "Dec 15",
-   "url": "https://lasentinel.net/black-americans-remain-most-targeted-group-in-la-county-hate-crime-report.html"
+   "date": "Dec 16",
+   "url": "https://lasentinel.net/a-legacy-of-giving-black-women-invest-in-future-doctors.html"
   },
   {
    "sec": 1,
