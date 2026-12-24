@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23",
- "lead": 2,
+ "updated": "2026-12-24",
+ "lead": 12,
  "stories": [
   {
    "sec": 0,
@@ -95,11 +95,11 @@
   },
   {
    "sec": 3,
-   "title": "Lena Waithe, Robert Glasper and Kara Young among first Black Genius Prize winners",
-   "dek": "The Black Genius Foundation gives seven artists, including poet Mahogany L. Browne and choreographer Camille A. Brown, an unrestricted $25,000 each, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Dec 21",
-   "url": "https://thegrio.com/2026/12/21/lena-waithe-robert-glasper-kara-young-among-inaugural-black-genius-prize-honorees/"
+   "title": "Ahead of Kwanzaa's 60th, DMV residents put Ujamaa to work",
+   "dek": "Ahead of the Dec. 29 day for cooperative economics, the Informer talks with WANDA founder Tambra Raye Stevenson, who says food helps communities build wealth and preserve culture.",
+   "source": "The Washington Informer",
+   "date": "Dec 22",
+   "url": "https://www.washingtoninformer.com/washington-region-supports-black-businesses/"
   },
   {
    "sec": 4,
@@ -107,20 +107,20 @@
    "dek": "Capital B counted about 30 Black-owned birth centers in the U.S. and found at least a fifth have closed since 2024, with operators citing low insurance payments and costly licensing rules.",
    "source": "Capital B",
    "date": "Dec 21",
-   "url": "https://capitalbnews.org/black-birth-centers-maternal-health/"
+   "url": "https://capitalbnews.org/black-birth-centers-maternal-health/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1681934518600-537956d6efee?auto=format&fit=crop&w=1200&q=80",
+    "credit": "SHIMO yann / Unsplash",
+    "link": "https://unsplash.com/photos/a-pregnant-woman-in-a-dress-standing-in-a-field-zbJUJIVGVQM"
+   }
   },
   {
    "sec": 4,
-   "title": "Many Black AI users ask chatbots for mental health advice. Experts urge care",
-   "dek": "In a Word In Black survey of close to 1,000 people, 41% of Black respondents who use AI had sought such advice. Panelists said the benefits are unproven and the tools can miss risk.",
+   "title": "A fast-spreading COVID variant is no cause for panic, a Black ER doctor says",
+   "dek": "Dr. Imamu Tomlinson tells Word In Black the P.J.2.1 variant appears more contagious, but it is not known to be more severe. He says current boosters protect against it.",
    "source": "Word In Black",
-   "date": "Dec 16",
-   "url": "https://wordinblack.com/2026/12/ai-and-black-mental-health-helping-or-hurting/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1739269552505-9263189ce9eb?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Ninthgrid / Unsplash",
-    "link": "https://unsplash.com/photos/a-woman-sitting-on-a-couch-looking-at-her-cell-phone-TRkyQgyb4c0"
-   }
+   "date": "Dec 22",
+   "url": "https://wordinblack.com/2026/12/new-covid-variant-what-one-black-doctor-wants-you-to-know/"
   },
   {
    "sec": 5,
@@ -160,16 +160,15 @@
   },
   {
    "sec": 6,
-   "state": "TN",
-   "title": "Satellite data shows pollution from xAI's Memphis data center, MIT team says",
-   "dek": "Researchers using NASA's TEMPO satellite estimate about 1,900 pounds of nitrogen oxides an hour near Black South Memphis neighborhoods, nearly 19 times the permit rate, Word In Black reports.",
-   "source": "Word In Black",
-   "date": "Dec 17",
-   "url": "https://wordinblack.com/2026/12/pollution-from-elon-musks-data-center-can-be-seen-from-space/",
+   "title": "Black Americans live near 54% more Flock surveillance cameras, analysis finds",
+   "dek": "A Washington Post analysis of about 130,000 camera sites found the gap shrinks to about 40% in places with similar crime rates. It cannot show why each camera was placed.",
+   "source": "TheGrio",
+   "date": "Dec 23",
+   "url": "https://thegrio.com/2026/12/23/black-americans-flock-cameras-racial-disparities-2/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1775519520461-6b6e068d9250?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Eric Stoynov / Unsplash",
-    "link": "https://unsplash.com/photos/two-server-racks-filled-with-electronic-components-and-wires-k27hkqXuveo"
+    "url": "https://images.unsplash.com/photo-1761489798109-b29c9f8318c9?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Sebastien Devocelle / Unsplash",
+    "link": "https://unsplash.com/photos/security-camera-on-a-pole-with-building-in-background-fMK9oNanfWs"
    }
   },
   {
@@ -240,16 +239,16 @@
   },
   {
    "sec": 9,
-   "state": "TX",
-   "title": "Marathoner Sharada Maddox brings a one-mile street race to Houston's Third Ward",
-   "dek": "The first Third Ward Mile finished at Emancipation Park on Nov. 28. Donations went to birthFUND, a maternal health nonprofit.",
-   "source": "Houston Defender",
-   "date": "Dec 9",
-   "url": "https://defendernetwork.com/people/dn-news-profiles/marathoner-sharada-maddox-brings-third-ward-mile-to-houston/",
+   "state": "MI",
+   "title": "Black to the Land Coalition builds an outdoor legacy across Michigan",
+   "dek": "The Detroit group runs hikes, paddling, hunting camps and a Rouge Park maple syrup project. It says federal grant cuts cost it about $300,000 in expected funding.",
+   "source": "Michigan Chronicle",
+   "date": "Dec 23",
+   "url": "https://michiganchronicle.com/reclaiming-our-relationship-with-the-land-black-to-the-land-coalition-is-building-a-new-outdoor-legacy-in-michigan/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1760114852767-517ab9bb4d89?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Sincerely Media / Unsplash",
-    "link": "https://unsplash.com/photos/running-track-lanes-numbered-five-and-four-25ZNUrsebKo"
+    "url": "https://images.unsplash.com/photo-1695564395219-86b6fdfa59f7?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Niki Clark / Unsplash",
+    "link": "https://unsplash.com/photos/a-path-in-the-middle-of-a-forest-with-lots-of-trees-S6XFSaNCMUc"
    }
   },
   {
@@ -282,15 +281,15 @@
   },
   {
    "sec": 10,
-   "title": "Lawsuits seek billions owed to Black land-grant colleges",
-   "dek": "Suits say Maryland underfunded UMES by $6 billion and Missouri shorted Lincoln University by $361 million. A 2023 federal review found 16 states owed 1890 schools over $12 billion, Capital B reports.",
+   "title": "HBCU Honors salutes Ruth E. Carter, 2 Chainz and UNCF's Michael Lomax",
+   "dek": "The fourth annual show, hosted by Roy Wood Jr., premiered on BET Dec. 20, with an encore set for New Year's Eve.",
    "source": "Capital B",
-   "date": "Dec 16",
-   "url": "https://capitalbnews.org/1890-initiative-hbcu-land-grant-lawsuits/",
+   "date": "Dec 20",
+   "url": "https://capitalbnews.org/hbcu-honors-2026-bet/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1788122290883-6587385ffb8c?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Bernd Dittrich / Unsplash",
-    "link": "https://unsplash.com/photos/parallel-rows-of-green-crops-f8Yj2_dxZJk"
+    "url": "https://images.unsplash.com/photo-1458639817867-2c9d4c5dcad4?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Kto.to. Radek / Unsplash",
+    "link": "https://unsplash.com/photos/empty-arranged-theater-YU6A5I_IjTw"
    }
   },
   {
@@ -588,11 +587,11 @@
   {
    "sec": 0,
    "state": "DC",
-   "title": "Organizer Corey Shaw Jr. picked as D.C.'s interim at-large council member",
-   "dek": "The D.C. Democratic Party chose the Gen Z Empower DC organizer from eight finalists. He serves until the winner of the April 6, 2027 special election is certified, the Informer reports.",
+   "title": "Eleanor Holmes Norton ends 35 years as D.C.'s voice in Congress",
+   "dek": "Her tenure as the District's non-voting delegate ends in early January. Delegate-elect Robert C. White Jr., a former staffer of hers, takes the seat.",
    "source": "The Washington Informer",
-   "date": "Dec 18",
-   "url": "https://www.washingtoninformer.com/corey-shaw-jr-dc-council/"
+   "date": "Dec 22",
+   "url": "https://www.washingtoninformer.com/longtime-legislator-retires-warrior-hill/"
   },
   {
    "sec": 4,
@@ -658,13 +657,13 @@
    "url": "https://theblackwallsttimes.com/2026/12/15/greenwood-trust-evans-fintube-redevelopment/"
   },
   {
-   "sec": 10,
+   "sec": 3,
    "state": "CA",
-   "title": "Black women's group Legacy Ladies gets its name on a Charles R. Drew lobby",
-   "dek": "The university named a lobby for Legacy Ladies, Inc., which gave $50,000 in scholarships to 10 medical students in 2025 and set up an endowed scholarship this year, the Sentinel reports.",
+   "title": "Kwanzaa founder Maulana Karenga reflects on the holiday at 60",
+   "dek": "In a Q&A, Karenga says Kwanzaa is a cultural holiday, not a substitute for Christmas, and is observed by people of many faiths. This year's theme centers sharing good.",
    "source": "Los Angeles Sentinel",
-   "date": "Dec 16",
-   "url": "https://lasentinel.net/a-legacy-of-giving-black-women-invest-in-future-doctors.html"
+   "date": "Dec 23",
+   "url": "https://lasentinel.net/dr-maulana-karenga-creator-of-kwanzaa-shares-insight-and-reflection-on-60th-anniversary-of-the-global-cultural-holiday.html"
   },
   {
    "sec": 1,
@@ -706,16 +705,16 @@
    }
   },
   {
-   "sec": 8,
-   "title": "Unrivaled is giving Black women coaches the head jobs the WNBA hasn't",
-   "dek": "Andscape reports five Black women coach in the 3-on-3 league this season, while none of the WNBA's 15 head coaches is a Black woman. Sources say some WNBA teams blocked assistants from Unrivaled jobs.",
-   "source": "Andscape",
-   "date": "Dec 17",
-   "url": "https://andscape.com/features/unrivaled-womens-basketball-coaches-nola-henry-wnba-black-women/",
+   "sec": 6,
+   "title": "Black Americans live near 54% more Flock surveillance cameras, analysis finds",
+   "dek": "A Washington Post analysis of about 130,000 camera sites found the gap shrinks to about 40% in places with similar crime rates. It cannot show why each camera was placed.",
+   "source": "TheGrio",
+   "date": "Dec 23",
+   "url": "https://thegrio.com/2026/12/23/black-americans-flock-cameras-racial-disparities-2/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1559369064-c4d65141e408?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Patrick Schöpflin / Unsplash",
-    "link": "https://unsplash.com/photos/basketball-court-hEQpoeUuJXA"
+    "url": "https://images.unsplash.com/photo-1761489798109-b29c9f8318c9?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Sebastien Devocelle / Unsplash",
+    "link": "https://unsplash.com/photos/security-camera-on-a-pole-with-building-in-background-fMK9oNanfWs"
    }
   },
   {
