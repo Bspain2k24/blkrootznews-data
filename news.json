@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24",
- "lead": 12,
+ "updated": "2026-12-25",
+ "lead": 1,
  "stories": [
   {
    "sec": 0,
@@ -42,16 +42,11 @@
   {
    "sec": 1,
    "state": "TN",
-   "title": "A P-Valley actor is growing fresh food for his Memphis neighbors",
-   "dek": "Bertram Williams Jr., who plays Woody on Starz's P-Valley, runs a front-yard garden called Hood Homestead and school gardens; Capital B cites about 32% of Memphians living in a food desert.",
-   "source": "Capital B",
-   "date": "Dec 17",
-   "url": "https://capitalbnews.org/p-valley-woody-bertram-williams-jr-memphis-farmer/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1507484467459-0c01be16726e?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Markus Spiske / Unsplash",
-    "link": "https://unsplash.com/photos/green-and-red-plant-Yy-dHQP-Ax0"
-   }
+   "title": "Memphis man freed after nearly 20 years for a murder he didn't commit",
+   "dek": "Shelby County Judge Javier Bailey II exonerated Andrew Hayes on Dec. 18. Word In Black reports Hayes falsely confessed after a 27-hour interrogation in the 2007 case.",
+   "source": "Word In Black",
+   "date": "Dec 24",
+   "url": "https://wordinblack.com/2026/12/the-judge-prayed-andrew-hayes-kept-the-faith-now-hes-free/"
   },
   {
    "sec": 2,
@@ -99,7 +94,12 @@
    "dek": "Ahead of the Dec. 29 day for cooperative economics, the Informer talks with WANDA founder Tambra Raye Stevenson, who says food helps communities build wealth and preserve culture.",
    "source": "The Washington Informer",
    "date": "Dec 22",
-   "url": "https://www.washingtoninformer.com/washington-region-supports-black-businesses/"
+   "url": "https://www.washingtoninformer.com/washington-region-supports-black-businesses/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1765480953875-a7338f896e91?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Lumin Osity / Unsplash",
+    "link": "https://unsplash.com/photos/baskets-of-fresh-vegetables-and-fruits-at-market-GPxxXAbzsXU"
+   }
   },
   {
    "sec": 4,
@@ -294,16 +294,12 @@
   },
   {
    "sec": 11,
-   "title": "New permitting law could weaken tools against environmental racism, critics say",
-   "dek": "Capital B reports the law signed Dec. 3 narrows parts of NEPA and other rules. The NAACP and others warn of harm to Black communities; the National Urban League backs it.",
-   "source": "Capital B",
-   "date": "Dec 10",
-   "url": "https://capitalbnews.org/trump-baaja-black-communities-environmental-justice/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1757266706012-9dcf5e1626c8?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Jakub Żerdzicki / Unsplash",
-    "link": "https://unsplash.com/photos/industrial-complex-with-smokestacks-near-a-body-of-water-egxP7rjwbZc"
-   }
+   "state": "TN",
+   "title": "MIT team uses a NASA satellite to track pollution near xAI's Memphis data center",
+   "dek": "Researchers estimate the Colossus 2 site emits about 1,900 pounds of nitrogen oxides an hour, nearly 19 times its permit, Word In Black reports; the article gives few method details.",
+   "source": "Word In Black",
+   "date": "Dec 17",
+   "url": "https://wordinblack.com/2026/12/pollution-from-elon-musks-data-center-can-be-seen-from-space/"
   },
   {
    "sec": 11,
@@ -603,31 +599,31 @@
    "url": "https://www.phillytrib.com/news/local_news/report-finds-racial-disparities-in-drug-testing-of-philadelphia-mothers/article_80667e69-e6ea-4121-9967-73213e932d77.html"
   },
   {
-   "sec": 18,
-   "state": "AL",
-   "title": "Birmingham names educator and hip-hop artist Thed Weller its poet laureate",
-   "dek": "Weller, whose given name is Al Elliott, teaches elementary school and succeeds Salaam Green for 2027-28. He plans youth mentoring, workshops and neighborhood showcases.",
-   "source": "The Birmingham Times",
-   "date": "Dec 16",
-   "url": "https://www.birminghamtimes.com/2026/12/artist-and-educator-thed-weller-named-city-of-birmingham-poet-laureate-for-2027-28/"
+   "sec": 1,
+   "state": "NC",
+   "title": "Two months in, Charlotte's teen curfew divides residents",
+   "dek": "The pilot ordinance bars minors from public places from 10 p.m. to 6 a.m. without an adult. It runs through Aug. 31 while police gather data, The Charlotte Post reports.",
+   "source": "The Charlotte Post",
+   "date": "Dec 24",
+   "url": "https://www.thecharlottepost.com/news/2026/12/24/local-state/charlotte-teen-curfew-draws-mixed-reaction-two-months-in/"
   },
   {
-   "sec": 5,
-   "state": "TN",
-   "title": "Civil rights museum's free King Day revisits the Poor People's Campaign",
-   "dek": "The Memphis museum hosts a day of service Jan. 18 with youth programs, food and blood drives, and a new exhibit marking the campaign's 60th anniversary, the Tri-State Defender reports.",
-   "source": "Tri-State Defender",
-   "date": "Dec 17",
-   "url": "https://tri-statedefender.com/national-civil-rights-museums-king-day-2027-revisits-poor-peoples-campaign/12/17/"
+   "sec": 10,
+   "state": "GA",
+   "title": "Six Clayton County students split $4,750 in a youth reading contest",
+   "dek": "Students read and wrote essays for six hours at the WeNeed2Read competition in Jonesboro on Dec. 19; V-103's Greg Street and attorney Gary Martin Hays presented the prizes.",
+   "source": "Atlanta Daily World",
+   "date": "Dec 22",
+   "url": "https://atlantadailyworld.com/2026/12/22/six-students-win-4750-in-cash-prizes-at-greg-street-and-gary-martin-hays-weneed2read-youth-literacy-competition/"
   },
   {
-   "sec": 13,
-   "state": "MI",
-   "title": "Black developers break ground on two Detroit housing projects worth $56 million",
-   "dek": "North End Landing will bring about 177 apartments, 96 of them for seniors, plus eight townhomes. A Corktown project adds 21 apartments, 30% of them affordable.",
-   "source": "Michigan Chronicle",
-   "date": "Dec 16",
-   "url": "https://michiganchronicle.com/black-developers-break-ground-on-two-new-projects-totaling-56m-for-affordable-senior-housing-in-detroit/"
+   "sec": 4,
+   "state": "MO",
+   "title": "A North St. Louis pharmacist wins $300,000 to fight pharmacy deserts",
+   "dek": "Dr. Marcus Howard of COUNSELMEDS, named a Patterson Fellow, plans to expand free prescription delivery into rural Missouri and Kansas, The St. Louis American reports.",
+   "source": "The St. Louis American",
+   "date": "Dec 23",
+   "url": "https://www.stlamerican.com/your-health-matters/st-louis-entrepreneur-targets-pharmacy-deserts/"
   },
   {
    "sec": 1,
@@ -639,13 +635,13 @@
    "url": "https://chicagodefender.com/grow-greater-englewood-to-break-ground-on-ujima-hive-a-new-resiliency-hub-designed-to-serve-chicagos-south-side/"
   },
   {
-   "sec": 8,
+   "sec": 0,
    "state": "TX",
-   "title": "Texas Southern hires Mike Minter as its head football coach",
-   "dek": "The former Carolina Panthers defensive back coached Campbell University for 11 seasons. He replaces Cris Dishman, who had one winning season in three years.",
+   "title": "Houston organizers press newly elected leaders after the midterms",
+   "dek": "Groups including Black TOP rallied at Tranquility Park for voting rights, policing reform and limits on ICE activity, the Houston Defender reports.",
    "source": "Houston Defender",
-   "date": "Dec 16",
-   "url": "https://defendernetwork.com/sports/college-sports/mike-minter-texas-southern/"
+   "date": "Dec 24",
+   "url": "https://defendernetwork.com/news/local-state/texas-organizers-demand-policy-reform/"
   },
   {
    "sec": 1,
@@ -666,13 +662,13 @@
    "url": "https://lasentinel.net/dr-maulana-karenga-creator-of-kwanzaa-shares-insight-and-reflection-on-60th-anniversary-of-the-global-cultural-holiday.html"
   },
   {
-   "sec": 1,
+   "sec": 0,
    "state": "WA",
-   "title": "Africatown marks 10 years of protecting Black land ownership in Seattle",
-   "dek": "The community land trust's projects include Africatown Plaza, with 126 affordable homes. CEO K. Wyking Garrett announced a $500,000 year-end campaign at the Dec. 10 event.",
+   "title": "Seattle City Attorney Erika Evans looks back on her first year",
+   "dek": "Evans says much of her work went to a backlog of about 5,000 misdemeanor cases; she launched Connection Court in October to steer low-level cases to services, The Seattle Medium reports.",
    "source": "The Seattle Medium",
-   "date": "Dec 16",
-   "url": "https://seattlemedium.com/africatown-celebrates-10-years-of-preserving-black-ownership-and-culture-in-seattles-central-district/"
+   "date": "Dec 23",
+   "url": "https://seattlemedium.com/erika-evans-reflects-on-her-first-year-as-seattle-city-attorney/"
   }
  ],
  "weekly": [
