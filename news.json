@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "lead": 20,
  "stories": [
   {
@@ -23,7 +23,12 @@
    "dek": "After a City Hall meeting on anti-Black racism and job, school and health gaps, the mayor committed to regular sessions. Word In Black notes the readout listed no new spending or deadlines.",
    "source": "Word In Black",
    "date": "Dec 24",
-   "url": "https://wordinblack.com/2026/12/mamdani-courts-black-new-yorkers-as-racial-tensions-simmer/"
+   "url": "https://wordinblack.com/2026/12/mamdani-courts-black-new-yorkers-as-racial-tensions-simmer/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1604509082195-1d60a05fbe1e?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Ronny Rondon / Unsplash",
+    "link": "https://unsplash.com/photos/green-tree-in-front-of-brown-concrete-building-mMlpDj0yZn4"
+   }
   },
   {
    "sec": 1,
@@ -58,16 +63,11 @@
   },
   {
    "sec": 2,
-   "title": "Nike ends its nearly 20-year partnership with Kevin Durant",
-   "dek": "Nike told ESPN Durant is no longer a Nike athlete, effective immediately. TheGrio, citing reports, ties the split to his investment in the new Futures Basketball League for top youth players.",
+   "title": "Don Coleman, ex-NFL linebacker who founded GlobalHue, dies at 74",
+   "dek": "He started his ad agency alone in 1988 and built GlobalHue, which by 2009 handled advertising for the whole Jeep brand. His family confirmed his death in West Tennessee, TheGrio reports.",
    "source": "TheGrio",
-   "date": "Dec 21",
-   "url": "https://thegrio.com/2026/12/21/kevin-durant-lifetime-nike-contract-terminated/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1769200181741-96cd4739f8c1?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Piyanshu Sharma / Unsplash",
-    "link": "https://unsplash.com/photos/a-worn-basketball-hoop-against-a-cloudy-sky-kqYzyZwKHqw"
-   }
+   "date": "Dec 26",
+   "url": "https://thegrio.com/2026/12/26/don-coleman-globalhue-founder-dies-at-74/"
   },
   {
    "sec": 3,
@@ -180,16 +180,11 @@
   },
   {
    "sec": 7,
-   "title": "Kai Cenat signs a multiyear Amazon deal spanning Twitch and Prime Video",
-   "dek": "Some big events will stream on Twitch and Prime Video a week before YouTube, and Amazon MGM gets a first look at his projects. Amazon disputes a reported $125M value, Black Enterprise reports.",
-   "source": "Black Enterprise",
-   "date": "Dec 14",
-   "url": "https://www.blackenterprise.com/kai-cenat-125-million-amazon-deal-twitch-prime-video/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1632318901408-b9322722abac?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Thomas De Braekeleer / Unsplash",
-    "link": "https://unsplash.com/photos/a-computer-desk-with-two-monitors-and-a-microphone-Mr21-mhS5eE"
-   }
+   "title": "Travis Scott drops a video for his GTA VI soundtrack song",
+   "dek": "The clip for his track on the deluxe Grand Theft Auto VI: The Album features Manni L. Perez, who voices Lucia. The song plays in a Chapter 1 story mission, Rolling Out reports.",
+   "source": "Rolling Out",
+   "date": "Dec 23",
+   "url": "https://rollingout.com/2026/12/23/travis-scott-gta-6-burn-this-shit-down/"
   },
   {
    "sec": 7,
@@ -265,7 +260,12 @@
    "dek": "The IGNITE HBCU Excellence Act rode in a college sports bill the Senate passed 71-27 on Dec. 20. It adds campus and research grants and awaits the president's signature, Black Enterprise reports.",
    "source": "Black Enterprise",
    "date": "Dec 24",
-   "url": "https://www.blackenterprise.com/congress-passes-223m-hbcus-debt-relief-bill/"
+   "url": "https://www.blackenterprise.com/congress-passes-223m-hbcus-debt-relief-bill/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1640928714827-5fb1a94df2e2?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Nathan Dumlao / Unsplash",
+    "link": "https://unsplash.com/photos/a-large-red-brick-building-with-a-clock-tower-cLmo6VtB7Vc"
+   }
   },
   {
    "sec": 10,
@@ -322,28 +322,25 @@
   },
   {
    "sec": 12,
-   "title": "Usher's New Look and Big Sean's foundation put $5M into music jobs for youth",
-   "dek": "Paid internships, training and entry-level jobs in music and live events start in Atlanta, Detroit and Los Angeles for ages 14 to 24, Rolling Out reports. Applications have not opened yet.",
+   "state": "NY",
+   "title": "Queensbridge rapper Tragedy Khadafi dies at 55",
+   "dek": "Havoc of Mobb Deep and friend Dread Archie Jr. confirmed the death Dec. 22; no cause was given. Mayor Zohran Mamdani honored his influence on the Queensbridge sound, Rolling Out reports.",
    "source": "Rolling Out",
-   "date": "Dec 17",
-   "url": "https://rollingout.com/2026/12/17/usher-big-sean-5m-youth-who-qualifies/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1734383129264-9aa632340cd1?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Caroline Eymond Laritaz / Unsplash",
-    "link": "https://unsplash.com/photos/a-sound-mixing-console-in-a-recording-studio-1x7KZ4I7ZvM"
-   }
+   "date": "Dec 23",
+   "url": "https://rollingout.com/2026/12/23/mamdani-honors-late-rapper-khadafi/"
   },
   {
    "sec": 13,
-   "title": "White House panel takes up mortgage claims against Fed Governor Lisa Cook",
-   "dek": "The hearing was set for Dec. 14. Cook denies intent to defraud and has not been charged; the Supreme Court in June left a block on her firing in place, Rolling Out reports.",
-   "source": "Rolling Out",
-   "date": "Dec 14",
-   "url": "https://rollingout.com/2026/12/14/lisa-cook-hearing-trump-fed-firing/",
+   "state": "NC",
+   "title": "M&F Bank and Optus merge into what they call the largest Black-owned bank",
+   "dek": "The combined Optus Bank has about $1.2 billion in assets, WUNC reports. Durham-based M&F's CEO says it can now lend up to $20 million to one borrower, about double its old limit.",
+   "source": "WUNC",
+   "date": "Dec 16",
+   "url": "https://www.wunc.org/race-class-communities/2026-12-16/durham-m-f-bank-merger-optus-bank-largest-black-owned-bank",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1728825445493-1a6e89164511?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Jakub Żerdzicki / Unsplash",
-    "link": "https://unsplash.com/photos/a-calculator-keychain-and-house-model-on-a-table-R2mMFDpe1eM"
+    "url": "https://images.unsplash.com/photo-1764983255241-3768b4df0c57?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Leo_Visions / Unsplash",
+    "link": "https://unsplash.com/photos/the-bank-of-ornate-classical-columns-and-facade-714uXLBwczM"
    }
   },
   {
@@ -378,7 +375,12 @@
    "dek": "The Tulsa King spinoff, which premiered Dec. 18 on Paramount+, drew 4.8 million viewers worldwide in three days, per Skydance. Blex Media says it's the platform's No. 2 U.S. series launch.",
    "source": "Blex Media",
    "date": "Dec 24",
-   "url": "https://blexmedia.com/frisco-king-scores-paramounts-second-biggest-u-s-series-launch-ever/"
+   "url": "https://blexmedia.com/frisco-king-scores-paramounts-second-biggest-u-s-series-launch-ever/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1647967527244-8716fbadf339?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Connor Home / Unsplash",
+    "link": "https://unsplash.com/photos/a-living-room-with-a-chair-and-a-television-nn378mWMi88"
+   }
   },
   {
    "sec": 15,
@@ -450,30 +452,29 @@
   },
   {
    "sec": 17,
-   "state": "TX",
-   "title": "Houston's Black growers make the case for buying local as grocery prices climb",
-   "dek": "Black-run farms are now under 2% of U.S. farms, the Defender reports, citing decades of USDA discrimination. The USDA also ended a $300 million program for underserved farmers in March.",
-   "source": "Houston Defender",
-   "date": "Dec 15",
-   "url": "https://defendernetwork.com/culture/black-farmers-are-struggling-your-grocery-bill-is-the-proof/",
+   "state": "MD",
+   "title": "A Baltimore club pools big tips for servers at Black-owned restaurants",
+   "dek": "Realtor Denise Stokes's group of Black women friends pays for their meals, then hands one server a shared cash tip. Its fifth gathering was at Avenue Kitchen & Bar, Word In Black reports.",
+   "source": "Word In Black",
+   "date": "Dec 25",
+   "url": "https://wordinblack.com/2026/12/how-baltimores-big-tippers-club-supports-black-owned-restaurants-and-servers/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1632776350300-11016768b521?auto=format&fit=crop&w=1200&q=80",
-    "credit": "mk. s / Unsplash",
-    "link": "https://unsplash.com/photos/a-variety-of-vegetables-are-displayed-in-wooden-crates-tHHFiw6GNEU"
+    "url": "https://images.unsplash.com/photo-1691484946190-a5d5595fbcea?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Dan Rooney / Unsplash",
+    "link": "https://unsplash.com/photos/a-plate-of-food-on-a-wooden-table-vpcdZ6swXyw"
    }
   },
   {
    "sec": 18,
-   "state": "GA",
-   "title": "Kennedy Ryan returns to Skyland with a fourth novel in November 2027",
-   "dek": "The untitled book continues her Atlanta-set romance series about Black women, once thought to end with Can't Get Enough. TheGrio says TV work pushed it back from August.",
-   "source": "TheGrio",
-   "date": "Dec 17",
-   "url": "https://thegrio.com/2026/12/17/kennedy-ryan-skyland-new-book-2027/",
+   "title": "New book Black Farm Boys revives the lost history of the New Farmers of America",
+   "dek": "Historian Bobby J. Smith II traces the Black youth farm group, founded in 1935 and over 55,000 strong, which he says the FFA pushed out before it dissolved by 1965, Capital B reports.",
+   "source": "Capital B",
+   "date": "Dec 22",
+   "url": "https://capitalbnews.org/new-farmers-of-america-black-farm-boys/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1686161238569-f32e92b6c363?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Kelsy Gagnebin / Unsplash",
-    "link": "https://unsplash.com/photos/a-stack-of-books-sitting-on-top-of-a-table-jcD8lXN27Xs"
+    "url": "https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Dan Meyers / Unsplash",
+    "link": "https://unsplash.com/photos/rows-of-green-crops-in-field-at-sunset-IQVFVH0ajag"
    }
   },
   {
@@ -632,13 +633,13 @@
    "url": "https://defendernetwork.com/news/local-state/texas-organizers-demand-policy-reform/"
   },
   {
-   "sec": 1,
-   "state": "OK",
-   "title": "Tulsa's Greenwood Trust moves to take over land at the Evans-Fintube site",
-   "dek": "The mayor signed a letter of intent to transfer the site's southern half. The trust aims to build $105 million in assets but did not say how much it has raised.",
-   "source": "The Black Wall Street Times",
-   "date": "Dec 15",
-   "url": "https://theblackwallsttimes.com/2026/12/15/greenwood-trust-evans-fintube-redevelopment/"
+   "sec": 10,
+   "state": "TX",
+   "title": "Dallas ISD trustee blames state funding for South Dallas school closures",
+   "dek": "Byron Sanders says recapture payments pushed the deficit past $150 million as six campuses consolidate, and he asks lawmakers for $1,500 more per student, Dallas Weekly reports.",
+   "source": "Dallas Weekly",
+   "date": "Dec 22",
+   "url": "https://dallasweekly.com/2026/12/texas-public-education-funding/"
   },
   {
    "sec": 3,
@@ -688,7 +689,12 @@
    "dek": "The IGNITE HBCU Excellence Act rode in a college sports bill the Senate passed 71-27 on Dec. 20. It adds campus and research grants and awaits the president's signature, Black Enterprise reports.",
    "source": "Black Enterprise",
    "date": "Dec 24",
-   "url": "https://www.blackenterprise.com/congress-passes-223m-hbcus-debt-relief-bill/"
+   "url": "https://www.blackenterprise.com/congress-passes-223m-hbcus-debt-relief-bill/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1640928714827-5fb1a94df2e2?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Nathan Dumlao / Unsplash",
+    "link": "https://unsplash.com/photos/a-large-red-brick-building-with-a-clock-tower-cLmo6VtB7Vc"
+   }
   },
   {
    "sec": 2,
