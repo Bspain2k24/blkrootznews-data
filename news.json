@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "lead": 20,
  "stories": [
   {
@@ -184,7 +184,12 @@
    "dek": "The clip for his track on the deluxe Grand Theft Auto VI: The Album features Manni L. Perez, who voices Lucia. The song plays in a Chapter 1 story mission, Rolling Out reports.",
    "source": "Rolling Out",
    "date": "Dec 23",
-   "url": "https://rollingout.com/2026/12/23/travis-scott-gta-6-burn-this-shit-down/"
+   "url": "https://rollingout.com/2026/12/23/travis-scott-gta-6-burn-this-shit-down/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1642984061426-642d8ac2d088?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Robert Torres / Unsplash",
+    "link": "https://unsplash.com/photos/a-close-up-of-a-video-game-controller-on-a-table-EY_0bGQDfW4"
+   }
   },
   {
    "sec": 7,
@@ -269,15 +274,16 @@
   },
   {
    "sec": 10,
-   "title": "HBCU Honors salutes Ruth E. Carter, 2 Chainz and UNCF's Michael Lomax",
-   "dek": "The fourth annual show, hosted by Roy Wood Jr., premiered on BET Dec. 20, with an encore set for New Year's Eve.",
-   "source": "Capital B",
-   "date": "Dec 20",
-   "url": "https://capitalbnews.org/hbcu-honors-2026-bet/",
+   "state": "GA",
+   "title": "T.I. and Tiny teach Clark Atlanta students the business of a holiday album",
+   "dek": "In the HBCU's Business of Music course, students played label execs, studied the couple's A Harris Family Christmas and picked \"Whole Lotta\" and \"Hurry Up\" as likely singles, Black Enterprise reports.",
+   "source": "Black Enterprise",
+   "date": "Dec 22",
+   "url": "https://www.blackenterprise.com/t-i-tiny-clark-atlanta-students-music-business/",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1458639817867-2c9d4c5dcad4?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Kto.to. Radek / Unsplash",
-    "link": "https://unsplash.com/photos/empty-arranged-theater-YU6A5I_IjTw"
+    "url": "https://images.unsplash.com/photo-1781865202629-c0ab5921973b?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Mustafa Sheikhmouss / Unsplash",
+    "link": "https://unsplash.com/photos/recording-studio-with-monitors-mixing-console-and-on-air-sign-RRVyc2AyD4I"
    }
   },
   {
@@ -322,12 +328,16 @@
   },
   {
    "sec": 12,
-   "state": "NY",
-   "title": "Queensbridge rapper Tragedy Khadafi dies at 55",
-   "dek": "Havoc of Mobb Deep and friend Dread Archie Jr. confirmed the death Dec. 22; no cause was given. Mayor Zohran Mamdani honored his influence on the Queensbridge sound, Rolling Out reports.",
-   "source": "Rolling Out",
-   "date": "Dec 23",
-   "url": "https://rollingout.com/2026/12/23/mamdani-honors-late-rapper-khadafi/"
+   "title": "Frank Ocean shares a new song, but only on Instagram",
+   "dek": "The untitled, mostly acoustic track, which fans call \"My Letter,\" runs just under six minutes over footage of him driving. It was not on streaming services as of Sunday morning, TheGrio reports.",
+   "source": "TheGrio",
+   "date": "Dec 27",
+   "url": "https://thegrio.com/2026/12/27/frank-ocean-new-song-instagram-taylor-russell/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1759080896888-8e737ebd1e68?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Skye Goosney / Unsplash",
+    "link": "https://unsplash.com/photos/close-up-of-a-guitar-fretboard-and-strings-AP3A8vVTbKI"
+   }
   },
   {
    "sec": 13,
@@ -579,13 +589,13 @@
    "url": "https://www.washingtoninformer.com/longtime-legislator-retires-warrior-hill/"
   },
   {
-   "sec": 1,
+   "sec": 3,
    "state": "PA",
-   "title": "Black Philly neighborhoods wait longer for emergency response",
-   "dek": "Citing a 2022 City Controller report, the Tribune says the mostly Black 35th District averaged about 40 minutes versus 13 in the 5th. Newer district data has not been released.",
+   "title": "Philadelphia marks Kwanzaa's 60th with events across the region",
+   "dek": "The city's official kinara stands at City Hall for a third year, and events run through Jan. 1 at libraries, Mother Bethel AME Church and the Penn Museum, The Philadelphia Tribune reports.",
    "source": "The Philadelphia Tribune",
-   "date": "Dec 20",
-   "url": "https://www.phillytrib.com/news/local_news/many-black-areas-in-philly-wait-longer-for-emergency-response-heres-how-city-officials-responded/article_736258f2-7fee-4da8-a8bc-067e40a10b38.html"
+   "date": "Dec 26",
+   "url": "https://www.phillytrib.com/news/local_news/greater-philadelphia-region-marks-kwanzaas-60th-anniversary-observance/article_42b38664-9c39-4c1a-a051-dac9d2756c51.html"
   },
   {
    "sec": 1,
