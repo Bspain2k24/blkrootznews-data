@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28",
- "lead": 20,
+ "updated": "2026-12-29",
+ "lead": 8,
  "stories": [
   {
    "sec": 0,
@@ -32,12 +32,17 @@
   },
   {
    "sec": 1,
-   "state": "NY",
-   "title": "Buffalo Tops gunman convicted on federal hate crime charges",
-   "dek": "A federal jury found Payton Gendron guilty of killing 10 Black people at a Buffalo Tops market in May 2022. The same jury returns early next year to weigh the death penalty, Rolling Out reports.",
-   "source": "Rolling Out",
-   "date": "Dec 21",
-   "url": "https://rollingout.com/2026/12/21/payton-gendron-buffalo-hate-crimes/"
+   "state": "SC",
+   "title": "MacKenzie Scott gives $4.5 million to South Carolina's Penn Center",
+   "dek": "The unrestricted gift to the St. Helena Island center for Gullah Geechee heritage follows $2 million in 2021, Black Enterprise reports. Its director expects some to cut debt.",
+   "source": "Black Enterprise",
+   "date": "Dec 28",
+   "url": "https://www.blackenterprise.com/mackenzie-scott-gives-4-5m-to-preserve-gullah-geechee-heritage/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1764389973311-ea998e64ac3f?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Samantha Fortney / Unsplash",
+    "link": "https://unsplash.com/photos/ancient-oak-trees-draped-with-spanish-moss-SNm0hBWH_-k"
+   }
   },
   {
    "sec": 1,
@@ -97,16 +102,11 @@
   },
   {
    "sec": 4,
-   "title": "Black-owned birth centers are closing even as demand for care grows",
-   "dek": "Capital B counted about 30 Black-owned birth centers in the U.S. and found at least a fifth have closed since 2024, with operators citing low insurance payments and costly licensing rules.",
-   "source": "Capital B",
-   "date": "Dec 21",
-   "url": "https://capitalbnews.org/black-birth-centers-maternal-health/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1681934518600-537956d6efee?auto=format&fit=crop&w=1200&q=80",
-    "credit": "SHIMO yann / Unsplash",
-    "link": "https://unsplash.com/photos/a-pregnant-woman-in-a-dress-standing-in-a-field-zbJUJIVGVQM"
-   }
+   "title": "Measles cases top 9,200 as experts work to win back Black families' trust",
+   "dek": "Citing CDC data, Word In Black reports 9,210 cases this year. Stanford epidemiologist Michelle Williams says trusted local messengers can help close a vaccine-trust gap.",
+   "source": "Word In Black",
+   "date": "Dec 25",
+   "url": "https://wordinblack.com/2026/12/measles-is-back-can-public-health-win-back-black-families/"
   },
   {
    "sec": 4,
@@ -167,15 +167,16 @@
   },
   {
    "sec": 6,
-   "title": "Spelman wins an HBCU hackathon built on AI \"vibe coding\"",
-   "dek": "About 150 students from 38 HBCUs had six hours to build prototypes at the Toyota-hosted challenge. Spelman's inventory tool Hoju beat Delaware State and Xavier of Louisiana, Black Enterprise reports.",
-   "source": "Black Enterprise",
-   "date": "Dec 21",
-   "url": "https://www.blackenterprise.com/spelman-college-hackathon-tech-innovation-challenge/",
+   "state": "LA",
+   "title": "Grambling State students win $10,000 for Aeero, an AI study assistant",
+   "dek": "Four students took the Nexus Technology Cup grand prize in Baton Rouge for a tool that tracks deadlines and coursework. AfroTech says it has 700-plus users on about 50 campuses.",
+   "source": "AfroTech",
+   "date": "Dec 23",
+   "url": "https://afrotech.com/grambling-university-students-win-10k-grand-prize-for-ai-assistant-aeero",
    "photo": {
-    "url": "https://images.unsplash.com/photo-1503252947848-7338d3f92f31?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Nate Grant / Unsplash",
-    "link": "https://unsplash.com/photos/black-and-gray-laptop-displaying-codes-QQ9LainS6tI"
+    "url": "https://images.unsplash.com/photo-1758874573138-f3dd1ed25c7e?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Vitaly Gariev / Unsplash",
+    "link": "https://unsplash.com/photos/hands-typing-on-a-laptop-computer-keyboard-AnB0zwEeuYU"
    }
   },
   {
@@ -685,13 +686,12 @@
    }
   },
   {
-   "sec": 1,
-   "state": "NY",
-   "title": "Buffalo Tops gunman convicted on federal hate crime charges",
-   "dek": "A federal jury found Payton Gendron guilty of killing 10 Black people at a Buffalo Tops market in May 2022. The same jury returns early next year to weigh the death penalty, Rolling Out reports.",
-   "source": "Rolling Out",
-   "date": "Dec 21",
-   "url": "https://rollingout.com/2026/12/21/payton-gendron-buffalo-hate-crimes/"
+   "sec": 4,
+   "title": "Measles cases top 9,200 as experts work to win back Black families' trust",
+   "dek": "Citing CDC data, Word In Black reports 9,210 cases this year. Stanford epidemiologist Michelle Williams says trusted local messengers can help close a vaccine-trust gap.",
+   "source": "Word In Black",
+   "date": "Dec 25",
+   "url": "https://wordinblack.com/2026/12/measles-is-back-can-public-health-win-back-black-families/"
   },
   {
    "sec": 10,
