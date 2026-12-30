@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-30",
- "lead": 8,
+ "lead": 11,
  "stories": [
   {
    "sec": 0,
@@ -29,6 +29,29 @@
     "credit": "Ronny Rondon / Unsplash",
     "link": "https://unsplash.com/photos/green-tree-in-front-of-brown-concrete-building-mMlpDj0yZn4"
    }
+  },
+  {
+   "sec": 0,
+   "state": "GA",
+   "img": "img-klb-inauguration",
+   "alt": "Keisha Lance Bottoms smiles at a clear podium in a pink suit",
+   "credit": "Paras Griffin / Getty Images",
+   "title": "Free tickets to Keisha Lance Bottoms' inauguration go in 19 minutes",
+   "dek": "Every free ticket to her Jan. 12 swearing-in at State Farm Arena was claimed in 19 minutes, and an overflow watch event at the Georgia World Congress Center sold out too, Majic 107.5/97.5 reports.",
+   "source": "Majic 107.5/97.5",
+   "date": "Dec 29",
+   "url": "https://majicatl.com/4750340/keisha-lance-bottoms-inauguration-sold-out/"
+  },
+  {
+   "sec": 0,
+   "img": "img-blm-banner-dc",
+   "alt": "Marchers carry a large Black Lives Matter banner down a city street at dusk",
+   "credit": "Erin Scott / Reuters",
+   "title": "Trump ties Black Lives Matter to his Cuba strike without offering proof",
+   "dek": "Defending U.S. strikes on Havana, the president claimed Cuba had bankrolled Black Lives Matter. AFRO reports he offered no evidence; Cuba's president denied his claims and cut diplomatic ties.",
+   "source": "AFRO",
+   "date": "Dec 29",
+   "url": "https://www.afro.com/international/47th-president-links-black-lives-matter-to-attack-on-cuba-with-no-proof-317b8608"
   },
   {
    "sec": 1,
@@ -109,6 +132,21 @@
    "source": "Black Enterprise",
    "date": "Dec 26",
    "url": "https://www.blackenterprise.com/umoja-pan-africanists-paved-the-way-for-kwanzaa/"
+  },
+  {
+   "sec": 3,
+   "also": [
+    14
+   ],
+   "state": "NY",
+   "img": "img-wire-harlem-shoot",
+   "alt": "Four actors from The Wire pose on a Harlem brownstone stoop during a photo shoot",
+   "credit": "Equator Productions",
+   "title": "The Wire stars say a neighbor called police on their Harlem reunion shoot",
+   "dek": "Julito McCullum, Tristan Mack Wilds, Maestro Harrell and Jermaine Crawford were shooting Variety portraits for season 4's 20th anniversary; police let them keep working, BIN reports.",
+   "source": "Black Information Network",
+   "date": "Dec 29",
+   "url": "https://ohio.binnews.com/content/2026-12-29-the-wire-stars-speak-out-after-woman-calls-police-during-harlem-reunion-shoot/"
   },
   {
    "sec": 4,
