@@ -1,7 +1,22 @@
 {
  "updated": "2026-12-31",
- "lead": 2,
+ "lead": 3,
  "stories": [
+  {
+   "sec": 5,
+   "also": [
+    12,
+    8
+   ],
+   "img": "img-beyonce-jayz-stage",
+   "alt": "Beyoncé in a Yankees T-shirt and Jay-Z in a Yankees cap perform on stage",
+   "credit": "© Backgrid / The Grosby Group",
+   "title": "Beyoncé is reportedly set to join Jay-Z at the Super Bowl LXI halftime show",
+   "dek": "Entertainment Tonight reports she will join her husband's Feb. 14 set at SoFi Stadium, which would be her third halftime show. The NFL and the couple haven't confirmed it.",
+   "source": "AFRO",
+   "date": "Dec 16",
+   "url": "https://www.afro.com/arts-entertainment/report-beyonc-set-to-join-husband-jay-z-for-super-bowl-lxi-halftime-show-2fc5ab54"
+  },
   {
    "sec": 0,
    "state": "GA",
