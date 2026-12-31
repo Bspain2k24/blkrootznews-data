@@ -1,12 +1,25 @@
 {
  "updated": "2026-12-31",
- "lead": 1,
+ "lead": 2,
  "stories": [
   {
    "sec": 0,
    "state": "GA",
    "pin": true,
    "top": true,
+   "img": "img-klb-inauguration",
+   "alt": "Keisha Lance Bottoms smiles at a clear podium in a pink suit",
+   "credit": "Courtesy of Keisha Lance Bottoms on Instagram",
+   "title": "Tickets to Keisha Lance Bottoms' inauguration as Georgia governor sell out in 19 minutes",
+   "dek": "Every free ticket to her Jan. 12 swearing-in at State Farm Arena was claimed in 19 minutes, and an overflow watch event at the Georgia World Congress Center filled up too. She will be the first Black woman to serve as a U.S. governor.",
+   "source": "ESSENCE",
+   "date": "Dec 29",
+   "url": "https://www.essence.com/news/keisha-lance-bottoms-gubernatorial-inauguration-tickets-sell-out-in-19-minutes"
+  },
+  {
+   "sec": 0,
+   "state": "GA",
+   "pin": true,
    "img": "img-abrams-14th",
    "alt": "Stacey Abrams speaks into a microphone on a panel with Birmingham Mayor Randall Woodfin and the film's producers after an Atlanta screening of 14th",
    "credit": "Noah Washington for The Atlanta Voice",
@@ -506,16 +519,14 @@
    "also": [
     10
    ],
+   "img": "img-black-farm-boys",
+   "alt": "Historian Bobby J. Smith II beside the cover of his book Black Farm Boys: The Untold Story of the New Farmers of America",
+   "credit": "Bobby J. Smith II photo by Michelle Hassel; book cover courtesy of Bobby J. Smith II",
    "title": "New book Black Farm Boys revives the lost history of the New Farmers of America",
    "dek": "Historian Bobby J. Smith II traces the Black youth farm group, founded in 1935 and over 55,000 strong, which he says the FFA pushed out before it dissolved by 1965, Capital B reports.",
    "source": "Capital B",
    "date": "Dec 22",
-   "url": "https://capitalbnews.org/new-farmers-of-america-black-farm-boys/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Dan Meyers / Unsplash",
-    "link": "https://unsplash.com/photos/rows-of-green-crops-in-field-at-sunset-IQVFVH0ajag"
-   }
+   "url": "https://capitalbnews.org/new-farmers-of-america-black-farm-boys/"
   },
   {
    "sec": 18,
@@ -537,6 +548,9 @@
   {
    "sec": 0,
    "q": true,
+   "img": "img-rashaun-kemp-group",
+   "alt": "Sen. Jon Ossoff, Sen. RaShaun Kemp, Keisha Lance Bottoms and Dr. Ken Kemp pose in front of U.S. and Georgia flags",
+   "credit": "@rashaunforgeorgia on Instagram via GAYE Magazine",
    "state": "GA",
    "title": "Bottoms names RaShaun Kemp, first openly gay Black Ga. legislator, a floor leader",
    "dek": "Gov.-elect Keisha Lance Bottoms picked the Atlanta Democrat as one of eight floor leaders to move her agenda, including Medicaid and pre-K expansion, GAYE Magazine reports.",
@@ -636,18 +650,6 @@
    "source": "The Charlotte Post",
    "date": "Dec 24",
    "url": "https://www.thecharlottepost.com/news/2026/12/24/local-state/charlotte-teen-curfew-draws-mixed-reaction-two-months-in/"
-  },
-  {
-   "sec": 0,
-   "state": "GA",
-   "img": "img-klb-inauguration",
-   "alt": "Keisha Lance Bottoms smiles at a clear podium in a pink suit",
-   "credit": "Paras Griffin / Getty Images",
-   "title": "Free tickets to Keisha Lance Bottoms' inauguration go in 19 minutes",
-   "dek": "Every free ticket to her Jan. 12 swearing-in at State Farm Arena was claimed in 19 minutes, and an overflow watch event at the Georgia World Congress Center sold out too, Majic 107.5/97.5 reports.",
-   "source": "Majic 107.5/97.5",
-   "date": "Dec 29",
-   "url": "https://majicatl.com/4750340/keisha-lance-bottoms-inauguration-sold-out/"
   },
   {
    "sec": 2,
@@ -1230,17 +1232,15 @@
   },
   {
    "sec": 18,
+   "img": "img-kennedy-ryan",
+   "alt": "Author Kennedy Ryan smiles in front of a wall of pink flowers",
+   "credit": "Courtesy of Kennedy Ryan",
    "state": "GA",
    "title": "Kennedy Ryan returns to Skyland with a fourth novel in November 2027",
    "dek": "The untitled book continues her Atlanta-set romance series about Black women, once thought to end with Can't Get Enough. TheGrio says TV work pushed it back from August.",
    "source": "TheGrio",
    "date": "Dec 17",
-   "url": "https://thegrio.com/2026/12/17/kennedy-ryan-skyland-new-book-2027/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1686161238569-f32e92b6c363?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Kelsy Gagnebin / Unsplash",
-    "link": "https://unsplash.com/photos/a-stack-of-books-sitting-on-top-of-a-table-jcD8lXN27Xs"
-   }
+   "url": "https://thegrio.com/2026/12/17/kennedy-ryan-skyland-new-book-2027/"
   },
   {
    "sec": 1,
