@@ -1,22 +1,7 @@
 {
- "updated": "2026-12-31",
- "lead": 3,
+ "updated": "2027-01-01",
+ "lead": 0,
  "stories": [
-  {
-   "sec": 5,
-   "also": [
-    12,
-    8
-   ],
-   "img": "img-beyonce-jayz-stage",
-   "alt": "Beyoncé in a Yankees T-shirt and Jay-Z in a Yankees cap perform on stage",
-   "credit": "© Backgrid / The Grosby Group",
-   "title": "Beyoncé is reportedly set to join Jay-Z at the Super Bowl LXI halftime show",
-   "dek": "Entertainment Tonight reports she will join her husband's Feb. 14 set at SoFi Stadium, which would be her third halftime show. The NFL and the couple haven't confirmed it.",
-   "source": "AFRO",
-   "date": "Dec 16",
-   "url": "https://www.afro.com/arts-entertainment/report-beyonc-set-to-join-husband-jay-z-for-super-bowl-lxi-halftime-show-2fc5ab54"
-  },
   {
    "sec": 0,
    "state": "GA",
@@ -45,17 +30,6 @@
    "url": "https://theatlantavoice.com/politics/stacey-abrams-urges-action-after-atlanta-screening-of-14th-f5dfb63c"
   },
   {
-   "sec": 0,
-   "img": "img-blm-banner-dc",
-   "alt": "Marchers carry a large Black Lives Matter banner down a city street at dusk",
-   "credit": "Erin Scott / Reuters",
-   "title": "Trump ties Black Lives Matter to his Cuba strike without offering proof",
-   "dek": "Defending U.S. strikes on Havana, the president claimed Cuba had bankrolled Black Lives Matter. AFRO reports he offered no evidence; Cuba's president denied his claims and cut diplomatic ties.",
-   "source": "AFRO",
-   "date": "Dec 29",
-   "url": "https://www.afro.com/international/47th-president-links-black-lives-matter-to-attack-on-cuba-with-no-proof-317b8608"
-  },
-  {
    "sec": 1,
    "state": "SC",
    "title": "MacKenzie Scott gives $4.5 million to South Carolina's Penn Center",
@@ -71,27 +45,26 @@
   },
   {
    "sec": 1,
-   "state": "TN",
-   "title": "Memphis man freed after nearly 20 years for a murder he didn't commit",
-   "dek": "Shelby County Judge Javier Bailey II exonerated Andrew Hayes on Dec. 18. Word In Black reports Hayes falsely confessed after a 27-hour interrogation in the 2007 case.",
-   "source": "Word In Black",
-   "date": "Dec 24",
-   "url": "https://wordinblack.com/2026/12/the-judge-prayed-andrew-hayes-kept-the-faith-now-hes-free/"
+   "state": "DC",
+   "title": "Formerly incarcerated Black men in D.C. say housing is the hardest part of reentry",
+   "dek": "Men interviewed by NewsOne's Howard student newsroom say transitional housing is scarce; a 2018 Prison Policy Initiative report found they are nearly 10 times as likely to be homeless.",
+   "source": "NewsOne",
+   "date": "Dec 29",
+   "url": "https://newsone.com/6878796/formerly-incarcerated-black-men-housing/"
   },
   {
    "sec": 2,
-   "also": [
-    8,
-    15
-   ],
-   "img": "img-jaylen-brown-anta",
-   "alt": "Jaylen Brown smiles holding two ANTA basketball sneakers",
-   "credit": "Courtesy of ANTA via PR Newswire Asia",
-   "title": "Jaylen Brown keeps full ownership of 741 in a multiyear ANTA alliance",
-   "dek": "Brown becomes ANTA Basketball's chief innovation officer while keeping his 741 brand and its IP. Rolling Out reports the first products are expected in mid-2027.",
-   "source": "Rolling Out",
-   "date": "Dec 24",
-   "url": "https://rollingout.com/2026/12/24/jaylen-brown-bet-on-himself-and-now-anta/"
+   "state": "DC",
+   "title": "A 71-year-old stylist works to keep her Black-owned salon alive in D.C.'s Shaw",
+   "dek": "Wanda Henderson has run her salon near Howard for 20+ years with a city grant and below-market rent, NewsOne's student newsroom reports; she says her rent recently rose $1,000.",
+   "source": "NewsOne",
+   "date": "Dec 29",
+   "url": "https://newsone.com/6878893/black-hair-salon-dc-neighborhood-gentrification/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1621645539688-b4b6a1c3699d?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Joshua Lawrence / Unsplash",
+    "link": "https://unsplash.com/photos/red-and-white-chair-near-glass-window-cSb1Bm5ZAxk"
+   }
   },
   {
    "sec": 2,
@@ -156,19 +129,17 @@
   },
   {
    "sec": 5,
-   "also": [
-    12,
-    14
-   ],
-   "img": "img-beygood",
-   "alt": "Beyoncé laughs in a white BeyGOOD T-shirt and ripped jeans against a concrete wall, in black and white",
-   "credit": "BeyGOOD.org",
-   "state": "NC",
-   "title": "BeyGOOD gives $50,000 to Charlotte's Black Girls Film Camp",
-   "dek": "The grant from Beyoncé's foundation backs the free teen filmmaking program's 2027 cohort, its seventh year, Blex Media reports. The camp produces 10 teen-directed short films a year.",
-   "source": "Blex Media",
-   "date": "Dec 24",
-   "url": "https://blexmedia.com/beygood-north-star-creative-arts-fund-awards-50000-to-black-girls-film-camp/"
+   "state": "FL",
+   "title": "Miami's African Diaspora art museum gets a former jail as its first permanent home",
+   "dek": "Miami-Dade handed MoCAAD the deed to a closed women's detention center in Overtown. Black Enterprise reports the renovation could take 3 to 5 years at a projected $75 million.",
+   "source": "Black Enterprise",
+   "date": "Dec 29",
+   "url": "https://www.blackenterprise.com/miami-twomens-detention-center-african-diaspora-art-museum/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1742497360062-c5f15b7b5e8d?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Boston Public Library / Unsplash",
+    "link": "https://unsplash.com/photos/an-art-gallery-hallway-displays-several-framed-pictures-vDINU4IV5PQ"
+   }
   },
   {
    "sec": 5,
@@ -213,6 +184,9 @@
   },
   {
    "sec": 6,
+   "also": [
+    12
+   ],
    "title": "PlaqueBoyMax bets on owning his IP as a full-time creator",
    "dek": "The 23-year-old creator, with 7.5 million followers, owns his In The Booth and Song Wars series, launched Five Star Records and says he opposes AI music, AfroTech reports.",
    "source": "AfroTech",
@@ -311,19 +285,12 @@
   },
   {
    "sec": 10,
-   "also": [
-    13
-   ],
-   "title": "Congress passes $223 million in debt relief for six HBCUs",
-   "dek": "The IGNITE HBCU Excellence Act rode in a college sports bill the Senate passed 71-27 on Dec. 20. It adds campus and research grants and awaits the president's signature, Black Enterprise reports.",
-   "source": "Black Enterprise",
-   "date": "Dec 24",
-   "url": "https://www.blackenterprise.com/congress-passes-223m-hbcus-debt-relief-bill/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1640928714827-5fb1a94df2e2?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Nathan Dumlao / Unsplash",
-    "link": "https://unsplash.com/photos/a-large-red-brick-building-with-a-clock-tower-cLmo6VtB7Vc"
-   }
+   "state": "FL",
+   "title": "University of Florida cuts formal ties with its Black alumni association",
+   "dek": "UF ends its affiliation with its Black, Hispanic, Asian and LGBTQ+ alumni groups Jan. 15, citing legal and regulatory changes. The groups say they did not seek the split, TheGrio reports.",
+   "source": "TheGrio",
+   "date": "Dec 30",
+   "url": "https://thegrio.com/2026/12/30/university-of-florida-black-alumni-association/"
   },
   {
    "sec": 10,
@@ -332,7 +299,12 @@
    "dek": "City Council OK'd the HBCU's 170-unit North Side development with The Steinbridge Group, which VUU calls its largest private investment; construction could start in late 2027.",
    "source": "HBCU Gameday",
    "date": "Dec 28",
-   "url": "https://hbcugameday.com/2026/12/28/richmond-hbcu-approved-for-historic-40-million-housing-development/"
+   "url": "https://hbcugameday.com/2026/12/28/richmond-hbcu-approved-for-historic-40-million-housing-development/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1722079358008-2c72a8973998?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Adrian Sulyok / Unsplash",
+    "link": "https://unsplash.com/photos/a-construction-site-with-a-crane-and-a-building-in-the-background-UssjZ_2hI3Q"
+   }
   },
   {
    "sec": 11,
@@ -401,7 +373,12 @@
    "dek": "On Club Shay Shay, the Bethune-Cookman head coach said his $900,000 first check was gone within about a year before he changed course, AfroTech reports.",
    "source": "AfroTech",
    "date": "Dec 29",
-   "url": "https://afrotech.com/despite-earning-100m-in-the-nfl-desean-jackson-admits-he-lived-paycheck-to-paycheck"
+   "url": "https://afrotech.com/despite-earning-100m-in-the-nfl-desean-jackson-admits-he-lived-paycheck-to-paycheck",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1771736006753-d911e5115a56?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Giorgio Trovato / Unsplash",
+    "link": "https://unsplash.com/photos/a-close-up-of-us-hundred-dollar-bills-fanned-out-P4xvs9snTno"
+   }
   },
   {
    "sec": 13,
@@ -476,11 +453,20 @@
   },
   {
    "sec": 16,
-   "title": "KevOnStage and Melissa Fredericks to be honored at Hollywood Confidential event",
-   "dek": "The comedian gets a Creator Economy Innovator Award and his wife a Powerhouse Partnership Award at the first Money Talks event, Jan. 6 at Avalon Hollywood, TheGrio reports.",
-   "source": "TheGrio",
-   "date": "Dec 29",
-   "url": "https://thegrio.com/2026/12/29/kevonstage-melissa-fredericks-hollywood-confidential-awards/"
+   "also": [
+    14
+   ],
+   "state": "IL",
+   "title": "Druski hosts Chicago's New Year's Rockin' Eve countdown at Navy Pier",
+   "dek": "The comedian led the Chicago segment of ABC's Dec. 31 broadcast with the Smashing Pumpkins headlining, Rolling Out reports; the show streams on Hulu the next day.",
+   "source": "Rolling Out",
+   "date": "Dec 31",
+   "url": "https://rollingout.com/2026/12/31/druski-to-ring-2027-chicago-celebration/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1735675376752-2e0fb3de9f69?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Paul Fiedler / Unsplash",
+    "link": "https://unsplash.com/photos/a-city-skyline-at-night-with-fireworks-in-the-sky-Pf92n7cIqOE"
+   }
   },
   {
    "sec": 16,
@@ -576,6 +562,9 @@
   {
    "sec": 3,
    "q": true,
+   "also": [
+    17
+   ],
    "img": "img-lambda-room",
    "alt": "Charles Hughes and Richard Solomon lean on a bar in white shirts",
    "credit": "Courtesy of Charles Hughes and Richard Solomon",
@@ -658,6 +647,15 @@
    "url": "https://www.phillytrib.com/news/local_news/greater-philadelphia-region-marks-kwanzaas-60th-anniversary-observance/article_42b38664-9c39-4c1a-a051-dac9d2756c51.html"
   },
   {
+   "sec": 0,
+   "state": "AL",
+   "title": "Louise Alexander is sworn in as mayor of Bessemer",
+   "dek": "Alexander, who beat incumbent Kenneth Gulley in a September runoff, took office Dec. 29 alongside a new council and school board at the Bessemer Civic Center, The Birmingham Times reports.",
+   "source": "The Birmingham Times",
+   "date": "Dec 29",
+   "url": "https://www.birminghamtimes.com/2026/12/newly-elected-bessemer-mayor-louise-alexander-sworn-in-alongside-new-board-of-education-city-council-members/"
+  },
+  {
    "sec": 1,
    "state": "NC",
    "title": "Two months in, Charlotte's teen curfew divides residents",
@@ -677,6 +675,10 @@
   },
   {
    "sec": 1,
+   "also": [
+    4,
+    17
+   ],
    "state": "MO",
    "title": "Missouri SNAP users can't buy candy or sugary drinks starting Feb. 15",
    "dek": "The state's USDA-approved Healthy SNAP pilot bars benefits for candy, certain sugary drinks and packaged desserts through February 2029, The St. Louis American reports.",
@@ -714,11 +716,11 @@
   {
    "sec": 0,
    "state": "WA",
-   "title": "Seattle City Attorney Erika Evans looks back on her first year",
-   "dek": "Evans says much of her work went to a backlog of about 5,000 misdemeanor cases; she launched Connection Court in October to steer low-level cases to services, The Seattle Medium reports.",
+   "title": "State Sen. T'wana Nobles sets out her 2027 agenda for Washington",
+   "dek": "The Fircrest Democrat's prefiled bills cover school funding, AI protections for minors, an Ebony Alert system and a data center pause. The session opens Jan. 11, The Seattle Medium reports.",
    "source": "The Seattle Medium",
-   "date": "Dec 23",
-   "url": "https://seattlemedium.com/erika-evans-reflects-on-her-first-year-as-seattle-city-attorney/"
+   "date": "Dec 30",
+   "url": "https://seattlemedium.com/sen-twana-nobles-outlines-legislative-priorities-ahead-of-2027-session/"
   }
  ],
  "weekly": [
@@ -734,6 +736,20 @@
    "url": "https://www.afro.com/international/47th-president-links-black-lives-matter-to-attack-on-cuba-with-no-proof-317b8608"
   },
   {
+   "sec": 1,
+   "state": "SC",
+   "title": "MacKenzie Scott gives $4.5 million to South Carolina's Penn Center",
+   "dek": "The unrestricted gift to the St. Helena Island center for Gullah Geechee heritage follows $2 million in 2021, Black Enterprise reports. Its director expects some to cut debt.",
+   "source": "Black Enterprise",
+   "date": "Dec 28",
+   "url": "https://www.blackenterprise.com/mackenzie-scott-gives-4-5m-to-preserve-gullah-geechee-heritage/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1764389973311-ea998e64ac3f?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Samantha Fortney / Unsplash",
+    "link": "https://unsplash.com/photos/ancient-oak-trees-draped-with-spanish-moss-SNm0hBWH_-k"
+   }
+  },
+  {
    "sec": 4,
    "title": "Measles cases top 9,200 as experts work to win back Black families' trust",
    "dek": "Citing CDC data, Word In Black reports 9,210 cases this year. Stanford epidemiologist Michelle Williams says trusted local messengers can help close a vaccine-trust gap.",
@@ -743,63 +759,15 @@
   },
   {
    "sec": 10,
-   "also": [
-    13
-   ],
-   "title": "Congress passes $223 million in debt relief for six HBCUs",
-   "dek": "The IGNITE HBCU Excellence Act rode in a college sports bill the Senate passed 71-27 on Dec. 20. It adds campus and research grants and awaits the president's signature, Black Enterprise reports.",
-   "source": "Black Enterprise",
-   "date": "Dec 24",
-   "url": "https://www.blackenterprise.com/congress-passes-223m-hbcus-debt-relief-bill/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1640928714827-5fb1a94df2e2?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Nathan Dumlao / Unsplash",
-    "link": "https://unsplash.com/photos/a-large-red-brick-building-with-a-clock-tower-cLmo6VtB7Vc"
-   }
-  },
-  {
-   "sec": 2,
-   "also": [
-    8,
-    15
-   ],
-   "img": "img-jaylen-brown-anta",
-   "alt": "Jaylen Brown smiles holding two ANTA basketball sneakers",
-   "credit": "Courtesy of ANTA via PR Newswire Asia",
-   "title": "Jaylen Brown keeps full ownership of 741 in a multiyear ANTA alliance",
-   "dek": "Brown becomes ANTA Basketball's chief innovation officer while keeping his 741 brand and its IP. Rolling Out reports the first products are expected in mid-2027.",
-   "source": "Rolling Out",
-   "date": "Dec 24",
-   "url": "https://rollingout.com/2026/12/24/jaylen-brown-bet-on-himself-and-now-anta/"
+   "state": "FL",
+   "title": "University of Florida cuts formal ties with its Black alumni association",
+   "dek": "UF ends its affiliation with its Black, Hispanic, Asian and LGBTQ+ alumni groups Jan. 15, citing legal and regulatory changes. The groups say they did not seek the split, TheGrio reports.",
+   "source": "TheGrio",
+   "date": "Dec 30",
+   "url": "https://thegrio.com/2026/12/30/university-of-florida-black-alumni-association/"
   }
  ],
  "monthly": [
-  {
-   "sec": 3,
-   "q": true,
-   "state": "NY",
-   "img": "img-gia-love",
-   "alt": "Gia Love on a blue set in a coral draped gown and long black gloves, framed by a sculpture of looping black tubes",
-   "credit": "Community NYC",
-   "title": "Gia Love on Black trans joy and why she rejects 'Protect the Dolls'",
-   "dek": "The Bronx-born model and performer started Brooklyn's Celebration of Black Trans Women Cookout in 2021. She tells GAYE Magazine the 'dolls' slogan trivializes health care access and violence.",
-   "source": "GAYE Magazine",
-   "date": "Dec 1",
-   "url": "https://www.gayemagazine.com/activist-gia-love-on-black-trans-joy-political-erasure-and-what-allyship-actually-looks-like/"
-  },
-  {
-   "sec": 11,
-   "title": "New permitting law could weaken tools against environmental racism, critics say",
-   "dek": "Capital B reports the law signed Dec. 3 narrows parts of NEPA and other rules. The NAACP and others warn of harm to Black communities; the National Urban League backs it.",
-   "source": "Capital B",
-   "date": "Dec 10",
-   "url": "https://capitalbnews.org/trump-baaja-black-communities-environmental-justice/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1757266706012-9dcf5e1626c8?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Jakub Żerdzicki / Unsplash",
-    "link": "https://unsplash.com/photos/industrial-complex-with-smokestacks-near-a-body-of-water-egxP7rjwbZc"
-   }
-  },
   {
    "sec": 0,
    "state": "AL",
@@ -827,9 +795,57 @@
     "credit": "Lucas Alexander / Unsplash",
     "link": "https://unsplash.com/photos/a-body-of-water-with-a-city-in-the-background-Lgrfhl-kGCc"
    }
+  },
+  {
+   "sec": 3,
+   "q": true,
+   "also": [
+    17
+   ],
+   "img": "img-lambda-room",
+   "alt": "Charles Hughes and Richard Solomon lean on a bar in white shirts",
+   "credit": "Courtesy of Charles Hughes and Richard Solomon",
+   "state": "NY",
+   "title": "Lambda returns to Brooklyn with The Lambda Room, a Black queer nightspot",
+   "dek": "Married owners Charles Hughes and Richard Solomon soft-open the Crown Heights restaurant, lounge and bar on Nostrand Ave. on New Year's Eve, GAYE Magazine reports.",
+   "source": "GAYE Magazine",
+   "date": "Dec 31",
+   "url": "https://www.gayemagazine.com/lambda-announces-return-to-brooklyn-with-grand-opening-of-new-black-queer-nightspot-on-nye-the-lambda-room/"
+  },
+  {
+   "sec": 11,
+   "title": "New permitting law could weaken tools against environmental racism, critics say",
+   "dek": "Capital B reports the law signed Dec. 3 narrows parts of NEPA and other rules. The NAACP and others warn of harm to Black communities; the National Urban League backs it.",
+   "source": "Capital B",
+   "date": "Dec 10",
+   "url": "https://capitalbnews.org/trump-baaja-black-communities-environmental-justice/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1757266706012-9dcf5e1626c8?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Jakub Żerdzicki / Unsplash",
+    "link": "https://unsplash.com/photos/industrial-complex-with-smokestacks-near-a-body-of-water-egxP7rjwbZc"
+   }
   }
  ],
  "archive": [
+  {
+   "sec": 0,
+   "img": "img-blm-banner-dc",
+   "alt": "Marchers carry a large Black Lives Matter banner down a city street at dusk",
+   "credit": "Erin Scott / Reuters",
+   "title": "Trump ties Black Lives Matter to his Cuba strike without offering proof",
+   "dek": "Defending U.S. strikes on Havana, the president claimed Cuba had bankrolled Black Lives Matter. AFRO reports he offered no evidence; Cuba's president denied his claims and cut diplomatic ties.",
+   "source": "AFRO",
+   "date": "Dec 29",
+   "url": "https://www.afro.com/international/47th-president-links-black-lives-matter-to-attack-on-cuba-with-no-proof-317b8608"
+  },
+  {
+   "sec": 16,
+   "title": "KevOnStage and Melissa Fredericks to be honored at Hollywood Confidential event",
+   "dek": "The comedian gets a Creator Economy Innovator Award and his wife a Powerhouse Partnership Award at the first Money Talks event, Jan. 6 at Avalon Hollywood, TheGrio reports.",
+   "source": "TheGrio",
+   "date": "Dec 29",
+   "url": "https://thegrio.com/2026/12/29/kevonstage-melissa-fredericks-hollywood-confidential-awards/"
+  },
   {
    "sec": 2,
    "also": [
@@ -877,6 +893,62 @@
    "source": "Michigan Chronicle",
    "date": "Dec 24",
    "url": "https://michiganchronicle.com/shuna-hayward-takes-helm-at-connect-detroit-bringing-focus-to-youth-opportunities/"
+  },
+  {
+   "sec": 1,
+   "state": "TN",
+   "title": "Memphis man freed after nearly 20 years for a murder he didn't commit",
+   "dek": "Shelby County Judge Javier Bailey II exonerated Andrew Hayes on Dec. 18. Word In Black reports Hayes falsely confessed after a 27-hour interrogation in the 2007 case.",
+   "source": "Word In Black",
+   "date": "Dec 24",
+   "url": "https://wordinblack.com/2026/12/the-judge-prayed-andrew-hayes-kept-the-faith-now-hes-free/"
+  },
+  {
+   "sec": 2,
+   "also": [
+    8,
+    15
+   ],
+   "img": "img-jaylen-brown-anta",
+   "alt": "Jaylen Brown smiles holding two ANTA basketball sneakers",
+   "credit": "Courtesy of ANTA via PR Newswire Asia",
+   "title": "Jaylen Brown keeps full ownership of 741 in a multiyear ANTA alliance",
+   "dek": "Brown becomes ANTA Basketball's chief innovation officer while keeping his 741 brand and its IP. Rolling Out reports the first products are expected in mid-2027.",
+   "source": "Rolling Out",
+   "date": "Dec 24",
+   "url": "https://rollingout.com/2026/12/24/jaylen-brown-bet-on-himself-and-now-anta/"
+  },
+  {
+   "sec": 5,
+   "also": [
+    12,
+    14
+   ],
+   "img": "img-beygood",
+   "alt": "Beyoncé laughs in a white BeyGOOD T-shirt and ripped jeans against a concrete wall, in black and white",
+   "credit": "BeyGOOD.org",
+   "state": "NC",
+   "title": "BeyGOOD gives $50,000 to Charlotte's Black Girls Film Camp",
+   "dek": "The grant from Beyoncé's foundation backs the free teen filmmaking program's 2027 cohort, its seventh year, Blex Media reports. The camp produces 10 teen-directed short films a year.",
+   "source": "Blex Media",
+   "date": "Dec 24",
+   "url": "https://blexmedia.com/beygood-north-star-creative-arts-fund-awards-50000-to-black-girls-film-camp/"
+  },
+  {
+   "sec": 10,
+   "also": [
+    13
+   ],
+   "title": "Congress passes $223 million in debt relief for six HBCUs",
+   "dek": "The IGNITE HBCU Excellence Act rode in a college sports bill the Senate passed 71-27 on Dec. 20. It adds campus and research grants and awaits the president's signature, Black Enterprise reports.",
+   "source": "Black Enterprise",
+   "date": "Dec 24",
+   "url": "https://www.blackenterprise.com/congress-passes-223m-hbcus-debt-relief-bill/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1640928714827-5fb1a94df2e2?auto=format&fit=crop&w=1200&q=80",
+    "credit": "Nathan Dumlao / Unsplash",
+    "link": "https://unsplash.com/photos/a-large-red-brick-building-with-a-clock-tower-cLmo6VtB7Vc"
+   }
   },
   {
    "sec": 12,
@@ -956,6 +1028,15 @@
    "source": "Los Angeles Sentinel",
    "date": "Dec 23",
    "url": "https://lasentinel.net/dr-maulana-karenga-creator-of-kwanzaa-shares-insight-and-reflection-on-60th-anniversary-of-the-global-cultural-holiday.html"
+  },
+  {
+   "sec": 0,
+   "state": "WA",
+   "title": "Seattle City Attorney Erika Evans looks back on her first year",
+   "dek": "Evans says much of her work went to a backlog of about 5,000 misdemeanor cases; she launched Connection Court in October to steer low-level cases to services, The Seattle Medium reports.",
+   "source": "The Seattle Medium",
+   "date": "Dec 23",
+   "url": "https://seattlemedium.com/erika-evans-reflects-on-her-first-year-as-seattle-city-attorney/"
   },
   {
    "sec": 3,
@@ -1258,23 +1339,6 @@
    "url": "https://thegrio.com/2026/12/17/kennedy-ryan-skyland-new-book-2027/"
   },
   {
-   "sec": 1,
-   "also": [
-    17
-   ],
-   "state": "TN",
-   "title": "A P-Valley actor is growing fresh food for his Memphis neighbors",
-   "dek": "Bertram Williams Jr., who plays Woody on Starz's P-Valley, runs a front-yard garden called Hood Homestead and school gardens; Capital B cites about 32% of Memphians living in a food desert.",
-   "source": "Capital B",
-   "date": "Dec 17",
-   "url": "https://capitalbnews.org/p-valley-woody-bertram-williams-jr-memphis-farmer/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1507484467459-0c01be16726e?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Markus Spiske / Unsplash",
-    "link": "https://unsplash.com/photos/green-and-red-plant-Yy-dHQP-Ax0"
-   }
-  },
-  {
    "sec": 12,
    "also": [
     1
@@ -1329,10 +1393,10 @@
   },
   {
    "sec": 14,
-   "q": true,
    "also": [
     12
    ],
+   "q": true,
    "title": "Drag Race star Monét X Change joins NBC's The Voice: Celebrity",
    "dek": "The opera-trained performer is among 18 celebrities in the first season, which premieres Feb. 1 at 8 p.m. ET on NBC and streams next day on Peacock, GAYE Magazine reports.",
    "source": "GAYE Magazine",
@@ -1403,22 +1467,6 @@
    "url": "https://thegrio.com/2026/12/16/gayle-kings-son-in-law-virgil-a-millers-death-highlights-a-troubling-rise-in-colorectal-cancer-among-young-people/"
   },
   {
-   "sec": 10,
-   "also": [
-    13
-   ],
-   "title": "Lawsuits seek billions owed to Black land-grant colleges",
-   "dek": "Suits say Maryland underfunded UMES by $6 billion and Missouri shorted Lincoln University by $361 million. A 2023 federal review found 16 states owed 1890 schools over $12 billion, Capital B reports.",
-   "source": "Capital B",
-   "date": "Dec 16",
-   "url": "https://capitalbnews.org/1890-initiative-hbcu-land-grant-lawsuits/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1788122290883-6587385ffb8c?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Bernd Dittrich / Unsplash",
-    "link": "https://unsplash.com/photos/parallel-rows-of-green-crops-f8Yj2_dxZJk"
-   }
-  },
-  {
    "sec": 18,
    "also": [
     12
@@ -1429,14 +1477,6 @@
    "source": "The Birmingham Times",
    "date": "Dec 16",
    "url": "https://www.birminghamtimes.com/2026/12/artist-and-educator-thed-weller-named-city-of-birmingham-poet-laureate-for-2027-28/"
-  },
-  {
-   "sec": 0,
-   "title": "NAACP sues for records on plan to drop race questions from the 2030 Census",
-   "dek": "The suit says the Commerce Department and Census Bureau denied its October records requests. The proposed rules, it argues, would be a major shift in how House seats are divided.",
-   "source": "TheGrio",
-   "date": "Dec 16",
-   "url": "https://thegrio.com/2026/12/16/naacp-trump-administration-2030-census-lawsuit/"
   },
   {
    "sec": 12,
@@ -1475,10 +1515,10 @@
   },
   {
    "sec": 5,
-   "q": true,
    "also": [
     3
    ],
+   "q": true,
    "state": "CA",
    "title": "Oakland library shows Lenn Keller's photographs of queer Black life",
    "dek": "Keller, a Black lesbian photographer, founded the Bay Area Lesbian Archives in 2014 and died in 2020. The Elmhurst branch exhibit runs through February.",
@@ -1619,20 +1659,19 @@
    }
   },
   {
-   "sec": 2,
+   "sec": 5,
    "also": [
-    0
+    12,
+    8
    ],
-   "title": "EEOC rules end independent hearings and class complaints for federal workers",
-   "dek": "Approved 2-1 on Dec. 7, the rules take effect April 8. Critics say Black employees lose a way to show patterns of bias; the EEOC chair cites costs and long delays.",
-   "source": "The Washington Informer",
-   "date": "Dec 15",
-   "url": "https://www.washingtoninformer.com/eeoc-rules-dismantle-federal-safeguards/",
-   "photo": {
-    "url": "https://images.pexels.com/photos/17065813/pexels-photo-17065813.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "credit": "Jakub Zerdzicki / Pexels",
-    "link": "https://www.pexels.com/photo/documents-17065813/"
-   }
+   "img": "img-beyonce-jayz-stage",
+   "alt": "Beyoncé in a Yankees T-shirt and Jay-Z in a Yankees cap perform on stage",
+   "credit": "© Backgrid / The Grosby Group",
+   "title": "Beyoncé is reportedly set to join Jay-Z at the Super Bowl LXI halftime show",
+   "dek": "Entertainment Tonight reports she will join her husband's Feb. 14 set at SoFi Stadium, which would be her third halftime show. The NFL and the couple haven't confirmed it.",
+   "source": "AFRO",
+   "date": "Dec 16",
+   "url": "https://www.afro.com/arts-entertainment/report-beyonc-set-to-join-husband-jay-z-for-super-bowl-lxi-halftime-show-2fc5ab54"
   },
   {
    "sec": 9,
@@ -1691,20 +1730,6 @@
    "url": "https://www.wabe.org/say-their-names-graphic-novel-highlights-young-activists-and-youth-led-movements/"
   },
   {
-   "sec": 0,
-   "state": "GA",
-   "title": "Keisha Lance Bottoms names first senior staff ahead of her Jan. 12 inauguration",
-   "dek": "Georgia's governor-elect picked Philip Gilman as chief of staff, Robyn Crittenden as executive counsel and Jen Jordan as policy director. More hires are due in the coming weeks, per a Georgia Recorder report.",
-   "source": "WABE",
-   "date": "Dec 15",
-   "url": "https://www.wabe.org/bottoms-announces-key-staff-hires-for-her-new-administration/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1518725620589-a44eff6ac84e?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Joey Kyber / Unsplash",
-    "link": "https://unsplash.com/photos/high-rise-building-5T0GyAQJV9o"
-   }
-  },
-  {
    "sec": 6,
    "title": "Jamaica weighs a multibillion-dollar AI campus in its STEM Island push",
    "dek": "Prime Minister Andrew Holness says the privately funded project would create thousands of jobs. It still needs Cabinet review and regulatory approval, AfroTech reports from the Tech Beach Retreat.",
@@ -1735,21 +1760,10 @@
    }
   },
   {
-   "sec": 5,
-   "state": "NY",
-   "title": "Queen Latifah joins Dominique Morisseau's Mix and Master as a producer",
-   "dek": "Kamilah Forbes directs the play, set in the Bronx's last record shop, with Ruben Santiago-Hudson and Kara Young. Previews start Jan. 5 at the Todd Haimes Theatre; opening night is Jan. 27.",
-   "source": "Blex Media",
-   "date": "Dec 15",
-   "url": "https://blexmedia.com/queen-latifah-boards-mix-and-master-as-producer-will-curate-select-live-dj-sets/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1582751836565-74f64cc184cb?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Mick Haupt / Unsplash",
-    "link": "https://unsplash.com/photos/a-row-of-records-on-display-in-a-store-CbNBjnXXhNg"
-   }
-  },
-  {
    "sec": 14,
+   "also": [
+    12
+   ],
    "title": "Once Upon a Time in Harlem and Ava DuVernay's 14th make the Oscar shortlist",
    "dek": "Both are up for documentary feature. Scores by Kris Bowers and Devonté Hynes also advanced, and Michael made the sound and makeup lists. Nominees are announced Jan. 21.",
    "source": "Blex Media",
@@ -1889,17 +1903,6 @@
    "source": "Chicago Defender",
    "date": "Dec 12",
    "url": "https://chicagodefender.com/foodlab-chicago-to-expand-citywide-opening-doors-for-more-local-food-entrepreneurs/"
-  },
-  {
-   "sec": 5,
-   "also": [
-    14
-   ],
-   "title": "Lisa Cortés' documentary on Ebony magazine will premiere at Sundance",
-   "dek": "The Empire of Ebony traces the magazine John and Eunice Johnson launched in 1945, tensions included. The festival runs Jan. 21-31 in Boulder, Colorado, Blex Media reports.",
-   "source": "Blex Media",
-   "date": "Dec 12",
-   "url": "https://blexmedia.com/lisa-cortes-documentary-the-empire-of-ebony/"
   },
   {
    "sec": 8,
