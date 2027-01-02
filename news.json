@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01",
- "lead": 0,
+ "updated": "2027-01-02",
+ "lead": 3,
  "stories": [
   {
    "sec": 0,
@@ -18,6 +18,9 @@
   },
   {
    "sec": 0,
+   "also": [
+    14
+   ],
    "state": "GA",
    "pin": true,
    "img": "img-abrams-14th",
@@ -45,12 +48,12 @@
   },
   {
    "sec": 1,
-   "state": "DC",
-   "title": "Formerly incarcerated Black men in D.C. say housing is the hardest part of reentry",
-   "dek": "Men interviewed by NewsOne's Howard student newsroom say transitional housing is scarce; a 2018 Prison Policy Initiative report found they are nearly 10 times as likely to be homeless.",
-   "source": "NewsOne",
-   "date": "Dec 29",
-   "url": "https://newsone.com/6878796/formerly-incarcerated-black-men-housing/"
+   "state": "OK",
+   "title": "Black Wall Street becomes a national monument in Tulsa",
+   "dek": "President Trump signed the bill placing Tulsa's Greenwood District, site of the 1921 race massacre, under National Park Service protection, Black America Web reports. Sens. Booker and Lankford backed it.",
+   "source": "Black America Web",
+   "date": "Dec 30",
+   "url": "https://blackamericaweb.com/2026/12/30/1921-tulsa-race-massacre-site-declared-a-national-monument-by-trump/"
   },
   {
    "sec": 2,
@@ -82,11 +85,20 @@
   },
   {
    "sec": 3,
-   "title": "At 60, Kwanzaa's Umoja traces back to Delany, Du Bois and Garvey",
-   "dek": "Black Enterprise marks Kwanzaa's 60th year with founder Maulana Karenga's 2026 theme and a look at the Pan-Africanists whose work set the stage for the holiday.",
-   "source": "Black Enterprise",
-   "date": "Dec 26",
-   "url": "https://www.blackenterprise.com/umoja-pan-africanists-paved-the-way-for-kwanzaa/"
+   "also": [
+    12
+   ],
+   "state": "GA",
+   "title": "ESSENCE Fest's first Atlanta edition maps out its downtown village and hotels",
+   "dek": "The festival moves from New Orleans to Atlanta July 1–4, 2027, centered on a downtown Essence Village with 37 listed hotels, Rolling Out reports. Essence pledged 35% of vendor spending to small and minority-owned firms.",
+   "source": "Rolling Out",
+   "date": "Dec 31",
+   "url": "https://rollingout.com/2026/12/31/essence-festival-reveals-home-in-atlanta/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1611106014123-092d7642f560?auto=format&fit=crop&w=1200&q=80",
+    "credit": "ibuki Tsubo / Unsplash",
+    "link": "https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-XV81dRUMzpo"
+   }
   },
   {
    "sec": 3,
@@ -105,11 +117,11 @@
   },
   {
    "sec": 4,
-   "title": "Measles cases top 9,200 as experts work to win back Black families' trust",
-   "dek": "Citing CDC data, Word In Black reports 9,210 cases this year. Stanford epidemiologist Michelle Williams says trusted local messengers can help close a vaccine-trust gap.",
-   "source": "Word In Black",
-   "date": "Dec 25",
-   "url": "https://wordinblack.com/2026/12/measles-is-back-can-public-health-win-back-black-families/"
+   "title": "Why iron deficiency hits Black women harder, according to the research",
+   "dek": "Rolling Out's explainer cites a JAMA study finding iron deficiency about 30% higher among Black and Latina young women than white peers, and points to fibroids, heavy periods and limited access to care.",
+   "source": "Rolling Out",
+   "date": "Jan 2",
+   "url": "https://rollingout.com/2027/01/02/iron-deficiency-hits-black-women-harder/"
   },
   {
    "sec": 4,
@@ -281,7 +293,12 @@
    "dek": "Founded in South Dallas in 2008, Viola's House now runs three maternity homes and a maternal health clinic, opened a Baltimore site and reaches about 7,500 families a year, Dallas Weekly reports.",
    "source": "Dallas Weekly",
    "date": "Dec 28",
-   "url": "https://dallasweekly.com/2026/12/thana-hickman-violas-house/"
+   "url": "https://dallasweekly.com/2026/12/thana-hickman-violas-house/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1505043203398-7e4c111acbfa?auto=format&fit=crop&w=1200&q=80",
+    "credit": "insung yoon / Unsplash",
+    "link": "https://unsplash.com/photos/white-crib-mobile-iioAHjNYA_o"
+   }
   },
   {
    "sec": 10,
@@ -591,10 +608,10 @@
   },
   {
    "sec": 12,
+   "q": true,
    "also": [
     14
    ],
-   "q": true,
    "pin": true,
    "featured": true,
    "yt": "ibwAPHPEF6w",
@@ -613,10 +630,10 @@
   },
   {
    "sec": 12,
+   "q": true,
    "also": [
     3
    ],
-   "q": true,
    "img": "img-malik-heard",
    "alt": "Malik Heard in a brown leather coat in a graffiti-covered alley",
    "credit": "Micky Kurz",
@@ -737,25 +754,29 @@
   },
   {
    "sec": 1,
-   "state": "SC",
-   "title": "MacKenzie Scott gives $4.5 million to South Carolina's Penn Center",
-   "dek": "The unrestricted gift to the St. Helena Island center for Gullah Geechee heritage follows $2 million in 2021, Black Enterprise reports. Its director expects some to cut debt.",
-   "source": "Black Enterprise",
-   "date": "Dec 28",
-   "url": "https://www.blackenterprise.com/mackenzie-scott-gives-4-5m-to-preserve-gullah-geechee-heritage/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1764389973311-ea998e64ac3f?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Samantha Fortney / Unsplash",
-    "link": "https://unsplash.com/photos/ancient-oak-trees-draped-with-spanish-moss-SNm0hBWH_-k"
-   }
+   "state": "OK",
+   "title": "Black Wall Street becomes a national monument in Tulsa",
+   "dek": "President Trump signed the bill placing Tulsa's Greenwood District, site of the 1921 race massacre, under National Park Service protection, Black America Web reports. Sens. Booker and Lankford backed it.",
+   "source": "Black America Web",
+   "date": "Dec 30",
+   "url": "https://blackamericaweb.com/2026/12/30/1921-tulsa-race-massacre-site-declared-a-national-monument-by-trump/"
   },
   {
-   "sec": 4,
-   "title": "Measles cases top 9,200 as experts work to win back Black families' trust",
-   "dek": "Citing CDC data, Word In Black reports 9,210 cases this year. Stanford epidemiologist Michelle Williams says trusted local messengers can help close a vaccine-trust gap.",
-   "source": "Word In Black",
-   "date": "Dec 25",
-   "url": "https://wordinblack.com/2026/12/measles-is-back-can-public-health-win-back-black-families/"
+   "sec": 3,
+   "also": [
+    12
+   ],
+   "state": "GA",
+   "title": "ESSENCE Fest's first Atlanta edition maps out its downtown village and hotels",
+   "dek": "The festival moves from New Orleans to Atlanta July 1–4, 2027, centered on a downtown Essence Village with 37 listed hotels, Rolling Out reports. Essence pledged 35% of vendor spending to small and minority-owned firms.",
+   "source": "Rolling Out",
+   "date": "Dec 31",
+   "url": "https://rollingout.com/2026/12/31/essence-festival-reveals-home-in-atlanta/",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1611106014123-092d7642f560?auto=format&fit=crop&w=1200&q=80",
+    "credit": "ibuki Tsubo / Unsplash",
+    "link": "https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-XV81dRUMzpo"
+   }
   },
   {
    "sec": 10,
@@ -847,6 +868,15 @@
    "url": "https://thegrio.com/2026/12/29/kevonstage-melissa-fredericks-hollywood-confidential-awards/"
   },
   {
+   "sec": 1,
+   "state": "DC",
+   "title": "Formerly incarcerated Black men in D.C. say housing is the hardest part of reentry",
+   "dek": "Men interviewed by NewsOne's Howard student newsroom say transitional housing is scarce; a 2018 Prison Policy Initiative report found they are nearly 10 times as likely to be homeless.",
+   "source": "NewsOne",
+   "date": "Dec 29",
+   "url": "https://newsone.com/6878796/formerly-incarcerated-black-men-housing/"
+  },
+  {
    "sec": 2,
    "also": [
     8
@@ -856,6 +886,14 @@
    "source": "TheGrio",
    "date": "Dec 26",
    "url": "https://thegrio.com/2026/12/26/don-coleman-globalhue-founder-dies-at-74/"
+  },
+  {
+   "sec": 3,
+   "title": "At 60, Kwanzaa's Umoja traces back to Delany, Du Bois and Garvey",
+   "dek": "Black Enterprise marks Kwanzaa's 60th year with founder Maulana Karenga's 2026 theme and a look at the Pan-Africanists whose work set the stage for the holiday.",
+   "source": "Black Enterprise",
+   "date": "Dec 26",
+   "url": "https://www.blackenterprise.com/umoja-pan-africanists-paved-the-way-for-kwanzaa/"
   },
   {
    "sec": 3,
@@ -870,6 +908,14 @@
    "source": "TheGrio",
    "date": "Dec 25",
    "url": "https://thegrio.com/2026/12/25/solange-celebrates-seat-table-anniversary/"
+  },
+  {
+   "sec": 4,
+   "title": "Measles cases top 9,200 as experts work to win back Black families' trust",
+   "dek": "Citing CDC data, Word In Black reports 9,210 cases this year. Stanford epidemiologist Michelle Williams says trusted local messengers can help close a vaccine-trust gap.",
+   "source": "Word In Black",
+   "date": "Dec 25",
+   "url": "https://wordinblack.com/2026/12/measles-is-back-can-public-health-win-back-black-families/"
   },
   {
    "sec": 0,
@@ -1288,15 +1334,6 @@
    "url": "https://www.washingtoninformer.com/corey-shaw-jr-dc-council/"
   },
   {
-   "sec": 1,
-   "state": "IL",
-   "title": "Englewood group breaks ground on Ujima Hive, a South Side resiliency hub",
-   "dek": "Grow Greater Englewood's hub on S. Stewart Ave. will offer free groceries, a pay-it-forward cafe, family health services and job training. It is expected to open in fall 2027.",
-   "source": "Chicago Defender",
-   "date": "Dec 18",
-   "url": "https://chicagodefender.com/grow-greater-englewood-to-break-ground-on-ujima-hive-a-new-resiliency-hub-designed-to-serve-chicagos-south-side/"
-  },
-  {
    "sec": 5,
    "also": [
     12
@@ -1393,10 +1430,10 @@
   },
   {
    "sec": 14,
+   "q": true,
    "also": [
     12
    ],
-   "q": true,
    "title": "Drag Race star Monét X Change joins NBC's The Voice: Celebrity",
    "dek": "The opera-trained performer is among 18 celebrities in the first season, which premieres Feb. 1 at 8 p.m. ET on NBC and streams next day on Peacock, GAYE Magazine reports.",
    "source": "GAYE Magazine",
@@ -1426,23 +1463,6 @@
    }
   },
   {
-   "sec": 3,
-   "also": [
-    12
-   ],
-   "state": "GA",
-   "title": "Keisha Lance Bottoms shares her father Major Lance's link to Elton John",
-   "dek": "Georgia's governor-elect told Jimmy Kimmel that the late R&B singer took a young John and his band on a European tour, and that he said he had opened for the Beatles.",
-   "source": "TheGrio",
-   "date": "Dec 16",
-   "url": "https://thegrio.com/2026/12/16/keisha-lance-bottoms-father-major-lance-beatles-elton-john/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1659545730194-cbdb852f299d?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Stephen Harlan / Unsplash",
-    "link": "https://unsplash.com/photos/a-record-player-with-a-record-on-it-uFRUlkiSN9Q"
-   }
-  },
-  {
    "sec": 4,
    "also": [
     6
@@ -1457,14 +1477,6 @@
     "credit": "Ninthgrid / Unsplash",
     "link": "https://unsplash.com/photos/a-woman-sitting-on-a-couch-looking-at-her-cell-phone-TRkyQgyb4c0"
    }
-  },
-  {
-   "sec": 4,
-   "title": "Virgil Miller's death at 45 puts focus on colorectal cancer in younger adults",
-   "dek": "The American Cancer Society says it is the leading cancer killer of Americans under 50, and that Black men die at a 40% higher rate than white men. Screening is advised from 45.",
-   "source": "TheGrio",
-   "date": "Dec 16",
-   "url": "https://thegrio.com/2026/12/16/gayle-kings-son-in-law-virgil-a-millers-death-highlights-a-troubling-rise-in-colorectal-cancer-among-young-people/"
   },
   {
    "sec": 18,
@@ -1515,10 +1527,10 @@
   },
   {
    "sec": 5,
+   "q": true,
    "also": [
     3
    ],
-   "q": true,
    "state": "CA",
    "title": "Oakland library shows Lenn Keller's photographs of queer Black life",
    "dek": "Keller, a Black lesbian photographer, founded the Bay Area Lesbian Archives in 2014 and died in 2020. The Elmhurst branch exhibit runs through February.",
@@ -2182,23 +2194,6 @@
     "url": "https://images.unsplash.com/photo-1503252947848-7338d3f92f31?auto=format&fit=crop&w=1200&q=80",
     "credit": "Nate Grant / Unsplash",
     "link": "https://unsplash.com/photos/black-and-gray-laptop-displaying-codes-QQ9LainS6tI"
-   }
-  },
-  {
-   "sec": 16,
-   "also": [
-    14,
-    17
-   ],
-   "title": "Ms. Pat's cooking comedy talk show Whiskin' It All moves to VH1 Dec. 7",
-   "dek": "In the former YouTube series, guests try to teach the comic, who can't cook, a recipe. It premieres with two half-hour episodes at 10 and 10:30 p.m. ET in a six-episode run, Blex Media reports.",
-   "source": "Blex Media",
-   "date": "Dec 4",
-   "url": "https://blexmedia.com/ms-pats-cooking-comedy-talk-show-whiskin-it-all-jumps-from-youtube-to-vh1-with-december-7-premiere-trailer/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1556910148-3adb7f0c665a?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Odiseo Castrejon / Unsplash",
-    "link": "https://unsplash.com/photos/partly-opened-blue-metal-pot-on-stove-xPPoMWL4r_A"
    }
   }
  ]
