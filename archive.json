@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "archive": [
   {
    "sec": 0,
@@ -21,6 +21,15 @@
    "url": "https://thegrio.com/2026/12/29/kevonstage-melissa-fredericks-hollywood-confidential-awards/"
   },
   {
+   "sec": 1,
+   "state": "DC",
+   "title": "Formerly incarcerated Black men in D.C. say housing is the hardest part of reentry",
+   "dek": "Men interviewed by NewsOne's Howard student newsroom say transitional housing is scarce; a 2018 Prison Policy Initiative report found they are nearly 10 times as likely to be homeless.",
+   "source": "NewsOne",
+   "date": "Dec 29",
+   "url": "https://newsone.com/6878796/formerly-incarcerated-black-men-housing/"
+  },
+  {
    "sec": 2,
    "also": [
     8
@@ -30,6 +39,14 @@
    "source": "TheGrio",
    "date": "Dec 26",
    "url": "https://thegrio.com/2026/12/26/don-coleman-globalhue-founder-dies-at-74/"
+  },
+  {
+   "sec": 3,
+   "title": "At 60, Kwanzaa's Umoja traces back to Delany, Du Bois and Garvey",
+   "dek": "Black Enterprise marks Kwanzaa's 60th year with founder Maulana Karenga's 2026 theme and a look at the Pan-Africanists whose work set the stage for the holiday.",
+   "source": "Black Enterprise",
+   "date": "Dec 26",
+   "url": "https://www.blackenterprise.com/umoja-pan-africanists-paved-the-way-for-kwanzaa/"
   },
   {
    "sec": 3,
@@ -44,6 +61,14 @@
    "source": "TheGrio",
    "date": "Dec 25",
    "url": "https://thegrio.com/2026/12/25/solange-celebrates-seat-table-anniversary/"
+  },
+  {
+   "sec": 4,
+   "title": "Measles cases top 9,200 as experts work to win back Black families' trust",
+   "dek": "Citing CDC data, Word In Black reports 9,210 cases this year. Stanford epidemiologist Michelle Williams says trusted local messengers can help close a vaccine-trust gap.",
+   "source": "Word In Black",
+   "date": "Dec 25",
+   "url": "https://wordinblack.com/2026/12/measles-is-back-can-public-health-win-back-black-families/"
   },
   {
    "sec": 0,
@@ -462,15 +487,6 @@
    "url": "https://www.washingtoninformer.com/corey-shaw-jr-dc-council/"
   },
   {
-   "sec": 1,
-   "state": "IL",
-   "title": "Englewood group breaks ground on Ujima Hive, a South Side resiliency hub",
-   "dek": "Grow Greater Englewood's hub on S. Stewart Ave. will offer free groceries, a pay-it-forward cafe, family health services and job training. It is expected to open in fall 2027.",
-   "source": "Chicago Defender",
-   "date": "Dec 18",
-   "url": "https://chicagodefender.com/grow-greater-englewood-to-break-ground-on-ujima-hive-a-new-resiliency-hub-designed-to-serve-chicagos-south-side/"
-  },
-  {
    "sec": 5,
    "also": [
     12
@@ -600,23 +616,6 @@
    }
   },
   {
-   "sec": 3,
-   "also": [
-    12
-   ],
-   "state": "GA",
-   "title": "Keisha Lance Bottoms shares her father Major Lance's link to Elton John",
-   "dek": "Georgia's governor-elect told Jimmy Kimmel that the late R&B singer took a young John and his band on a European tour, and that he said he had opened for the Beatles.",
-   "source": "TheGrio",
-   "date": "Dec 16",
-   "url": "https://thegrio.com/2026/12/16/keisha-lance-bottoms-father-major-lance-beatles-elton-john/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1659545730194-cbdb852f299d?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Stephen Harlan / Unsplash",
-    "link": "https://unsplash.com/photos/a-record-player-with-a-record-on-it-uFRUlkiSN9Q"
-   }
-  },
-  {
    "sec": 4,
    "also": [
     6
@@ -631,14 +630,6 @@
     "credit": "Ninthgrid / Unsplash",
     "link": "https://unsplash.com/photos/a-woman-sitting-on-a-couch-looking-at-her-cell-phone-TRkyQgyb4c0"
    }
-  },
-  {
-   "sec": 4,
-   "title": "Virgil Miller's death at 45 puts focus on colorectal cancer in younger adults",
-   "dek": "The American Cancer Society says it is the leading cancer killer of Americans under 50, and that Black men die at a 40% higher rate than white men. Screening is advised from 45.",
-   "source": "TheGrio",
-   "date": "Dec 16",
-   "url": "https://thegrio.com/2026/12/16/gayle-kings-son-in-law-virgil-a-millers-death-highlights-a-troubling-rise-in-colorectal-cancer-among-young-people/"
   },
   {
    "sec": 18,
@@ -935,6 +926,9 @@
   },
   {
    "sec": 14,
+   "also": [
+    12
+   ],
    "title": "Once Upon a Time in Harlem and Ava DuVernay's 14th make the Oscar shortlist",
    "dek": "Both are up for documentary feature. Scores by Kris Bowers and Devonté Hynes also advanced, and Michael made the sound and makeup lists. Nominees are announced Jan. 21.",
    "source": "Blex Media",
@@ -944,10 +938,7 @@
     "url": "https://images.unsplash.com/photo-1728771175581-3cb1e21fac92?auto=format&fit=crop&w=1200&q=80",
     "credit": "Kevin Doyle / Unsplash",
     "link": "https://unsplash.com/photos/a-close-up-of-a-projector-on-a-ceiling-iihXfbL342c"
-   },
-   "also": [
-    12
-   ]
+   }
   },
   {
    "sec": 18,
@@ -1356,23 +1347,6 @@
     "url": "https://images.unsplash.com/photo-1503252947848-7338d3f92f31?auto=format&fit=crop&w=1200&q=80",
     "credit": "Nate Grant / Unsplash",
     "link": "https://unsplash.com/photos/black-and-gray-laptop-displaying-codes-QQ9LainS6tI"
-   }
-  },
-  {
-   "sec": 16,
-   "also": [
-    14,
-    17
-   ],
-   "title": "Ms. Pat's cooking comedy talk show Whiskin' It All moves to VH1 Dec. 7",
-   "dek": "In the former YouTube series, guests try to teach the comic, who can't cook, a recipe. It premieres with two half-hour episodes at 10 and 10:30 p.m. ET in a six-episode run, Blex Media reports.",
-   "source": "Blex Media",
-   "date": "Dec 4",
-   "url": "https://blexmedia.com/ms-pats-cooking-comedy-talk-show-whiskin-it-all-jumps-from-youtube-to-vh1-with-december-7-premiere-trailer/",
-   "photo": {
-    "url": "https://images.unsplash.com/photo-1556910148-3adb7f0c665a?auto=format&fit=crop&w=1200&q=80",
-    "credit": "Odiseo Castrejon / Unsplash",
-    "link": "https://unsplash.com/photos/partly-opened-blue-metal-pot-on-stove-xPPoMWL4r_A"
    }
   }
  ]
